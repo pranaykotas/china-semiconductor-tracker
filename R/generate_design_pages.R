@@ -107,9 +107,11 @@ for (i in 1:nrow(firms)) {
   significance <- if (nchar(f$significance) > 0) f$significance else "Details coming soon."
   what_it_designs <- if (nchar(f$what_it_designs) > 0) f$what_it_designs else "*Details coming soon.*"
 
-  # Freshness: design entries have no explicit last_verified field, so show
-  # the newest cited source — labelled as such, never as a verification date.
-  last_verified_text <- if (!is.na(f$latest_source_date)) {
+  # Freshness: an explicit last_verified date (set when the entry was checked
+  # against filings) wins; otherwise show the newest cited source, labelled as such.
+  last_verified_text <- if (!is.na(f$last_verified)) {
+    paste0(format(f$last_verified, "%d %b %Y"), " (", f$n_sources, " sources)")
+  } else if (!is.na(f$latest_source_date)) {
     paste0("Newest source dated ", format(f$latest_source_date, "%d %b %Y"), " (", f$n_sources, " sources)")
   } else "Not recorded — no dated sources yet"
   title <- if (!is.na(f$name_zh) && nchar(f$name_zh) > 0) paste0(f$name_en, " · ", f$name_zh) else f$name_en

@@ -467,6 +467,7 @@ load_design_firms <- function(path = "data/design.yml") {
       what_it_designs   = f$narrative$what_it_designs %||% "",
       latest_source_date = max_source_date(f$sources),
       n_sources         = length(f$sources %||% list()),
+      last_verified     = as.Date(f$last_verified %||% NA),
       # Design score dimensions, read by name (each 1–5; NA if not scored)
       domain_difficulty   = f$design_score$domain_difficulty   %||% NA_real_,
       ip_ownership        = f$design_score$ip_ownership        %||% NA_real_,

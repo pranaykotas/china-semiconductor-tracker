@@ -198,6 +198,7 @@ def validate_design(path: str = "data/design.yml") -> int:
         check_coords(label, f.get("location"))
         check_sources(label, f.get("sources"))
         check_entity_list(label, f.get("entity_list"))
+        check_date(label, "last_verified", f.get("last_verified"))
         for k, v in (f.get("design_score") or {}).items():
             if v is not None and not (1 <= v <= 5):
                 err(label, f"design_score.{k} '{v}' must be between 1 and 5")
