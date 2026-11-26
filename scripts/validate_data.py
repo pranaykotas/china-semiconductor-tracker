@@ -85,7 +85,8 @@ def check_sources(label: str, sources) -> None:
             err(label, f"sources[{i}] is a Google News proxy URL — use the real article URL")
         if not s.get("title"):
             err(label, f"sources[{i}] has no title")
-        check_date(label, f"sources[{i}].date", s.get("date"), required=True)
+        # Date optional (undated company pages); must parse when given
+        check_date(label, f"sources[{i}].date", s.get("date"))
 
 
 def check_capacity(label: str, cap) -> None:

@@ -102,7 +102,11 @@ for (i in 1:nrow(firms)) {
   } else "Not recorded"
 
   source_links <- if (!is.null(this_firm$sources) && length(this_firm$sources) > 0) {
-    paste(sapply(this_firm$sources, function(s) paste0("- [", s$title, "](", s$url, ") (", format(as.Date(s$date), "%d %b %Y"), ")")), collapse = "\n")
+    paste(sapply(this_firm$sources, function(s) {
+      # Omit the date suffix when a source has no known publication date
+      if (is.null(s$date)) return(paste0("- [", s$title, "](", s$url, ")"))
+      paste0("- [", s$title, "](", s$url, ") (", format(as.Date(s$date), "%d %b %Y"), ")")
+    }), collapse = "\n")
   } else "*No sources linked yet.*"
 
   page_content <- glue(template,

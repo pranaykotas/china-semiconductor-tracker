@@ -159,6 +159,8 @@ for (i in 1:nrow(facilities)) {
 
   if (!is.null(this_fac$sources) && length(this_fac$sources) > 0) {
     source_lines <- sapply(this_fac$sources, function(s) {
+      # Omit the date suffix when a source has no known publication date
+      if (is.null(s$date)) return(paste0("- [", s$title, "](", s$url, ")"))
       date_str <- format(as.Date(s$date), "%d %b %Y")
       paste0("- [", s$title, "](", s$url, ") (", date_str, ")")
     })
