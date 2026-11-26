@@ -100,6 +100,11 @@ QUERIES = [
     ("SMIC fab construction China", "en"),
     ("YMTC OR CXMT NAND DRAM expansion", "en"),
     ("China semiconductor Entity List", "en"),
+    ("Federal Register Entity List additions China", "en"),
+    # Listings and filings: the strongest sources for design-firm facts
+    ("科创板 IPO 受理 OR 过会 OR 注册生效 芯片", "zh"),
+    ("港交所 递表 OR 招股 芯片 OR GPU OR 半导体", "zh"),
+    ("site:stcn.com 芯片 OR 半导体 年报 OR 招股书", "zh"),
 ]
 
 # Legal-entity suffixes stripped from company_zh to get a searchable short
@@ -624,6 +629,55 @@ def generate_digest(facilities_yaml: str, today: str) -> str:
     return text_blocks[-1] if text_blocks else "No digest generated."
 
 
+# ---------------------------------------------------------------------------
+# Source quality: deterministic (no LLM) list of entries that still rest on
+# weak sources or have gone stale, so they get re-sourced deliberately.
+# ---------------------------------------------------------------------------
+WEAK_SOURCE_PATTERNS = [
+    "wikipedia.org", "baike.baidu.com", "zhihu.com", "163.com/dy/", "sohu.com/a/",
+    "k.sina.com.cn", "k.sina.cn", "toutiao.com", "baijiahao.baidu.com",
+    "androidauthority.com", "medium.com", "reddit.com",
+]
+STALE_DAYS = 270
+
+
+def build_source_quality() -> str:
+    files = [("data/facilities.yml", "facilities", "name_en"),
+             ("data/design.yml", "design_firms", "name_en"),
+             ("data/materials.yml", "materials_firms", "name_en")]
+    weak_only, has_weak, stale = [], [], []
+    cutoff = date.today() - timedelta(days=STALE_DAYS)
+    for path, key, name_key in files:
+        try:
+            entries = load_yaml(path).get(key) or []
+        except FileNotFoundError:
+            continue
+        for e in entries:
+            label = f"{e.get(name_key)} (`{e.get('id')}`)"
+            srcs = e.get("sources") or []
+            weak = [s for s in srcs if any(p in (s.get("url") or "") for p in WEAK_SOURCE_PATTERNS)]
+            if srcs and len(weak) == len(srcs):
+                weak_only.append(label)
+            elif weak:
+                has_weak.append(f"{label}: {len(weak)} of {len(srcs)}")
+            dates = []
+            for s in srcs:
+                try:
+                    dates.append(date.fromisoformat(str(s.get("date"))[:10]))
+                except ValueError:
+                    pass
+            if dates and max(dates) < cutoff:
+                stale.append(f"{label}: newest source {max(dates).isoformat()}")
+    lines = ["### Source quality (automatic check)", ""]
+    lines.append(f"**Only weak sources** (Wikipedia, Baidu Baike, Zhihu, self-media reposts): {len(weak_only)}")
+    lines += [f"- {x}" for x in weak_only] or ["- None"]
+    lines += ["", f"**Some weak sources to replace with filings or press**: {len(has_weak)}"]
+    lines += [f"- {x}" for x in has_weak] or ["- None"]
+    lines += ["", f"**No source newer than {STALE_DAYS} days**: {len(stale)}"]
+    lines += [f"- {x}" for x in stale] or ["- None"]
+    return "\n".join(lines)
+
+
 def main():
     try:
         with open("data/facilities.yml") as f:
@@ -637,6 +691,7 @@ def main():
 
     print(f"Generating weekly digest for {today}...")
     digest = generate_digest(facilities_yaml, today)
+    digest += "\n\n---\n\n" + build_source_quality()
 
     os.makedirs("data", exist_ok=True)
 
