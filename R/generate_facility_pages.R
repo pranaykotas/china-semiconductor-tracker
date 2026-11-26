@@ -77,6 +77,11 @@ format:
 
 ---
 
+::: {{.callout-note}}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for {name_en}**]({correction_url}) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>
 '
 
@@ -167,6 +172,12 @@ for (i in 1:nrow(facilities)) {
   why_it_matters <- if (nchar(f$why_it_matters) > 0) f$why_it_matters else "*Details coming soon.*"
 
   title <- if (!is.na(f$name_zh) && nchar(f$name_zh) > 0) paste0(f$name_en, " · ", f$name_zh) else f$name_en
+
+  # Pre-filled GitHub issue form (template: .github/ISSUE_TEMPLATE/facility-update.yml)
+  correction_url <- paste0(
+    "https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml",
+    "&title=", utils::URLencode(paste0("[Update]: Correction for ", f$name_en), reserved = TRUE),
+    "&update-type=", utils::URLencode("Correction to existing data", reserved = TRUE))
 
   page_content <- glue(template,
     title = yaml_safe(title),

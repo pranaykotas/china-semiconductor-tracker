@@ -35,8 +35,14 @@ RF front-end chips and modules for smartphones/IoT, WiFi-7 and NTN satellite fro
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 26 Aug 2026 (2 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.2/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Domain difficulty 5, IP ownership 5 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+
+
 
 ## Sources
 
@@ -44,5 +50,10 @@ RF front-end chips and modules for smartphones/IoT, WiFi-7 and NTN satellite fro
 - [卓胜微半年报亏损3.71亿元 (央广网)](https://finance.cnr.cn/ycbd/20260826/t20260826_527792588.shtml) (26 Aug 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Maxscend Microelectronics**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Maxscend%20Microelectronics&firm-name=Maxscend%20Microelectronics%20%E6%B1%9F%E8%8B%8F%E5%8D%93%E8%83%9C%E5%BE%AE%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

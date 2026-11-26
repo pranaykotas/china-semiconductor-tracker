@@ -66,4 +66,9 @@ Shows the Decoma/Tacoma chain (Shenzhen Sile, Wuhan Xiaoxin, Changshu Zhongwei a
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for Decoma/Tacoma CIS Fabs (Huai'an & Nanjing — cancelled)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20Decoma%2FTacoma%20CIS%20Fabs%20%28Huai%27an%20%26%20Nanjing%20%E2%80%94%20cancelled%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

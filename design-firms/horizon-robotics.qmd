@@ -35,8 +35,14 @@ Automotive-grade processors and the accompanying software platform for intellige
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 02 Sep 2026 (5 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.5/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
+
+
 
 ## Sources
 
@@ -47,5 +53,10 @@ Automotive-grade processors and the accompanying software platform for intellige
 - [地平线机器人2026中期业绩公告 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101010_c.pdf) (31 Aug 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Horizon Robotics**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Horizon%20Robotics&firm-name=Horizon%20Robotics%20%E5%8C%97%E4%BA%AC%E5%9C%B0%E5%B9%B3%E7%BA%BF%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E7%A0%94%E5%8F%91%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

@@ -35,8 +35,14 @@ Smartphone/IoT automotive CIS and LCD/OLED display driver ICs, increasingly on i
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 29 Sep 2026 (2 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 3, IP ownership 5 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
+
+
 
 ## Sources
 
@@ -44,5 +50,10 @@ Smartphone/IoT automotive CIS and LCD/OLED display driver ICs, increasingly on i
 - [格科微拟定增募资约42亿元扩产 (新华财经)](https://www.cnfin.com/gs-lb/detail/20260929/4475920_1.html) (29 Sep 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for GalaxyCore Inc.**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20GalaxyCore%20Inc.&firm-name=GalaxyCore%20Inc.%20%E6%A0%BC%E7%A7%91%E5%BE%AE%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

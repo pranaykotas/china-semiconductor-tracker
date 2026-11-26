@@ -76,4 +76,9 @@ DRAM has been China's slower memory story relative to YMTC's NAND — CXMT's ris
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for CXMT Hefei**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20CXMT%20Hefei&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

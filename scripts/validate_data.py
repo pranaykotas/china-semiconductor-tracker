@@ -201,6 +201,13 @@ def validate_design(path: str = "data/design.yml") -> int:
         for k, v in (f.get("design_score") or {}).items():
             if v is not None and not (1 <= v <= 5):
                 err(label, f"design_score.{k} '{v}' must be between 1 and 5")
+        # score_notes: one-line reason per score; every key must be a scored dimension
+        scores = f.get("design_score") or {}
+        for k, note in (f.get("score_notes") or {}).items():
+            if k not in scores:
+                err(label, f"score_notes.{k} has no matching design_score.{k}")
+            if not isinstance(note, str) or not note.strip():
+                err(label, f"score_notes.{k} must be a non-empty string")
     return len(entries)
 
 

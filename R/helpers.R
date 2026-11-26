@@ -467,15 +467,22 @@ load_design_firms <- function(path = "data/design.yml") {
       what_it_designs   = f$narrative$what_it_designs %||% "",
       latest_source_date = max_source_date(f$sources),
       n_sources         = length(f$sources %||% list()),
-      score_dim1 = f$design_score$ip_ownership %||% NA_real_,
-      score_dim2 = f$design_score$design_completeness %||% NA_real_,
-      score_dim3 = f$design_score$domain_difficulty %||% NA_real_,
-      score_dim4 = f$design_score$market_readiness %||% NA_real_
+      # Design score dimensions, read by name (each 1–5; NA if not scored)
+      domain_difficulty   = f$design_score$domain_difficulty   %||% NA_real_,
+      ip_ownership        = f$design_score$ip_ownership        %||% NA_real_,
+      design_completeness = f$design_score$design_completeness %||% NA_real_,
+      market_readiness    = f$design_score$market_readiness    %||% NA_real_
     )
   })
 
+  # Two scores instead of one composite, so ambition and delivery are not averaged away:
+  #   Ambition = what the firm attempts:   domain difficulty + IP ownership
+  #   Progress = what it has delivered:    design completeness + market readiness
   df <- bind_rows(rows) %>%
-    mutate(design_composite = round(rowMeans(cbind(score_dim1, score_dim2, score_dim3, score_dim4), na.rm = FALSE), 1))
+    mutate(
+      ambition = round((domain_difficulty + ip_ownership) / 2, 1),
+      progress = round((design_completeness + market_readiness) / 2, 1)
+    )
 
   set.seed(43)
   df %>% mutate(lat = lat + runif(n(), -0.015, 0.015), lon = lon + runif(n(), -0.015, 0.015))
@@ -500,14 +507,14 @@ design_category_badge <- function(category) {
   glue('<span class="status-badge {css_class}">{category}</span>')
 }
 
-design_score_bar_html <- function(score) {
+design_score_bar_html <- function(score, label = "Design Score") {
   if (is.na(score)) return('<span class="complexity-bar" title="Not yet scored">—</span>')
   filled <- round(score)
   segments <- vapply(1:5, function(i) {
     cls <- if (i <= filled) "complexity-segment filled" else "complexity-segment"
     glue('<span class="{cls}"></span>')
   }, character(1))
-  glue('<span class="complexity-bar" title="Design Score: {score}/5">{paste(segments, collapse = "")}</span>')
+  glue('<span class="complexity-bar" title="{label}: {score}/5">{paste(segments, collapse = "")}</span>')
 }
 
 make_design_popup <- function(row) {

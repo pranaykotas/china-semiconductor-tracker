@@ -63,6 +63,11 @@ format:
 
 ---
 
+::: {{.callout-note}}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Open a GitHub issue**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new/choose) with the correction and a source. Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../equipment-materials.html" class="btn btn-primary">Back to Equipment & Materials</a>
 '
 

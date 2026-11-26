@@ -70,4 +70,9 @@ As of August 2026 SK Hynix is reportedly weighing options incl. selling a stake 
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for SK Hynix Chongqing (Assembly & Test)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20SK%20Hynix%20Chongqing%20%28Assembly%20%26%20Test%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

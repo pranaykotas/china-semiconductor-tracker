@@ -35,8 +35,14 @@ Server/desktop CPUs, AI accelerator DCUs, HSL interconnect bus, and the DTK CUDA
 | **Entity List** | Yes — US Commerce BIS |
 | **Last Verified** | Newest source dated 14 Aug 2026 (2 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.5/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 5, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+
+
 
 ## Sources
 
@@ -44,5 +50,10 @@ Server/desktop CPUs, AI accelerator DCUs, HSL interconnect bus, and the DTK CUDA
 - [海光信息终止吸收合并中科曙光 (财新)](https://companies.caixin.com/2025-12-09/102391672.html) (09 Dec 2025)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Hygon Information Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Hygon%20Information%20Technology&firm-name=Hygon%20Information%20Technology%20%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=State-Backed%20Design%20House&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

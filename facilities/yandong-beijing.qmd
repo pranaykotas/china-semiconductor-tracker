@@ -66,4 +66,9 @@ One of the most domestic-equipment-heavy 300mm projects in China (NAURA is the h
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for Yandong Micro / Beidian Integration (Beijing Yizhuang)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20Yandong%20Micro%20%2F%20Beidian%20Integration%20%28Beijing%20Yizhuang%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

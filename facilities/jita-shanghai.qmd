@@ -68,4 +68,9 @@ One of the very few dedicated car-grade 12-inch lines in China and one of the fe
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for GTA Semiconductor (Shanghai Lingang)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20GTA%20Semiconductor%20%28Shanghai%20Lingang%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

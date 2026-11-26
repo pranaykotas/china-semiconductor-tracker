@@ -35,8 +35,14 @@ CMOS image sensors (smartphone and automotive cameras), plus analog and display 
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 28 Sep 2026 (3 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.2/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+
+
 
 ## Sources
 
@@ -45,5 +51,10 @@ CMOS image sensors (smartphone and automotive cameras), plus analog and display 
 - [千亿芯片龙头韦尔股份拟更名'豪威集团'，去年净利增498%至33亿 (瑞财经)](https://m.rccaijing.com/news-7330236719361095012.html) (28 Sep 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for OmniVision (formerly Will Semiconductor)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20OmniVision%20%28formerly%20Will%20Semiconductor%29&firm-name=OmniVision%20%28formerly%20Will%20Semiconductor%29%20%E8%B1%AA%E5%A8%81%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%EF%BC%88%E9%9B%86%E5%9B%A2%EF%BC%89%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

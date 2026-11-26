@@ -13,6 +13,8 @@ project:
     - "images/og-image.png"
     - "images/cards/*"
     - "images/favicon.svg"
+  # Stamp the footer with the date the data last changed (writes _variables.yml)
+  pre-render: Rscript R/write_data_date.R
 
 website:
   title: "China Semiconductor Tracker"
@@ -54,7 +56,7 @@ website:
 
   page-footer:
     left: |
-      &copy; 2026 [Pranay Kotasthane](https://pranaykotas.com) · [Takshashila Institution](https://takshashila.org.in)
+      &copy; 2026 [Pranay Kotasthane](https://pranaykotas.com) · [Takshashila Institution](https://takshashila.org.in)<br>Data last updated: {{< var data_updated >}}
     center: |
       Part of the [Siliconpolitik Project](https://takshashila.org.in/pages/research-areas/focus-areas/siliconpolitik.html)
     right: |

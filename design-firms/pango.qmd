@@ -35,8 +35,14 @@ Communication/industrial FPGAs (Logos-2/Titan-2/Kosmo-2) and in-house design sof
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 03 Aug 2026 (3 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 3.2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> **3.2/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+
+
 
 ## Sources
 
@@ -45,5 +51,10 @@ Communication/industrial FPGAs (Logos-2/Titan-2/Kosmo-2) and in-house design sof
 - [紫光同创获新融资：京国管基金持股超5% (新浪财经)](https://finance.sina.com.cn/roll/2026-01-20/doc-inhhxqwx6212594.shtml) (20 Jan 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Pango Micro (Shenzhen)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Pango%20Micro%20%28Shenzhen%29&firm-name=Pango%20Micro%20%28Shenzhen%29%20%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%B4%AB%E5%85%89%E5%90%8C%E5%88%9B%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

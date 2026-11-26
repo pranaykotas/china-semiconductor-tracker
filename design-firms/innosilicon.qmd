@@ -35,8 +35,14 @@ Interface IP cores, PCIe switches, custom AI SoCs and chiplets, Fenghua-series g
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 04 Jun 2026 (3 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 3.8/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **3.8/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+
+
 
 ## Sources
 
@@ -45,5 +51,10 @@ Interface IP cores, PCIe switches, custom AI SoCs and chiplets, Fenghua-series g
 - [国产全功能GPU “风华3号” 重磅发布：拿下多项国内第一！(快科技, reprinting 芯智讯)](https://news.mydrivers.com/1/1076/1076214.htm) (22 Sep 2025)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Innosilicon Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Innosilicon%20Technology&firm-name=Innosilicon%20Technology%20%E8%8A%AF%E5%8A%A8%E7%A7%91%E6%8A%80&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

@@ -67,4 +67,9 @@ Silicon photonics is China's most credible 'bypass' strategy for AI-interconnect
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for NOEIC — National Optoelectronics Information Innovation Center**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20NOEIC%20%E2%80%94%20National%20Optoelectronics%20Information%20Innovation%20Center&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

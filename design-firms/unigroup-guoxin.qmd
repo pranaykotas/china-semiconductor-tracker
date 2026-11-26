@@ -35,8 +35,14 @@ Radiation/aerospace-tolerant CPUs/FPGA/memory/analog, eSIM and secure-element ch
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 12 Sep 2026 (3 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.5/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
+
+
 
 ## Sources
 
@@ -45,5 +51,10 @@ Radiation/aerospace-tolerant CPUs/FPGA/memory/analog, eSIM and secure-element ch
 - [紫光国微关于发行股份及支付现金购买瑞能半导体资产审核问询函回复更新（修订稿）的提示性公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-12/1225561834.PDF) (12 Sep 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Unigroup Guoxin Microelectronics**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Unigroup%20Guoxin%20Microelectronics&firm-name=Unigroup%20Guoxin%20Microelectronics%20%E7%B4%AB%E5%85%89%E5%9B%BD%E8%8A%AF%E5%BE%AE%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=State-Backed%20Design%20House&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

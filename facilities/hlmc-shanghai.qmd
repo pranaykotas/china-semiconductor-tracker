@@ -72,4 +72,9 @@ Consolidates China's #2 foundry group's 12-inch base at ~a sixth of national 12-
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for HLMC (Shanghai Huali, Fab 5 & Fab 6)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20HLMC%20%28Shanghai%20Huali%2C%20Fab%205%20%26%20Fab%206%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

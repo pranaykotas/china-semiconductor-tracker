@@ -66,4 +66,9 @@ Line activated 31 December 2024 and was reported at ~15,000 wafers/month by Q1 2
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for CR Micro Shenzhen (Runpeng 12-inch Analog Line)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20CR%20Micro%20Shenzhen%20%28Runpeng%2012-inch%20Analog%20Line%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

@@ -67,4 +67,9 @@ RF front-end localization (GaAs/GaN PA + domestic SAW) is a direct answer to the
 
 ---
 
+::: {.callout-note}
+## Have an update about this project?
+Spotted something wrong or out of date? [**Suggest a correction for Sanan IC (Xiamen / Quanzhou compound fabs)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=facility-update.yml&title=%5BUpdate%5D%3A%20Correction%20for%20Sanan%20IC%20%28Xiamen%20%2F%20Quanzhou%20compound%20fabs%29&update-type=Correction%20to%20existing%20data) (opens a short GitHub form; pick this facility from the list). Chinese-language sources and exchange filings are welcome.
+:::
+
 <a href="../index.html" class="btn btn-primary">Back to Map</a>

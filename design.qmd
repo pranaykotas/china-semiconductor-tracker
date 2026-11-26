@@ -52,6 +52,76 @@ leaflet(firms, options = leafletOptions(minZoom = 3, maxZoom = 10)) %>%
   )
 ```
 
+## How Firms Are Scored
+
+Each firm gets two scores (1–5), kept separate so that a hard, unfinished bet and a simpler, shipped product are not averaged into the same number:
+
+- **Ambition**, what the firm is attempting: the average of **Domain Difficulty** (commodity MCU/digital → mixed-signal and sensors → high-performance CPU/GPU/AI, RF) and **IP Ownership** (licensed cores assembled → own microarchitecture or instruction set).
+- **Progress**, what it has delivered: the average of **Design Completeness** (IP blocks only → full product families taped out repeatedly) and **Market Readiness** (pre-silicon → volume production at scale).
+
+Each firm's profile page gives a one-line reason for every score under *Why these scores*. EDA & IP providers are scored on the same keys read for tools (coverage, own algorithms, customer adoption) and are left out of the chart below.
+
+### Ambition vs Progress
+
+```{r ambition-progress, echo=FALSE, warning=FALSE, message=FALSE, fig.height=8, fig.width=10}
+library(ggplot2)
+library(ggrepel)
+
+# Scored chip designers only; EDA & IP scores measure tools, not chips
+scored <- firms %>%
+  filter(category != "EDA & IP Provider", !is.na(ambition), !is.na(progress)) %>%
+  # Short labels so ~45 names fit: drop corporate suffixes and parentheticals
+  mutate(short = gsub(" \\(.*\\)| Technologies| Technology| Semiconductor| Microelectronics| Information Technology| Integrated Circuits| Systems| Electronic| Inc\\.| Co\\., Ltd\\.| Corp\\.|^Shanghai |^Changsha ", "", name_en))
+
+# Quadrant labels sit in the corners; midpoint of the 1–5 scale is 3
+quads <- tibble::tibble(
+  x = c(1.55, 5.25, 1.55, 5.25), y = c(5.05, 5.05, 0.62, 0.62),
+  hjust = c(0, 1, 0, 1), vjust = c(1, 1, 0, 0),
+  label = c("Shipping simpler chips", "Delivering hard chips",
+            "Early and modest", "Big bets, yet to deliver")
+)
+
+# Firms with identical scores would sit on one dot and hide each other's colour.
+# Spread each such group on a small ring around the true point. On a quadrant line
+# (score exactly 3, which counts as "high") the offset only points into the high side,
+# so no firm appears to cross a line. Labels still use the true scores.
+r_off <- 0.07
+scored <- scored %>%
+  group_by(ambition, progress) %>%
+  mutate(k = row_number(), n_same = n(),
+         on_x = ambition == 3, on_y = progress == 3,
+         span = ifelse(on_x | on_y, pi, 2 * pi),
+         start = case_when(on_x & on_y ~ 0, on_x ~ -pi / 2, on_y ~ 0, TRUE ~ pi / 2),
+         theta = start + span * (k - 0.5) / n_same,
+         dx = ifelse(n_same > 1, r_off * cos(theta), 0),
+         dy = ifelse(n_same > 1, r_off * 1.2 * sin(theta), 0),
+         dx = ifelse(on_x, abs(dx), dx),
+         dy = ifelse(on_y, abs(dy), dy),
+         x_plot = ambition + dx, y_plot = progress + dy,
+         # Hollow ring = on a US designation list (Entity List or 1260H)
+         designated = ifelse(entity_list_flagged, "On a US designation list", "Not designated")) %>%
+  ungroup()
+
+ggplot(scored, aes(x = x_plot, y = y_plot)) +
+  annotate("rect", xmin = 3, xmax = 5.3, ymin = 0.6, ymax = 3, fill = "#f1a222", alpha = 0.08) +
+  geom_hline(yintercept = 3, colour = "#cfc8c3", linewidth = 0.4) +
+  geom_vline(xintercept = 3, colour = "#cfc8c3", linewidth = 0.4) +
+  geom_text(data = quads, aes(x = x, y = y, label = label, hjust = hjust, vjust = vjust),
+            inherit.aes = FALSE, colour = "#8C8480", size = 3.4, fontface = "italic") +
+  geom_point(aes(colour = category, shape = designated), size = 3.2, stroke = 1.2, alpha = 0.9) +
+  geom_text_repel(aes(label = short), size = 3.1, colour = "#2b2b2b", seed = 7,
+                  max.overlaps = Inf, min.segment.length = 0, box.padding = 0.5,
+                  force = 3, max.iter = 20000, segment.colour = "#9a918c") +
+  scale_colour_manual(values = c("Fabless" = "#620d3c", "State-Backed Design House" = "#2f6b4a"), name = NULL) +
+  scale_shape_manual(values = c("Not designated" = 16, "On a US designation list" = 21), name = NULL) +
+  scale_x_continuous("Ambition (domain difficulty + IP ownership)", limits = c(1.5, 5.3), breaks = 1:5) +
+  scale_y_continuous("Progress (design completeness + market readiness)", limits = c(0.6, 5.1), breaks = 1:5) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), legend.position = "top")
+```
+
+`r n_top <- sum(scored$ambition >= 3 & scored$progress >= 3); n_top` of `r nrow(scored)` scored Chinese chip designers sit in the *delivering hard chips* quadrant, and `r sum(scored$ambition >= 3 & scored$progress < 3)` in the shaded *big bets, yet to deliver* quadrant. Firms on a US designation list average an ambition score of `r round(mean(scored$ambition[scored$entity_list_flagged]), 1)`, against `r round(mean(scored$ambition[!scored$entity_list_flagged]), 1)` for firms that are not designated.
+
 ## All Design Firms
 
 ```{r table, echo=FALSE, warning=FALSE, message=FALSE}
@@ -64,10 +134,11 @@ table_data <- firms %>%
       ifelse(entity_list_flagged, designation_label(entity_list_name), "No"),
       levels = c("No", "Entity List (BIS)", "Entity List · FN4", "DoD 1260H")
     ),
-    "Design Score" = sapply(design_composite, design_score_bar_html),
+    Ambition = mapply(design_score_bar_html, ambition, "Ambition"),
+    Progress = mapply(design_score_bar_html, progress, "Progress"),
     Location = paste0(city, ", ", province)
   ) %>%
-  select(Name, Category, Founded = founded, "Product Focus" = product_focus, "Design Score", Location, Designation)
+  select(Name, Category, Founded = founded, "Product Focus" = product_focus, Ambition, Progress, Location, Designation)
 
 datatable(table_data, escape = FALSE, filter = list(position = "top", clear = TRUE), options = list(pageLength = 20, dom = "ftip", scrollX = TRUE), rownames = FALSE)
 ```

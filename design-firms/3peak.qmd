@@ -35,8 +35,14 @@ Precision and high-speed analog/mixed-signal ICs for telecom, industrial instrum
 | **Entity List** | No |
 | **Last Verified** | Newest source dated 20 Aug 2026 (2 sources) |
 
-### Design Score
-<span class="complexity-bar" title="Design Score: 4.2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> **4.2/5**
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
+
+
 
 ## Sources
 
@@ -44,5 +50,10 @@ Precision and high-speed analog/mixed-signal ICs for telecom, industrial instrum
 - [思瑞浦2026年半年度报告 (上交所披露)](http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-8/2026-08-20/12505957.PDF) (20 Aug 2026)
 
 ---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for 3PEAK Inc.**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%203PEAK%20Inc.&firm-name=3PEAK%20Inc.%20%E6%80%9D%E7%91%9E%E6%B5%A6%E5%BE%AE%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%EF%BC%88%E8%8B%8F%E5%B7%9E%EF%BC%89%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>
