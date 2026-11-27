@@ -666,7 +666,8 @@ def build_source_quality() -> str:
                     dates.append(date.fromisoformat(str(s.get("date"))[:10]))
                 except ValueError:
                     pass
-            if dates and max(dates) < cutoff:
+            # Cancelled projects are expected to have old sources
+            if dates and max(dates) < cutoff and e.get("status") != "Cancelled":
                 stale.append(f"{label}: newest source {max(dates).isoformat()}")
     lines = ["### Source quality (automatic check)", ""]
     lines.append(f"**Only weak sources** (Wikipedia, Baidu Baike, Zhihu, self-media reposts): {len(weak_only)}")
