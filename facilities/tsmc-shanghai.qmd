@@ -1,7 +1,7 @@
 ---
 title: "TSMC Shanghai · 台积电（上海）有限公司"
 subtitle: "Taiwan Semiconductor Manufacturing Company (TSMC) | Fab"
-description: "TSMC's original mainland China manufacturing site — Fab 10, a greenfield 200mm fab in the Songjiang Industrial Zone that began trial production on 1 August…"
+description: "TSMC's original mainland China manufacturing site: Fab 10, a 200mm fab in the Songjiang Industrial Zone that began trial production in August 2004."
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-TSMC's original mainland China manufacturing site — Fab 10, a greenfield 200mm fab in the Songjiang Industrial Zone that began trial production on 1 August 2004 (build cost ~$1.3B per the Wikipedia fab-list; ~74,000 wafers/month planning figure), serving legacy-node analog/sensor/mixed-signal demand and still listed on TSMC's official fab-capacity disclosure in 2025 as one of two overseas 8-inch fabs. Node/wafer specifics are now confirmed against the Wikipedia dump cross-check; current capacity figures are not verified.
+TSMC's original mainland China manufacturing site: Fab 10, a 200mm fab in the Songjiang Industrial Zone that began trial production in August 2004. It still appears on TSMC's official fab-capacity disclosure as 'TSMC China Company Limited', one of TSMC's 8-inch fabs. Build cost (~$1.3B) and a ~74,000 wafers/month planning figure circulate from secondary compilations and are not verified against TSMC filings; current capacity is not disclosed.
 :::
 
 **Chinese name:** 台积电（上海）有限公司 (Táijīdiàn (Shànghǎi) Yǒuxiàn Gōngsī)
@@ -25,7 +25,7 @@ TSMC's original mainland China manufacturing site — Fab 10, a greenfield 200mm
 
 ## Why does it matter?
 
-Alongside Nanjing, establishes that TSMC's mainland footprint is deliberately confined to mature/legacy process technology. Not affected by TSMC's Aug 2025 6-inch-exit/8-inch-consolidation plan (which targets Taiwan fabs Fab 5/2, with no verified closure of Fab 10 as of late 2026); it operates under the same annual US tool-export license granted to Nanjing in January 2026.
+Alongside Nanjing, establishes that TSMC's mainland footprint is confined to mature and legacy process technology. TSMC said in August 2025 that it would exit 6-inch manufacturing within two years and keep consolidating 8-inch capacity; 2026 reports describe a plan to move about 80% of its 8-inch output to affiliate Vanguard (VIS). None of the reports I found names Fab 10, and no closure of the Shanghai fab has been verified as of late 2026. The January 2026 US annual tool-export licence covers TSMC Nanjing only, per TSMC's statement; the Shanghai fab was not a VEU site.
 
 ## Key Facts
 
@@ -43,7 +43,7 @@ Alongside Nanjing, establishes that TSMC's mainland footprint is deliberately co
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Jan 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -56,13 +56,15 @@ Alongside Nanjing, establishes that TSMC's mainland footprint is deliberately co
 ## Project Timeline
 
 - **Aug 2004** — Fab 10 (Songjiang) trial production begins — TSMC's first mainland fab
-- **Jan 2026** — Granted US annual export licence for chipmaking tools to China (shared regime with Nanjing)
+- **Feb 2026** — Reports (Economic Daily News via TrendForce) say TSMC will shift about 80% of its ~5 million wafers/year 8-inch output to affiliate VIS over the coming years; specific fabs not named
 
 ## Sources
 
-- [U.S. grants TSMC annual licence to import U.S. chipmaking tools into China (CNBC) — notes TSMC 'also has a chipmaking plant in Shanghai'](https://www.cnbc.com/2026-01-01/us-grants-tsmc-licence-to-import-us-chipmaking-tools-into-china.html) (01 Jan 2026)
+- [TSMC Fab Capacity disclosure — 'TSMC China Company Limited' listed as one 8-inch wafer fab (TSMC)](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity)
 - [TSMC Shanghai begins trial production at 8-inch Fab 10 (DigiTimes)](https://www.digitimes.com/news/a20040806PR202.html) (06 Aug 2004)
-- [TSMC Fab Capacity disclosure — 'TSMC China Company Limited' listed as overseas 8-inch fab](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity) (31 Dec 2025)
+- [TSMC Reportedly Set to Shift 80% of 8-inch Output to Affiliate VIS (TrendForce)](https://www.trendforce.com/news/2026/02/10/news-tsmc-reportedly-set-to-shift-80-of-8-inch-output-to-affiliate-vis-doubling-its-capacity/) (10 Feb 2026)
+- [Samsung Reportedly to Exit 8-inch Foundry by 2030 as TSMC Also Cuts Capacity (TrendForce)](https://trendforce.com/news/2026/11/03/news-samsung-reportedly-to-exit-8-inch-foundry-by-2030-as-tsmc-also-cuts-capacity) (03 Nov 2026)
+- [US grants annual approval to TSMC for chipmaking tool exports to China — licence covers TSMC Nanjing (Reuters via Yahoo)](https://www.yahoo.com/news/articles/us-grants-annual-approval-tsmc-202736102.html) (01 Jan 2026)
 
 ---
 

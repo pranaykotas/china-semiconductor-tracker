@@ -1,7 +1,7 @@
 ---
 title: "Texas Instruments Chengdu · 德州仪器半导体制造（成都）有限公司"
 subtitle: "Texas Instruments | Fab"
-description: "A Wikipedia cross-check correction: TI Chengdu is NOT a 300mm fab (that common claim conflates the 2017 300mm bumping line)."
+description: "TI Chengdu is not a 300mm wafer fab; that common claim conflates it with the 2017 300mm bumping line."
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A Wikipedia cross-check correction: TI Chengdu is NOT a 300mm fab (that common claim conflates the 2017 300mm bumping line). It is TI's 200mm analog fab, bought in October 2010 from Cension — which SMIC had been operating — plus back-end sites, under a 15-year strategy worth up to $1.69 billion; CDAT2 assembly/test entered production after November 2022.
+TI Chengdu is not a 300mm wafer fab; that common claim conflates it with the 2017 300mm bumping line. It is TI's 200mm analog fab, bought in October 2010 from Cension (which SMIC had been operating), plus back-end sites, under a strategy announced as worth up to $1.69 billion over 15 years. CDAT2 assembly/test entered production after November 2022. TI's 2025 Form 10-K still lists Chengdu as an owned principal manufacturing site for both Analog and Embedded Processing, and TI China describes it as an integrated base for wafer fabrication, bumping, test and packaging.
 :::
 
 **Chinese name:** 德州仪器半导体制造（成都）有限公司 (Dézhōu Yíqì Chéngdū)
@@ -25,7 +25,7 @@ Analog and power management chips for industrial/automotive markets; packaging a
 
 ## Why does it matter?
 
-The main foreign-owned wafer fab in western China and the clearest counter-example to the 'foreign majors are exiting China' narrative in 2025-26: while TI closes 150mm fabs in the US/Europe, its Chengdu integrated site stays in production, and the tracker's Chengdu cluster (Intel ATP + TI fab) now matches what actually exists.
+The main foreign-owned wafer fab in western China and a counter-example to the 'foreign majors are exiting China' narrative. TI's 2025 10-K says products shipped into China were about 50% of its 2025 revenue (customers headquartered in China about 20%). That exposure matters because China's Ministry of Commerce opened an anti-dumping investigation on 13 September 2025 into US-origin 40nm-and-above interface and gate-driver analog chips, a category in which TI is a leading supplier (the notice itself names no producers). The tracker's Chengdu cluster (Intel ATP + TI fab) now matches what actually exists.
 
 ## Key Facts
 
@@ -43,7 +43,7 @@ The main foreign-owned wafer fab in western China and the clearest counter-examp
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Nov 2022) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -58,10 +58,15 @@ The main foreign-owned wafer fab in western China and the clearest counter-examp
 - **Oct 2010** — TI opens its first China manufacturing plant — 200mm fab acquired from Cension (ex-SMIC-operated)
 - **Apr 2017** — 300mm wafer-bumping (not a wafer fab) facility announced
 - **Nov 2022** — CDAT2 assembly/test site announced entering production; second A/T building completed 2021-08
+- **Sep 2025** — China's Ministry of Commerce opens an anti-dumping investigation into US-origin analog interface and gate-driver chips (40nm and above, including wafers and dies); due to conclude by 13 Sept 2026, extendable by six months
+- **Feb 2026** — TI's 2025 Form 10-K lists Chengdu as an owned principal manufacturing site (Analog and Embedded Processing)
 
 ## Sources
 
 - [TI Opens First Semiconductor Manufacturing Plant in China (TI Newsroom)](https://www.ti.com/about-ti/newsroom/news-releases/2010/2010-10-14-texas-instruments-opens-the-company-s-first-semiconductor-manufacturing-plant-in-china.html) (14 Oct 2010)
+- [Texas Instruments Form 10-K for fiscal 2025 — Item 2 Properties; China revenue share (SEC)](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) (06 Feb 2026)
+- [德州仪器中国 — 成都制造基地 (TI China)](https://www.ti.com.cn/zh-cn/about-ti/ti-china)
+- [商务部对原产于美国的进口相关模拟芯片发起反倾销调查 (新华社)](https://www.news.cn/fortune/20250913/37be7ecc9ee249b0b33e50ab431f0e9d/c.html) (13 Sep 2025)
 - [TI buys former SMIC-operated fab in Chengdu (EDN)](https://www.edn.com/ti-buys-former-smic-fab-in-chengdu) (15 Oct 2010)
 - [进博会：德州仪器成都第二封装测试厂即将投产 (界面新闻)](https://www.jiemian.com/article/8352881.html) (07 Nov 2022)
 

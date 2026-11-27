@@ -1,7 +1,7 @@
 ---
 title: "Silan Microelectronics Xiamen Cluster (Jike/Mingjia) · 厦门士兰集科微电子有限公司 / 厦门士兰明镓化合物半导体有限公司"
 subtitle: "Hangzhou Silan Microelectronics Co., Ltd. (600460.SH) | Fab"
-description: "The Xiamen campus of Silan — China's flagship private power-semi IDM — stacks a 12-inch silicon power fab (¥7 billion first line, in production since Decem…"
+description: "The Xiamen campus of Silan, China's flagship private power-semi IDM."
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The Xiamen campus of Silan — China's flagship private power-semi IDM — stacks a 12-inch silicon power fab (¥7 billion first line, in production since December 2020, 2025 output 637,400 wafers) alongside a 6-inch SiC line; two further lines are now in motion at the same campus: the ¥12 billion 8-inch SiC fab (士兰集宏) and ¥20 billion 12-inch high-end analog fab (士兰集华). Investment figure tracked here is the Jike 12-inch project total (¥7bn phase 1 + ¥5bn/¥2bn expansions ≈¥15bn of the ¥17bn two-line plan); the newer phases are covered in milestones.
+The Xiamen campus of Silan, China's flagship private power-semi IDM. It stacks a 12-inch silicon power fab (士兰集科, a Silan associate; in production since December 2020, 637,400 wafers output in 2025 and 394,500 in H1 2026 at full load) alongside a 6-inch SiC line (士兰明镓, 10,000 wafers/month, near full). Two newer lines share the campus. The 8-inch SiC fab 士兰集宏 (phase 1 ¥7 billion; Silan 25.18%) reached line-through in Q4 2025, entered formal production in July 2026, and had 5,000 wafers/month in volume production with expansion to 10,000 under way. The ¥20 billion 12-inch high-end analog fab 士兰集华 (two ¥10 billion phases, 540,000 wafers/year at full build) broke ground in January 2026 and was deconsolidated in April 2026 when Silan's stake fell to 29.55%. The investment figure tracked here is the Jike 12-inch project total.
 :::
 
 **Chinese name:** 厦门士兰集科微电子有限公司 / 厦门士兰明镓化合物半导体有限公司 (Shìmén Shìlán Jíkē / Míngjiā)
@@ -25,7 +25,7 @@ IGBT/MOSFET power chips for EV main drives, PV and industrial IPM modules; SiC d
 
 ## Why does it matter?
 
-IPM modules exceeding 250 million units shipped in 2025 (+47%) show a Chinese IDM supplying white goods and cars from wafer up; the January 2026 dual event (集宏 8-inch SiC line-out ceremony + 集华 12-inch analog groundbreaking, reported as China's first fully self-IP 8-inch SiC power line) extends the same campus into the two most strategic specialty segments.
+IPM module revenue reached ¥36.48 billion in 2025 (+25%), and more than 250 million Silan IPMs went into domestic white goods that year. That shows a Chinese IDM supplying white goods and cars from wafer up. The 集宏 8-inch SiC line (in formal production since July 2026) and the 集华 12-inch analog line extend the same campus into the two most strategic specialty segments, though Silan holds minority stakes in both.
 
 ## Key Facts
 
@@ -36,14 +36,14 @@ IPM modules exceeding 250 million units shipped in 2025 (+47%) show a Chinese ID
 | **Category** | JV |
 | **Capability** | 12-inch power/IGBT/MEMS line (士兰集科, 90nm, design 80,000 wafers/month across two phases) + 6-inch SiC/compound line (士兰明镓, 10,000 wafers/month) |
 | **Status** | Operational |
-| **Capacity** | Not yet recorded |
+| **Capacity** | 65,000 wafers/month (300mm), as of 2026-06 — 士兰集科 12-inch line only; derived from H1 2026 output of 394,500 wafers at full load (~65,750/month). 士兰明镓 6-inch SiC 10,000/month and 士兰集宏 8-inch SiC 5,000/month (expanding to 10,000) not included |
 | **Investment** | ¥150亿元 |
 | **Funding Source** | Local Govt |
 | **Location** | Xiamen, Fujian |
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Jan 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.9/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -57,14 +57,19 @@ IPM modules exceeding 250 million units shipped in 2025 (+47%) show a Chinese ID
 
 - **Dec 2020** — Jike 12-inch power line formally enters production (90nm, phase 1 40,000 wafers/month)
 - **May 2024** — ¥12 billion 8-inch SiC project (士兰集宏) signed with Xiamen city
-- **Oct 2025** — ¥20 billion 12-inch high-end analog project (士兰集华) signed (phase 1 ¥10 billion, 45,000 wafers/month planned)
+- **Oct 2025** — ¥20 billion 12-inch high-end analog project (士兰集华) signed (two ¥10 billion phases, 540,000 wafers/year at full build)
 - **Jan 2026** — 集宏 8-inch SiC line-out ceremony (trial production since Nov 2025) + 集华 12-inch groundbreaking, same day
+- **Apr 2026** — 士兰集华 deconsolidated after other investors complete subscriptions; Silan's stake falls from 100% to 29.55%
+- **Jul 2026** — 士兰集宏 8-inch SiC line enters formal production; 5,000 wafers/month in volume production, expansion to 10,000/month under way
+- **Aug 2026** — Silan H1 2026 report: 士兰集科 at full load, 394,500 12-inch wafers output (+32%), revenue ¥1.886 billion (+27%)
 
 ## Sources
 
 - [12吋芯片生产线今日正式投产 (士兰微官网)](https://www.silan.com.cn/news/details/78.html) (21 Dec 2020)
 - [双线里程碑：8英寸碳化硅通线暨12英寸高端模拟开工 (士兰微官网)](https://www.silan.com.cn/index.php/news/details/286.html) (05 Jan 2026)
 - [总投资200亿士兰微新项目签约落地厦门 (厦门市政府)](https://www.xm.gov.cn/xmyw/202510/t20251019_2960816.htm) (19 Oct 2025)
+- [杭州士兰微电子股份有限公司 2025年年度报告 (Silan filing; 士兰集科 2025 output 63.74万片, IPM revenue ¥36.48亿)](http://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF) (25 Apr 2026)
+- [杭州士兰微电子股份有限公司 2026年半年度报告 (Silan filing)](http://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF) (25 Aug 2026)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Nexchip Hefei · 晶合集成"
 subtitle: "Nexchip Semiconductor Corporation | Fab"
-description: "Mainland China's third-largest foundry by revenue after SMIC and Hua Hong — a Taiwan (Powerchip)-mainland joint venture, a structure now rare given cross-s…"
+description: "Mainland China's third-largest foundry and the world's ninth by 2025 revenue (Frost & Sullivan, as cited in its H-share listing), and the world's largest d…"
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Mainland China's third-largest foundry by revenue after SMIC and Hua Hong — a Taiwan (Powerchip)-mainland joint venture, a structure now rare given cross-strait tensions. Analyst consensus as of April 2026 projected ¥1.11 billion net profit for the full year (+57.7% YoY), continuing 2025's roughly 24% growth.
+Mainland China's third-largest foundry and the world's ninth by 2025 revenue (Frost & Sullivan, as cited in its H-share listing), and the world's largest display-driver IC foundry. It was set up in 2015 by Hefei City Construction and Investment Holding with Taiwan's Powerchip Technology as technology partner, a cross-strait structure now rare. STAR-listed (688249) since May 2023 and listed in Hong Kong on 10 July 2026 (HK$32.3 per H share). FY2025 revenue was ¥108.85亿 (+17.69%) and net profit attributable ¥7.04亿 (+32.16%, helped by a mask-technology transfer; recurring net profit fell 48.77%). In the first three quarters of 2026, revenue was ¥93.1亿 (+14.52%) and net profit attributable ¥4.75亿 (-13.70%).
 :::
 
 **Chinese name:** 晶合集成 (Jīnghé Jíchéng)
@@ -43,7 +43,7 @@ Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-c
 | **Current Node** | 40nm high-voltage OLED DDIC (mass production) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -58,15 +58,22 @@ Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-c
 
 ## Project Timeline
 
-- **May 2015** — Founded as a joint venture between PSMC (Powerchip) and Hefei City Construction and Investment Holding Group
-- **Jan 2026** — Launches Phase 4: ¥35.5 billion investment in a new 55,000 wafer/month 12-inch line, full capacity targeted end of 2028
+- **Apr 2015** — Hefei municipal government signs cooperation framework agreement with Powerchip Technology (力晶科技) for a wafer foundry
+- **May 2015** — 合肥晶合集成电路有限公司 incorporated (Hefei City Construction and Investment Holding as founding shareholder); Powerchip signs equity-participation, management and technology-transfer agreements in October 2015
+- **May 2023** — Lists on the Shanghai STAR Market (688249)
+- **Jan 2026** — Phase 4 construction starts in Hefei Xinzhan zone: ¥35.5 billion, ~55,000 wafers/month 12-inch line for 40/28nm CIS, OLED driver and logic; equipment move-in and first production targeted for Q4 2026, full capacity Q2 2028 (tracked separately as nexchip-phase4)
+- **Jul 2026** — H shares list on the Hong Kong Stock Exchange at HK$32.3, making Nexchip the third mainland foundry with an A+H listing after SMIC and Hua Hong
+- **Nov 2026** — Announces ¥9.1 billion capital increase into Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval
 
 ## Sources
 
-- [Nexchip (Wikipedia)](https://en.wikipedia.org/wiki/Nexchip) (28 Sep 2026)
-- [晶合集成2026一季报深度解析 (东方财富)](https://caifuhao.eastmoney.com/news/20260423174626657731640) (23 Apr 2026)
-- [Nexchip Semiconductor Corporation — H Share Global Offering Prospectus](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf) (30 Jun 2026)
-- [合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF) (26 Apr 2023)
+- [合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书 (incorporated 2015-05-19; Powerchip agreements)](https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF) (26 Apr 2023)
+- [Nexchip Semiconductor Corporation — H Share Global Offering Prospectus (HKEX)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf) (30 Jun 2026)
+- [晶合集成：2025年净利润7.04亿元 同比增长32.16% (证券时报)](https://www.stcn.com/article/detail/3701412.html) (26 Mar 2026)
+- [Q3利润剔除汇兑与浮亏后增长超130%！晶合集成发布三季报 (21世纪经济报道)](https://www.21jingji.com/article/20261026/herald/c4b5a4bcb78a2d72680c4a8aab89f94d.html) (26 Oct 2026)
+- [总投资355亿！晶合集成四期晶圆厂来了 拟Q4投产 (财联社)](https://www.cls.cn/detail/2283293) (06 Feb 2026)
+- [晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)](https://www.cls.cn/detail/2526653) (05 Nov 2026)
+- [800亿港元，最牛'风投之城'合肥又迎'A+H'企业 (直通IPO via 36氪; H-share listing 10 July 2026, Frost & Sullivan ranking)](https://www.36kr.com/p/3889553955093252) (10 Jul 2026)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "YMTC Wuhan · 长江存储"
 subtitle: "Yangtze Memory Technologies Co. (YMTC) | Memory"
-description: "China's only advanced 3D NAND producer at national/global scale — founded by Tsinghua Unigroup with $24B in state-linked investment, YMTC reached 128-layer…"
+description: "China's leading 3D NAND producer, founded in July 2016 as Tsinghua Unigroup merged its memory operations with XMC and joined a planned US$24 billion state-…"
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's only advanced 3D NAND producer at national/global scale — founded by Tsinghua Unigroup with $24B in state-linked investment, YMTC reached 128-layer 3D NAND with its own Xtacking architecture before being added to the US Entity List. Filed for a STAR Market IPO in August 2026, with sources disagreeing sharply on valuation — Caixin reported a potential valuation of at least ¥1 trillion ($148B), while other reporting cited a lower $23.6-44.2B range; this tracker states both rather than picking one.
+China's leading 3D NAND producer, founded in July 2016 as Tsinghua Unigroup merged its memory operations with XMC and joined a planned US$24 billion state-backed memory complex. YMTC reached 128-layer 3D NAND with its own Xtacking architecture (April 2020) before being added to the US Entity List in December 2022. Its parent, 长江存储控股 (CCSH), filed for a STAR Market IPO in August 2026, disclosing 2025 revenue of ¥631.85亿 and Q1 2026 revenue of ¥470.42亿. Reuters reported on 4 November 2026 that the IPO had been put on hold amid weak markets, with listing possibly slipping to H1 2027; Caixin had earlier reported a potential valuation of at least ¥1 trillion.
 :::
 
 **Chinese name:** 长江存储 (Chángjiāng Cúnchǔ)
@@ -41,9 +41,9 @@ The clearest case of a Chinese chipmaker reaching a genuinely globally competiti
 | **Funding Source** | Big Fund I |
 | **Location** | Wuhan, Hubei |
 | **Current Node** | 128-layer 3D NAND (Xtacking 2.0) |
-| **Entity List** | Yes — US Commerce BIS (15 Dec 2022) |
+| **Entity List** | Yes — US Commerce BIS (16 Dec 2022) |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 4.4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -56,25 +56,27 @@ The clearest case of a Chinese chipmaker reaching a genuinely globally competiti
 
 ## Project Timeline
 
-- **Jul 2016** — YMTC founded by Tsinghua Unigroup with Hubei provincial and Big Fund backing, $24 billion planned investment
-- **Apr 2020** — YMTC introduces 128-layer 3D NAND using Xtacking 2.0 architecture
-- **Dec 2022** — Added to the US Commerce Department's Entity List
-- **Sep 2025** — Third-fab JV company 长存三期（武汉）集成电路有限责任公司 registered with ¥20.72 billion capital — YMTC 50.19%, an Hubei/Wuhan state-vehicle consortium 49.81%
+- **Jul 2016** — Yangtze Memory Technologies Co. (长江存储科技有限责任公司) incorporated in Wuhan, following the Tsinghua Unigroup-XMC memory merger tied to a planned US$24 billion state-backed memory complex
+- **Apr 2020** — YMTC announces 128-layer 3D NAND (1.33Tb QLC X2-6070 and 512Gb TLC X2-9060) on Xtacking 2.0
+- **Dec 2022** — Added to the US Commerce Department's Entity List (87 FR 77505, effective 16 Dec 2022, published 19 Dec 2022)
+- **Sep 2025** — Third-fab JV company 长存三期（武汉）集成电路有限责任公司 registered with ¥20.72 billion capital — YMTC 50.19%, a Hubei/Wuhan state-vehicle consortium 49.81%
 - **Apr 2026** — Fab 3 building reported complete with over 50% of equipment domestic (including bonding/stacking tools); planned capacity ~100,000 wafers/month, mass production targeted for H2 2026 and a reported ramp toward ~50,000/month in 2027 (Reuters)
 - **Aug 2026** — Completes pre-IPO regulatory tutoring, clearing a procedural hurdle toward a Shanghai STAR Market listing
 - **Aug 2026** — STAR Market accepts YMTC's formal IPO application (acceptance alone does not guarantee listing approval); plans to raise approximately ¥33 billion by issuing 1.98-2.43 billion shares
+- **Nov 2026** — Reuters reports, citing an internal notice, that YMTC has put the IPO's strategic placement on hold amid weak markets; listing could slip to H1 2027. The application remains at the SSE inquiry stage
 
 ## Sources
 
-- [Yangtze Memory Technologies (Wikipedia)](https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies) (28 Sep 2026)
-- [US adds 36 Chinese entities into Entity List, including YMTC](https://www.digitimes.com/news/a20221216VL204/us-china-chip-ban-ymtc.html) (16 Dec 2022)
-- [Huawei Mate 60 Pro teardown reveals 47% Chinese parts in phone (confirms SK Hynix, not YMTC, supplied the phone's memory)](https://asia.nikkei.com/spotlight/most-read-in-2023/huawei-mate-60-pro-teardown-reveals-47-chinese-parts-in-phone) (01 Sep 2023)
-- [YMTC moves ahead with third chipmaking fab in Wuhan despite U.S. sanctions](https://www.tomshardware.com/tech-industry/semiconductors/ymtc-moves-ahead-with-third-fab-in-wuhan-despite-us-sanctions) (28 Sep 2026)
+- [长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书 (SSE filing; YMTC incorporated 2016-07-26; 2025 revenue ¥631.85亿, Q1 2026 ¥470.42亿)](http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf) (21 Aug 2026)
+- [Additions and Revisions to the Entity List and Conforming Removal From the Unverified List (87 FR 77505), effective 16 Dec 2022 (Federal Register)](https://www.federalregister.gov/documents/2022/12/19/2022-27151/additions-and-revisions-to-the-entity-list-and-conforming-removal-from-the-unverified-list) (19 Dec 2022)
+- [YMTC Introduces 128-Layer 1.33Tb QLC 3D NAND (YMTC press release)](https://www.ymtc.com/en/news/29.html) (13 Apr 2020)
+- [Tsinghua Unigroup and XMC merging chip operations to create Chinese giant (Bloomberg via Taipei Times)](https://www.taipeitimes.com/News/biz/archives/2016/07/27/2003651851) (27 Jul 2016)
+- [长江存储三期落地：注册资本207.2亿元，长控与湖北长晟合资 (财联社)](https://m.cls.cn/detail/2144445) (14 Sep 2025)
+- [YMTC moves ahead with third chipmaking fab in Wuhan despite U.S. sanctions (Tom's Hardware, citing Reuters)](https://www.tomshardware.com/tech-industry/semiconductors/ymtc-moves-ahead-with-third-fab-in-wuhan-despite-us-sanctions)
 - [YMTC Moves Closer to Shanghai IPO (Caixin Global)](https://www.caixinglobal.com/2026-08-20/ymtc-moves-closer-to-shanghai-ipo-102476082.html) (20 Aug 2026)
 - [长江存储IPO申请获受理，拟募资330亿元 (TechNode China)](https://cn.technode.com/post/2026-08-24/ymtc-shanghai-ipo-33-billion/) (24 Aug 2026)
-- [长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书 (Shanghai Stock Exchange filing, ¥631.8亿 2025 revenue; ¥470.4亿 Q1-2026)](http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf) (21 Aug 2026)
-- [长江存储三期落地：注册资本207.2亿元，长控与湖北长晟合资 (财联社)](https://m.cls.cn/detail/2144445) (14 Sep 2025)
-- [中國記憶體雙雄大撒幣擴產，長鑫存儲年底產能直逼美光](https://technews.tw/2026/07/14/chinas-two-memory-chip-giants-are-spending-heavily-to-expand-production/) (14 Jul 2026)
+- [長江存儲傳已暫停在上海的 IPO 計畫 (TechNews, reporting Reuters of 4 Nov 2026)](https://finance.technews.tw/2026/11/05/ymtc-puts-its-ipo-plans-on-hold-as-market-conditions-weaken/) (05 Nov 2026)
+- [中國記憶體雙雄大撒幣擴產，長鑫存儲年底產能直逼美光 (TechNews)](https://technews.tw/2026/07/14/chinas-two-memory-chip-giants-are-spending-heavily-to-expand-production/) (14 Jul 2026)
 
 ---
 

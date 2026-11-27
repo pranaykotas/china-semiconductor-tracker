@@ -1,7 +1,7 @@
 ---
 title: "NOEIC — National Optoelectronics Information Innovation Center · 武汉光谷信息光电子创新中心有限公司（国家信息光电子创新中心）"
 subtitle: "National Optoelectronics Information Innovation Center (Wuhan) | Research Fab"
-description: "A national manufacturing-innovation center approved by MIIT (October 2017), led by Accelink under CICT; its 12-inch silicon-photonics tape-out platform com…"
+description: "A national manufacturing-innovation centre approved by MIIT (October 2017), led by Accelink under CICT."
 date: last-modified
 format:
   html:
@@ -14,14 +14,14 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A national manufacturing-innovation center approved by MIIT (October 2017), led by Accelink under CICT; its 12-inch silicon-photonics tape-out platform commissioned in Optics Valley in November 2025 — running on a fully domestic toolset (announced September 2025) with a commercial-grade 40nm PDK — makes it the only national-level platform for domesticized optoelectronic chip wafer R&D.
+A national manufacturing-innovation centre approved by MIIT (October 2017), led by Accelink under CICT. Its 12-inch silicon-photonics tape-out platform, built on a 40nm CMOS/SOI process with a fully domestic PDK/TDK/ADK toolkit (released September 2025), was commissioned in Optics Valley in November 2025. In April 2026 the centre was marketing it as China's first commercial 12-inch silicon-photonics wafer tape-out service (the centre's own description).
 :::
 
 **Chinese name:** 武汉光谷信息光电子创新中心有限公司（国家信息光电子创新中心） (Guójiā Xìnxī Guāngdiànzǐ Chuàngxīn Zhōngxīn)
 
 ## What does this facility make?
 
-Optical-communication and opto-AI chips on 200/300mm wafers: demo silicon-photonic interconnect chips (1.6T, 2T chiplet), 170GHz thin-film-lithium-niobate modulator (March 2026), MPW shuttle services for 300+ organizations.
+Optical-communication and opto-AI chips on 200/300mm wafers: silicon-photonic interconnect demonstrators (1.6T, 2Tb/s 3D-integrated chiplet), thin-film modulators (145GHz shown in 2025, 170GHz in 2026), CPO opto-electronic chip and packaging solutions, and MPW shuttle services for 300+ organisations.
 
 ## Why does it matter?
 
@@ -43,7 +43,7 @@ Silicon photonics is China's most credible 'bypass' strategy for AI-interconnect
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Nov 2025) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 3.6/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -58,12 +58,15 @@ Silicon photonics is China's most credible 'bypass' strategy for AI-interconnect
 - **Oct 2017** — MIIT approves the national manufacturing innovation center (挂牌 April 2018)
 - **Sep 2025** — First fully-domesticized silicon-photonics 'toolkit' (PDK/TDK/ADK) released
 - **Nov 2025** — 12-inch SiPh tape-out platform commissioned in Optics Valley
-- **May 2026** — Selected into MIIT's second-batch national key pilot-platform list
+- **Apr 2026** — Centre markets its 12-inch 40nm SOI active platform as China's first commercial 12-inch SiPh wafer tape-out service, alongside a 170GHz intensity modulator and CPO solutions, ahead of the 2026 Jiufengshan Forum
+- **May 2026** — Reported selection into MIIT's second-batch national key pilot-platform list (not verified against the MIIT list)
 
 ## Sources
 
 - [光谷12寸硅光芯片流片平台投用 (中国光谷)](https://zrzyhgh.wuhan.gov.cn/dhxjskfqfj/dhxjskfqfj_xwdt/dhxjskfqfj_gzdt/202601/t20260109_2708914.shtml) (11 Nov 2025)
 - [首套全国产化硅光芯片'工具箱'发布 (湖北省经信厅)](http://jxt.hubei.gov.cn/bmdt/rdjj/202509/t20250929_5782308.shtml) (29 Sep 2025)
+- [展会邀请 | NOEIC期待与您相聚2026九峰山论坛，共话发展机遇 (国家信息光电子创新中心官网)](https://www.noeic.com/news_center/1148.html) (22 Apr 2026)
+- [NOEIC携服务体系及自主产品亮相第四届硅基光电子（硅光）创新论坛 (国家信息光电子创新中心官网)](https://www.noeic.com/index.php/news_center/1132.html) (25 Aug 2025)
 
 ---
 

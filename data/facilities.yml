@@ -46,18 +46,20 @@ facilities:
       as_of: "2021-09"
       note: "planned full build per JV framework agreement; not installed; no installed figure disclosed"
     narrative:
-      significance: "SMIC's largest single fab commitment — a $8.87B (reported domestically as over ¥50 billion total investment), 100,000 wafer/month 28nm-and-below joint venture with the Shanghai municipal government in the Lingang Special Area, formally incorporated as Zhongxin Dongfang Integrated Circuit Manufacturing Co. (中芯东方集成电路制造有限公司)."
+      significance: "SMIC's largest single fab commitment: a $8.87 billion, 100,000 wafer/month 12-inch joint venture with the Shanghai Lingang administration for 28nm-and-above processes (per SMIC's 3 September 2021 announcement), formally incorporated as Zhongxin Dongfang Integrated Circuit Manufacturing Co. (中芯东方集成电路制造有限公司). Domestic coverage puts total investment at over ¥50 billion. SMIC's 2026 interim report lists 中芯东方 as a principal non-wholly-owned subsidiary (registered capital $5.5 billion), with SMIC's stake by paid-in capital at 66.45% on 30 June 2026."
       what_it_makes: "12-inch (300mm) wafers at 28nm and more mature process nodes for foundry customers."
       why_it_matters: "Part of SMIC's 2020-2022 wave of four mega-fab JVs (Shanghai, Beijing, Tianjin, Shenzhen) aimed at building mature-node capacity for domestic demand, launched in the same window SMIC itself was added to the US Entity List. This entry covers the operational Phase 1 (20,000 wafers/month, running since late 2024) specifically — the site's actively-under-construction Phase 2 expansion is tracked as its own entry, `smic-lingang-phase2`, so this one's 'Operational' status isn't read as covering the whole site."
     milestones:
-      - date: "2021-09-03"
-        event: "SMIC signs cooperation agreement with the Shanghai Lingang Management Committee for a $8.87 billion, 100,000 wafer/month 12-inch fab; registered capital $5.5 billion, SMIC holding no less than 51%"
-      - date: "2021-11-12"
-        event: "Joint venture formally incorporated as Zhongxin Dongfang Integrated Circuit Manufacturing Co. (中芯东方集成电路制造有限公司)"
-      - date: "2024-12-01"
-        event: "Phase 1 (20,000 wafers/month) reaches production"
-      - date: "2026-07-08"
-        event: "China Construction Eighth Engineering Bureau (中建八局) wins the Phase 2 general contract for the Fab9-P3 building and Fab9-P4 foundation works in the project's northern district"
+      - date: '2021-09-03'
+        event: SMIC signs cooperation agreement with the Shanghai Lingang Management Committee for a $8.87 billion, 100,000 wafer/month 12-inch fab (28nm and above); registered capital $5.5 billion, SMIC holding no less than 51%
+      - date: '2021-11-12'
+        event: Joint venture formally incorporated as Zhongxin Dongfang Integrated Circuit Manufacturing Co. (中芯东方集成电路制造有限公司)
+      - date: '2024-12-01'
+        event: Phase 1 (first 20,000 wafers/month stage) reported in production by late 2024 (domestic secondary reporting; not confirmed in SMIC filings)
+      - date: '2026-06-30'
+        event: SMIC's stake in 中芯东方 by paid-in capital stands at 66.45% (down from 69.97% at end-2025), per SMIC's 2026 interim report
+      - date: '2026-07-08'
+        event: China Construction Eighth Engineering Bureau (中建八局) wins the Phase 2 general contract for the Fab9-P3 building and Fab9-P4 foundation works in the project's northern district
     complexity:
       technology_difficulty: 3
       foreign_dependence: 4
@@ -69,24 +71,25 @@ facilities:
       original_expected_completion: null
       date_completion: "2024-12-01"
     sources:
-      - url: "https://www.tomshardware.com/news/smic-to-build-chinas-largest-fab"
-        title: "SMIC to Build China's Largest Fab For $8.87 Billion"
-        date: "2021-09-06"
-      - url: "https://www.scmp.com/tech/tech-war/article/3147472/chinas-top-chip-maker-smic-build-us9-billion-factory-shanghai-amid"
-        title: "China's top chip maker SMIC plans US$9 billion plant in Shanghai"
-        date: "2021-09-06"
-      - url: "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation"
-        title: "Semiconductor Manufacturing International Corporation (Wikipedia) — Entity List addition, 18 Dec 2020"
-        date: "2026-09-28"
-      - url: "https://finance.sina.com.cn/roll/2026-05-20/doc-inhypxkf1660944.shtml"
-        title: "从'沙子到芯片'的完整产业生态，上海临港'东方芯港'全产业链集群已然成型 (Sina Finance)"
-        date: "2026-05-20"
-      - url: "https://finance.sina.com.cn/money/bond/2026-06-30/doc-inifehiu4887824.shtml"
-        title: "上海临港新片区芯港集成晶圆制造项目正式开工 (Sina Finance)"
-        date: "2026-06-30"
-      - url: "https://static.cninfo.com.cn/finalpage/2021-09-03/1210968149.PDF"
-        title: "中芯国际关于自愿披露签订合作框架协议的公告 (临港)"
-        date: "2021-09-03"
+      - url: https://static.cninfo.com.cn/finalpage/2021-09-03/1210968149.PDF
+        title: 中芯国际关于自愿披露签订合作框架协议的公告 (临港) (SMIC filing)
+        date: '2021-09-03'
+      - url: https://static.cninfo.com.cn/finalpage/2026-08-27/1225521059.PDF
+        title: 中芯国际 2026年半年度报告 (海外监管公告) — 中芯东方 registered capital and 66.45% stake (SMIC filing)
+        date: '2026-08-27'
+      - url: https://www.federalregister.gov/documents/2020/12/22/2020-28031/addition-of-entities-to-the-entity-list-revision-of-entry-on-the-entity-list-and-removal-of-entities
+        title: Addition of Entities to the Entity List (85 FR 83416), effective 18 Dec 2020, adds SMIC and ten related entities (Federal Register)
+        date: '2020-12-22'
+      - url: https://www.scmp.com/tech/tech-war/article/3147472/chinas-top-chip-maker-smic-build-us9-billion-factory-shanghai-amid
+        title: China's top chip maker SMIC plans US$9 billion plant in Shanghai (SCMP)
+        date: '2021-09-06'
+      - url: https://finance.sina.com.cn/roll/2026-05-20/doc-inhypxkf1660944.shtml
+        title: 从'沙子到芯片'的完整产业生态，上海临港'东方芯港'全产业链集群已然成型 (Sina Finance)
+        date: '2026-05-20'
+      - url: https://finance.sina.com.cn/money/bond/2026-06-30/doc-inifehiu4887824.shtml
+        title: 上海临港新片区芯港集成晶圆制造项目正式开工 (Sina Finance)
+        date: '2026-06-30'
+    last_verified: '2026-11-27'
 
   - id: smic-beijing
     name_en: "SMIC Beijing (Jingcheng)"
@@ -426,7 +429,7 @@ facilities:
     status: "Operational"
     entity_list:
       status: true
-      date_added: "2022-12-15"
+      date_added: '2022-12-16'
       list: "US Commerce BIS"
     equipment_origin:
       domestic_pct: null
@@ -442,24 +445,26 @@ facilities:
       as_of: "2026-07"
       note: "two Wuhan fabs combined, installed; Fab 3 ramping 2H 2026, full-load total >170,000"
     narrative:
-      significance: "China's only advanced 3D NAND producer at national/global scale — founded by Tsinghua Unigroup with $24B in state-linked investment, YMTC reached 128-layer 3D NAND with its own Xtacking architecture before being added to the US Entity List. Filed for a STAR Market IPO in August 2026, with sources disagreeing sharply on valuation — Caixin reported a potential valuation of at least ¥1 trillion ($148B), while other reporting cited a lower $23.6-44.2B range; this tracker states both rather than picking one."
+      significance: "China's leading 3D NAND producer, founded in July 2016 as Tsinghua Unigroup merged its memory operations with XMC and joined a planned US$24 billion state-backed memory complex. YMTC reached 128-layer 3D NAND with its own Xtacking architecture (April 2020) before being added to the US Entity List in December 2022. Its parent, 长江存储控股 (CCSH), filed for a STAR Market IPO in August 2026, disclosing 2025 revenue of ¥631.85亿 and Q1 2026 revenue of ¥470.42亿. Reuters reported on 4 November 2026 that the IPO had been put on hold amid weak markets, with listing possibly slipping to H1 2027; Caixin had earlier reported a potential valuation of at least ¥1 trillion."
       what_it_makes: "3D NAND flash memory chips using XTacking wafer-bonding architecture, plus packaged memory chips and SSDs."
       why_it_matters: "The clearest case of a Chinese chipmaker reaching a genuinely globally competitive memory technology (Xtacking) before US export controls specifically targeted it. BIS cited YMTC's NAND supply to Huawei, and YMTC's earlier addition to BIS's Unverified List without cooperating on an end-use check within the required window, as grounds for the December 2022 Entity List action — this was distinct from the 2023 Huawei Mate 60 Pro teardown, whose memory chips were later identified as SK Hynix parts, not YMTC's. Combined NAND capacity across YMTC's lines was reported around 300,000 wafers/month in 2026."
     milestones:
-      - date: "2016-07-26"
-        event: "YMTC founded by Tsinghua Unigroup with Hubei provincial and Big Fund backing, $24 billion planned investment"
-      - date: "2020-04-01"
-        event: "YMTC introduces 128-layer 3D NAND using Xtacking 2.0 architecture"
-      - date: "2022-12-15"
-        event: "Added to the US Commerce Department's Entity List"
-      - date: "2025-09-05"
-        event: "Third-fab JV company 长存三期（武汉）集成电路有限责任公司 registered with ¥20.72 billion capital — YMTC 50.19%, an Hubei/Wuhan state-vehicle consortium 49.81%"
-      - date: "2026-04-14"
-        event: "Fab 3 building reported complete with over 50% of equipment domestic (including bonding/stacking tools); planned capacity ~100,000 wafers/month, mass production targeted for H2 2026 and a reported ramp toward ~50,000/month in 2027 (Reuters)"
-      - date: "2026-08-20"
-        event: "Completes pre-IPO regulatory tutoring, clearing a procedural hurdle toward a Shanghai STAR Market listing"
-      - date: "2026-08-24"
-        event: "STAR Market accepts YMTC's formal IPO application (acceptance alone does not guarantee listing approval); plans to raise approximately ¥33 billion by issuing 1.98-2.43 billion shares"
+      - date: '2016-07-26'
+        event: Yangtze Memory Technologies Co. (长江存储科技有限责任公司) incorporated in Wuhan, following the Tsinghua Unigroup-XMC memory merger tied to a planned US$24 billion state-backed memory complex
+      - date: '2020-04-13'
+        event: YMTC announces 128-layer 3D NAND (1.33Tb QLC X2-6070 and 512Gb TLC X2-9060) on Xtacking 2.0
+      - date: '2022-12-16'
+        event: Added to the US Commerce Department's Entity List (87 FR 77505, effective 16 Dec 2022, published 19 Dec 2022)
+      - date: '2025-09-05'
+        event: Third-fab JV company 长存三期（武汉）集成电路有限责任公司 registered with ¥20.72 billion capital — YMTC 50.19%, a Hubei/Wuhan state-vehicle consortium 49.81%
+      - date: '2026-04-14'
+        event: Fab 3 building reported complete with over 50% of equipment domestic (including bonding/stacking tools); planned capacity ~100,000 wafers/month, mass production targeted for H2 2026 and a reported ramp toward ~50,000/month in 2027 (Reuters)
+      - date: '2026-08-20'
+        event: Completes pre-IPO regulatory tutoring, clearing a procedural hurdle toward a Shanghai STAR Market listing
+      - date: '2026-08-24'
+        event: STAR Market accepts YMTC's formal IPO application (acceptance alone does not guarantee listing approval); plans to raise approximately ¥33 billion by issuing 1.98-2.43 billion shares
+      - date: '2026-11-04'
+        event: Reuters reports, citing an internal notice, that YMTC has put the IPO's strategic placement on hold amid weak markets; listing could slip to H1 2027. The application remains at the SSE inquiry stage
     complexity:
       technology_difficulty: 4
       foreign_dependence: 4
@@ -471,33 +476,36 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: "https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies"
-        title: "Yangtze Memory Technologies (Wikipedia)"
-        date: "2026-09-28"
-      - url: "https://www.digitimes.com/news/a20221216VL204/us-china-chip-ban-ymtc.html"
-        title: "US adds 36 Chinese entities into Entity List, including YMTC"
-        date: "2022-12-16"
-      - url: "https://asia.nikkei.com/spotlight/most-read-in-2023/huawei-mate-60-pro-teardown-reveals-47-chinese-parts-in-phone"
-        title: "Huawei Mate 60 Pro teardown reveals 47% Chinese parts in phone (confirms SK Hynix, not YMTC, supplied the phone's memory)"
-        date: "2023-09-01"
-      - url: "https://www.tomshardware.com/tech-industry/semiconductors/ymtc-moves-ahead-with-third-fab-in-wuhan-despite-us-sanctions"
-        title: "YMTC moves ahead with third chipmaking fab in Wuhan despite U.S. sanctions"
-        date: "2026-09-28"
-      - url: "https://www.caixinglobal.com/2026-08-20/ymtc-moves-closer-to-shanghai-ipo-102476082.html"
-        title: "YMTC Moves Closer to Shanghai IPO (Caixin Global)"
-        date: "2026-08-20"
-      - url: "https://cn.technode.com/post/2026-08-24/ymtc-shanghai-ipo-33-billion/"
-        title: "长江存储IPO申请获受理，拟募资330亿元 (TechNode China)"
-        date: "2026-08-24"
-      - url: "http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf"
-        title: "长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书 (Shanghai Stock Exchange filing, ¥631.8亿 2025 revenue; ¥470.4亿 Q1-2026)"
-        date: "2026-08-21"
-      - url: "https://m.cls.cn/detail/2144445"
-        title: "长江存储三期落地：注册资本207.2亿元，长控与湖北长晟合资 (财联社)"
-        date: "2025-09-14"
-      - url: "https://technews.tw/2026/07/14/chinas-two-memory-chip-giants-are-spending-heavily-to-expand-production/"
-        title: "中國記憶體雙雄大撒幣擴產，長鑫存儲年底產能直逼美光"
-        date: "2026-07-14"
+      - url: http://static.sse.com.cn/stock/disclosure/announcement/c/202608/002251_20260821_7075.pdf
+        title: 长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书 (SSE filing; YMTC incorporated 2016-07-26; 2025 revenue ¥631.85亿, Q1 2026 ¥470.42亿)
+        date: '2026-08-21'
+      - url: https://www.federalregister.gov/documents/2022/12/19/2022-27151/additions-and-revisions-to-the-entity-list-and-conforming-removal-from-the-unverified-list
+        title: Additions and Revisions to the Entity List and Conforming Removal From the Unverified List (87 FR 77505), effective 16 Dec 2022 (Federal Register)
+        date: '2022-12-19'
+      - url: https://www.ymtc.com/en/news/29.html
+        title: YMTC Introduces 128-Layer 1.33Tb QLC 3D NAND (YMTC press release)
+        date: '2020-04-13'
+      - url: https://www.taipeitimes.com/News/biz/archives/2016/07/27/2003651851
+        title: Tsinghua Unigroup and XMC merging chip operations to create Chinese giant (Bloomberg via Taipei Times)
+        date: '2016-07-27'
+      - url: https://m.cls.cn/detail/2144445
+        title: 长江存储三期落地：注册资本207.2亿元，长控与湖北长晟合资 (财联社)
+        date: '2025-09-14'
+      - url: https://www.tomshardware.com/tech-industry/semiconductors/ymtc-moves-ahead-with-third-fab-in-wuhan-despite-us-sanctions
+        title: YMTC moves ahead with third chipmaking fab in Wuhan despite U.S. sanctions (Tom's Hardware, citing Reuters)
+      - url: https://www.caixinglobal.com/2026-08-20/ymtc-moves-closer-to-shanghai-ipo-102476082.html
+        title: YMTC Moves Closer to Shanghai IPO (Caixin Global)
+        date: '2026-08-20'
+      - url: https://cn.technode.com/post/2026-08-24/ymtc-shanghai-ipo-33-billion/
+        title: 长江存储IPO申请获受理，拟募资330亿元 (TechNode China)
+        date: '2026-08-24'
+      - url: https://finance.technews.tw/2026/11/05/ymtc-puts-its-ipo-plans-on-hold-as-market-conditions-weaken/
+        title: 長江存儲傳已暫停在上海的 IPO 計畫 (TechNews, reporting Reuters of 4 Nov 2026)
+        date: '2026-11-05'
+      - url: https://technews.tw/2026/07/14/chinas-two-memory-chip-giants-are-spending-heavily-to-expand-production/
+        title: 中國記憶體雙雄大撒幣擴產，長鑫存儲年底產能直逼美光 (TechNews)
+        date: '2026-07-14'
+    last_verified: '2026-11-27'
 
   - id: cxmt-hefei
     name_en: "CXMT Hefei"
@@ -539,22 +547,26 @@ facilities:
     narrative:
       significance: "China's leading DRAM maker (long known as Innotron/Hefei Chang Xin before its current name), majority state-controlled via Hefei SASAC and the Big Fund, now the world's fourth-largest DRAM producer by capacity. Went public on the Shanghai STAR Market on 27 July 2026 — China's largest A-share IPO of the year — with total proceeds of ¥66.607 billion at ¥8.66/share; its H1 2026 interim report showed revenue of roughly ¥150.31 billion (+873.6% YoY), placing it fourth in China and fourth globally in DRAM by volume and value."
       what_it_makes: "DRAM chips on 12-inch (300mm) wafers, now including DDR5-capable products."
-      why_it_matters: "DRAM has been China's slower memory story relative to YMTC's NAND — CXMT's rise to fourth-largest globally marks a real capability jump, arriving alongside a January 2025 US Department of Defense listing as a Chinese military-linked entity under Section 1260H — a designation legally distinct from the Commerce Department's Entity List: 1260H does not itself restrict exports, but a subsequent statutory provision (FY2024 NDAA Section 805) bars US Department of Defense contracting with listed entities effective mid-2026. A June 2026 Pentagon update revised the 1260H list further; this tracker has not independently verified CXMT's exact status in that later revision, so the January 2025 addition is recorded as the confirmed fact. Domestic capacity reporting put CXMT above 300,000 wafers/month (DRAM equivalent) in early 2026, targeting roughly 350,000/month by year-end across Hefei, a Shanghai line, and Beijing — nearing contemporaneous estimates of Micron's own monthly capacity — with a second Beijing DRAM fab reportedly in planning as of August 2026."
+      why_it_matters: "DRAM has been China's slower memory story relative to YMTC's NAND. CXMT's rise to fourth-largest globally (Omdia, by capacity, shipments and sales, per its prospectus) marks a real capability jump. It arrived alongside a January 2025 US Department of Defense listing as a Chinese military company under Section 1260H (Federal Register notice of 7 January 2025), a designation legally distinct from the Commerce Department's Entity List. 1260H does not itself restrict exports, but a later statutory provision (FY2024 NDAA Section 805) bars Department of Defense contracting with listed entities from mid-2026. CXMT remains on the list as republished in the Federal Register on 10 June 2026. Its May 2026 prospectus describes three 12-inch DRAM fabs across Hefei and Beijing; domestic capacity reporting put CXMT above 300,000 wafers/month in early 2026, and a second Beijing DRAM fab was reportedly in planning as of August 2026."
     milestones:
-      - date: "2016-05-01"
-        event: "Founded as Innotron Memory / Hefei Chang Xin"
-      - date: "2017-01-01"
-        event: "$7.2 billion investment announced for a 125,000 wafer/month 12-inch DRAM fab"
-      - date: "2025-01-07"
-        event: "Added to the US Department of Defense's Section 1260H list of Chinese military-linked companies (Federal Register notice)"
-      - date: "2026-06-12"
-        event: "STAR Market IPO registration approved; the listing then raises total proceeds of ¥66.607 billion (net ¥66.31 billion, including ~¥36.8 billion of over-subscription) at ¥8.66/share — China's largest A-share IPO of 2026 — with shares up 471% on the first day of listing, 2026-07-27"
-      - date: "2026-08-01"
-        event: "Reported to be planning a second DRAM fab in Beijing"
-      - date: "2026-09-18"
-        event: "Reuters, via Chinese reprints, reports CXMT is preparing to enter NAND flash with an R&D pilot line inside the planned Beijing fab"
-      - date: "2026-09-20"
-        event: "Fifth-generation (G5) DRAM platform declared in production — ~12nm-class half-pitch on ArF immersion multi-patterning — followed by an October 2026 statement that G5/LPDDR6 are in mass production"
+      - date: '2016-06-13'
+        event: Predecessor 合肥智聚集成电路有限公司 incorporated by Hefei state vehicle 合肥才聚; renamed 睿力集成电路有限公司 (Innotron) on 2017-04-17
+      - date: '2017-06-01'
+        event: Hefei fab building completed (June 2017), with equipment installation in 3Q17; trial production later pushed to 3Q18 and mass production to 1H19 (TrendForce)
+      - date: '2025-01-07'
+        event: Added to the US Department of Defense's Section 1260H list of Chinese military companies (Federal Register notice 90 FR 1105)
+      - date: '2026-06-10'
+        event: Retained on the updated Section 1260H list published in the Federal Register (91 FR 35189)
+      - date: '2026-06-12'
+        event: STAR Market IPO registration approved; the listing then raises total proceeds of ¥66.607 billion (net ¥66.31 billion, including ~¥36.8 billion of over-subscription) at ¥8.66/share — China's largest A-share IPO of 2026 — with shares up 471% on the first day of listing, 2026-07-27
+      - date: '2026-08-01'
+        event: Reported to be planning a second DRAM fab in Beijing
+      - date: '2026-09-18'
+        event: Reuters, via Chinese reprints, reports CXMT is preparing to enter NAND flash with an R&D pilot line inside the planned Beijing fab
+      - date: '2026-09-20'
+        event: Fifth-generation (G5) DRAM platform declared in production — ~12nm-class half-pitch on ArF immersion multi-patterning — followed by an October 2026 statement that G5/LPDDR6 are in mass production
+      - date: '2026-09-28'
+        event: 'Board approves ¥18 billion of IPO over-subscription proceeds for two Hefei projects: a ¥24.1 billion DRAM technology R&D project at the Xinqiao 12-inch base and a ¥10.8 billion Phase 2 wafer back-end test base (¥34.9 billion combined); still subject to shareholder approval'
     complexity:
       technology_difficulty: 4
       foreign_dependence: 4
@@ -566,27 +578,34 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: "https://en.wikipedia.org/wiki/ChangXin_Memory_Technologies"
-        title: "ChangXin Memory Technologies (Wikipedia)"
-        date: "2026-09-28"
-      - url: "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002170_20260517_MGLN.pdf"
-        title: "长鑫科技集团股份有限公司 CXMT Corporation 首次公开发行股票并在科创板上市公告 (Shanghai Stock Exchange filing)"
-        date: "2026-05-17"
-      - url: "https://www.21jingji.com/article/20260625/herald/2ae96cf459babea7b4794efa8e88e91f.html"
-        title: "长鑫科技深度报告：从零起步，10年追赶，剑指全球第三！ (21世纪经济报道)"
-        date: "2026-06-25"
-      - url: "https://www.eet-china.com/news/202608044585.html"
-        title: "最新消息：长鑫存储拟在北京建设第二座DRAM工厂！ (电子工程专辑)"
-        date: "2026-08-04"
-      - url: "http://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF"
-        title: "长鑫科技集团股份有限公司 2026年半年度报告 (H1 2026 revenue ¥1503.1亿, +873.6% YoY)"
-        date: "2026-08-29"
-      - url: "https://www.guancha.cn/CaiJing/2026_09_18_901187.shtml"
-        title: "路透：长鑫存储筹备进入NAND市场，北京新厂内设研发试验线 (观察者网编译)"
-        date: "2026-09-18"
-      - url: "https://technews.tw/?p=1326637"
-        title: "中國長鑫存儲 DDR5 良率達 80%，還力拚 2025 年少量生產 HBM2"
-        date: "2025-01-03"
+      - url: https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002170_20260517_MGLN.pdf
+        title: '长鑫科技集团股份有限公司 首次公开发行股票并在科创板上市招股说明书（申报稿） (SSE filing; incorporation 2016-06-13; three 12-inch fabs in Hefei and Beijing; Omdia #1 China, #4 global)'
+        date: '2026-05-17'
+      - url: http://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF
+        title: 长鑫科技集团股份有限公司 2026年半年度报告 (H1 2026 revenue ¥1503.1亿, +873.6% YoY)
+        date: '2026-08-29'
+      - url: https://www.federalregister.gov/documents/2025/01/07/2025-00070/notice-of-availability-of-designation-of-chinese-military-companies
+        title: Notice of Availability of Designation of Chinese Military Companies (90 FR 1105) (Federal Register)
+        date: '2025-01-07'
+      - url: https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies
+        title: Notice of Availability of Designation of Chinese Military Companies (91 FR 35189) — lists ChangXin Memory Technologies (Federal Register)
+        date: '2026-06-10'
+      - url: https://www.trendforce.com/presscenter/news/20180419-9983.html
+        title: Major Chinese memory companies arrange trial production for 2H18 (TrendForce press release)
+        date: '2018-04-19'
+      - url: https://www.21jingji.com/article/20260625/herald/2ae96cf459babea7b4794efa8e88e91f.html
+        title: 长鑫科技深度报告：从零起步，10年追赶，剑指全球第三！ (21世纪经济报道)
+        date: '2026-06-25'
+      - url: https://www.eet-china.com/news/202608044585.html
+        title: 最新消息：长鑫存储拟在北京建设第二座DRAM工厂！ (电子工程专辑)
+        date: '2026-08-04'
+      - url: https://www.guancha.cn/CaiJing/2026_09_18_901187.shtml
+        title: 路透：长鑫存储筹备进入NAND市场，北京新厂内设研发试验线 (观察者网编译 Reuters)
+        date: '2026-09-18'
+      - url: https://www.thepaper.cn/newsDetail_forward_34167057
+        title: 总投资349亿元！长鑫科技拟用180亿元超募资金投资研发和测试两大新项目 (澎湃新闻)
+        date: '2026-09-28'
+    last_verified: '2026-11-27'
 
   - id: nexchip-hefei
     name_en: "Nexchip Hefei"
@@ -628,14 +647,22 @@ facilities:
       as_of: "2025-12"
       note: "designed capacity; actual output 139.0K (100.8% utilisation). Phase IV (55,000/month, 40/28nm) not included"
     narrative:
-      significance: "Mainland China's third-largest foundry by revenue after SMIC and Hua Hong — a Taiwan (Powerchip)-mainland joint venture, a structure now rare given cross-strait tensions. Analyst consensus as of April 2026 projected ¥1.11 billion net profit for the full year (+57.7% YoY), continuing 2025's roughly 24% growth."
+      significance: "Mainland China's third-largest foundry and the world's ninth by 2025 revenue (Frost & Sullivan, as cited in its H-share listing), and the world's largest display-driver IC foundry. It was set up in 2015 by Hefei City Construction and Investment Holding with Taiwan's Powerchip Technology as technology partner, a cross-strait structure now rare. STAR-listed (688249) since May 2023 and listed in Hong Kong on 10 July 2026 (HK$32.3 per H share). FY2025 revenue was ¥108.85亿 (+17.69%) and net profit attributable ¥7.04亿 (+32.16%, helped by a mask-technology transfer; recurring net profit fell 48.77%). In the first three quarters of 2026, revenue was ¥93.1亿 (+14.52%) and net profit attributable ¥4.75亿 (-13.70%)."
       what_it_makes: "Display driver ICs (DDIC) and CMOS image sensors (CIS) on 12-inch wafers — a foundry niche distinct from SMIC/Hua Hong's broader logic focus."
       why_it_matters: "Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-controlled entity through a JV structure, ahead of any Taiwan-specific tracker this project might build later. This entry covers existing operational capacity; the January 2026 fourth-phase expansion (¥35.5 billion, a new 55,000 wafer/month line) is tracked as its own entry, `nexchip-phase4`, since it is actively under construction rather than operational."
     milestones:
-      - date: "2015-05-01"
-        event: "Founded as a joint venture between PSMC (Powerchip) and Hefei City Construction and Investment Holding Group"
-      - date: "2026-01-01"
-        event: "Launches Phase 4: ¥35.5 billion investment in a new 55,000 wafer/month 12-inch line, full capacity targeted end of 2028"
+      - date: '2015-04-27'
+        event: Hefei municipal government signs cooperation framework agreement with Powerchip Technology (力晶科技) for a wafer foundry
+      - date: '2015-05-19'
+        event: 合肥晶合集成电路有限公司 incorporated (Hefei City Construction and Investment Holding as founding shareholder); Powerchip signs equity-participation, management and technology-transfer agreements in October 2015
+      - date: '2023-05-05'
+        event: Lists on the Shanghai STAR Market (688249)
+      - date: '2026-01-01'
+        event: 'Phase 4 construction starts in Hefei Xinzhan zone: ¥35.5 billion, ~55,000 wafers/month 12-inch line for 40/28nm CIS, OLED driver and logic; equipment move-in and first production targeted for Q4 2026, full capacity Q2 2028 (tracked separately as nexchip-phase4)'
+      - date: '2026-07-10'
+        event: H shares list on the Hong Kong Stock Exchange at HK$32.3, making Nexchip the third mainland foundry with an A+H listing after SMIC and Hua Hong
+      - date: '2026-11-05'
+        event: Announces ¥9.1 billion capital increase into Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -647,18 +674,28 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: "https://en.wikipedia.org/wiki/Nexchip"
-        title: "Nexchip (Wikipedia)"
-        date: "2026-09-28"
-      - url: "https://caifuhao.eastmoney.com/news/20260423174626657731640"
-        title: "晶合集成2026一季报深度解析 (东方财富)"
-        date: "2026-04-23"
-      - url: "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf"
-        title: "Nexchip Semiconductor Corporation — H Share Global Offering Prospectus"
-        date: "2026-06-30"
-      - url: "https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF"
-        title: "合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书"
-        date: "2023-04-26"
+      - url: https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF
+        title: 合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书 (incorporated 2015-05-19; Powerchip agreements)
+        date: '2023-04-26'
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf
+        title: Nexchip Semiconductor Corporation — H Share Global Offering Prospectus (HKEX)
+        date: '2026-06-30'
+      - url: https://www.stcn.com/article/detail/3701412.html
+        title: 晶合集成：2025年净利润7.04亿元 同比增长32.16% (证券时报)
+        date: '2026-03-26'
+      - url: https://www.21jingji.com/article/20261026/herald/c4b5a4bcb78a2d72680c4a8aab89f94d.html
+        title: Q3利润剔除汇兑与浮亏后增长超130%！晶合集成发布三季报 (21世纪经济报道)
+        date: '2026-10-26'
+      - url: https://www.cls.cn/detail/2283293
+        title: 总投资355亿！晶合集成四期晶圆厂来了 拟Q4投产 (财联社)
+        date: '2026-02-06'
+      - url: https://www.cls.cn/detail/2526653
+        title: 晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)
+        date: '2026-11-05'
+      - url: https://www.36kr.com/p/3889553955093252
+        title: 800亿港元，最牛'风投之城'合肥又迎'A+H'企业 (直通IPO via 36氪; H-share listing 10 July 2026, Frost & Sullivan ranking)
+        date: '2026-07-10'
+    last_verified: '2026-11-27'
 
   - id: jhicc-jinjiang
     name_en: "JHICC (Fujian Jinhua)"
@@ -698,15 +735,17 @@ facilities:
       note: "installed (current), per 財訊快報 via TechNews; site plan expandable to 100,000"
     narrative:
       significance: "The starkest case of a US export-control action landing directly on a named facility: added to the Entity List in October 2018 amid a Micron trade-secret theft dispute involving JHICC and Taiwan's UMC, just as its DRAM line was nearing production."
-      what_it_makes: "DRAM chips on 12-inch (300mm) wafers, planned capacity of 60,000 wafers/month."
-      why_it_matters: "Widely reported as crippled by the 2018 ban in the years immediately after — a criminal case against JHICC and UMC followed, later resolved without a conviction against JHICC. 2026 Chinese-language industry coverage reconciles the earlier conflicting reports: the fab survived and stabilized at roughly 40,000 wafers/month with an expansion toward 60,000/month underway in 2026, but the five-year setback cost it competitive position — domestic rankings place it around 5th among Chinese memory makers, and coverage describes it as having fallen out of the global DRAM core supply chain entirely. Survival without competitiveness is the more precise read than either the original 'crippled' framing or an assumption of a clean recovery."
+      what_it_makes: "DRAM chips on 12-inch (300mm) wafers, using technology originally licensed from UMC (25nm, moving toward 19nm-class), with the current site plan expandable to 100,000 wafers/month."
+      why_it_matters: "Widely reported as crippled by the 2018 ban in the years immediately after. A US criminal case against JHICC and UMC followed: UMC pleaded guilty in 2020, and a federal judge acquitted JHICC in February 2024, after Micron and JHICC settled their civil litigation in December 2023. JHICC remains on the Entity List. Taiwanese reporting in July 2026 (citing 財訊快報) put output at roughly 50,000 wafers/month, with about 90% of capacity reportedly serving Huawei since 2022. The read is survival without leading-edge competitiveness: neither the original 'crippled' framing nor a clean recovery."
     milestones:
-      - date: "2018-10-30"
-        event: "Added to the US Commerce Department's Entity List amid Micron trade-secret allegations"
-      - date: "2018-11-01"
-        event: "US Attorney's Office files criminal complaint against JHICC and UMC for conspiracy to steal Micron trade secrets"
-      - date: "2026-01-01"
-        event: "Capacity expansion toward 60,000 wafers/month underway, per 2026 domestic industry coverage"
+      - date: '2018-10-30'
+        event: Added to the US Commerce Department's Entity List (83 FR 54519, effective and published 30 Oct 2018) amid Micron trade-secret allegations
+      - date: '2018-11-01'
+        event: US Justice Department unseals indictment charging JHICC, UMC and three individuals with conspiracy to commit economic espionage against Micron, and files a civil suit to block exports
+      - date: '2024-02-27'
+        event: US federal judge acquits JHICC of the economic-espionage and trade-secret charges after a bench trial
+      - date: '2026-07-14'
+        event: Reported at ~50,000 wafers/month, with about 90% of capacity shifted to Huawei-related demand since 2022 (財訊快報 via TechNews)
     complexity:
       technology_difficulty: 3
       foreign_dependence: 5
@@ -718,21 +757,28 @@ facilities:
       original_expected_completion: "2018-09-30"
       date_completion: null
     sources:
-      - url: "https://www.commerce.gov/news/press-releases/2018/10/addition-fujian-jinhua-integrated-circuit-company-ltd-jinhua-entity-list"
-        title: "Addition of Fujian Jinhua Integrated Circuit Company, Ltd (Jinhua) to the Entity List — US Department of Commerce"
-        date: "2018-10-30"
-      - url: "https://zhuanlan.zhihu.com/p/2056339740492878403"
-        title: "370亿建厂，量产前夜被美国'锁死'：福建晋华的血泪十年，给国产芯片留下了什么？ (Zhihu)"
-        date: "2026-09-28"
-      - url: "https://en.wikipedia.org/wiki/Fujian_Jinhua_Integrated_Circuit"
-        title: "Fujian Jinhua Integrated Circuit (Wikipedia)"
-        date: "2026-09-28"
-      - url: "https://technews.tw/2026/07/14/china-huawei-jhicc-dram/"
-        title: "華為跨足 DRAM 製造！借力福建晉華技術，攜昇維旭、地方政府拚供應鏈自主"
-        date: "2026-07-14"
-      - url: "https://techinsights.com/ko/node/60764"
-        title: "JHICC CA4S8G16V 25nm 8Gb DDR4 DRAM Array Process Analysis"
-        date: "2025-11-25"
+      - url: https://www.federalregister.gov/documents/2018/10/30/2018-23693/addition-of-an-entity-to-the-entity-list
+        title: Addition of an Entity to the Entity List (83 FR 54519) — Fujian Jinhua (Federal Register)
+        date: '2018-10-30'
+      - url: https://www.commerce.gov/news/press-releases/2018/10/addition-fujian-jinhua-integrated-circuit-company-ltd-jinhua-entity-list
+        title: Addition of Fujian Jinhua Integrated Circuit Company, Ltd (Jinhua) to the Entity List — US Department of Commerce
+        date: '2018-10-29'
+      - url: https://www.justice.gov/opa/pr/prc-state-owned-company-taiwan-company-and-three-individuals-charged-economic-espionage
+        title: PRC State-Owned Company, Taiwan Company, and Three Individuals Charged With Economic Espionage (US DOJ)
+        date: '2018-11-01'
+      - url: https://amp.scmp.com/news/world/united-states-canada/article/3253436/chinese-chip-maker-cleared-spying-charges-us-criminal-trade-secrets-case
+        title: Chinese chip maker cleared of spying charges in US criminal trade secrets case (SCMP)
+        date: '2024-02-28'
+      - url: https://www.trendforce.com/presscenter/news/20180419-9983.html
+        title: 'TrendForce: JHICC and Innotron delay trial production; JHICC fab US$5.3 billion (TrendForce press release)'
+        date: '2018-04-19'
+      - url: https://technews.tw/2026/07/14/china-huawei-jhicc-dram/
+        title: 華為跨足 DRAM 製造！借力福建晉華技術，攜昇維旭、地方政府拚供應鏈自主 (TechNews, citing 財訊快報)
+        date: '2026-07-14'
+      - url: https://techinsights.com/ko/node/60764
+        title: JHICC CA4S8G16V 25nm 8Gb DDR4 DRAM Array Process Analysis (TechInsights)
+        date: '2025-11-25'
+    last_verified: '2026-11-27'
 
   - id: sien-qingdao
     name_en: "SiEn Qingdao"
@@ -1314,12 +1360,18 @@ facilities:
       - {year: 2018, node: "16nm FinFET (Fab 16 opening/mass-production ceremony 31 Oct 2018)"}
       - {year: 2022, node: "28nm (new capacity opening from 2H 2022)"}
     narrative:
-      significance: "TSMC's only 12-inch (300mm) fab in mainland China, producing 16nm and other mature-node chips — reported to contribute roughly 2.4% of TSMC's overall revenue per its 2024 annual report. Received a US annual export license (not individual per-shipment licenses) for chipmaking tool imports in early 2026, part of a broader shift from one-off vendor licensing to annual review for allied-country fabs operating in China."
+      significance: "TSMC's only 12-inch (300mm) fab in mainland China (Fab 16), producing 16nm/12nm-class and 28nm mature-node chips. TSMC's 2024 annual report was reported to put Nanjing at roughly 2.4% of company revenue. In September 2025 Washington revoked the fab's Validated End-User (VEU) status effective 31 December 2025, and TSMC then received a one-year (calendar 2026) US export licence for US-controlled tools, replacing individual vendor licences."
       what_it_makes: "12-inch (300mm) wafers at 16nm and other mature process nodes — intentionally kept well behind TSMC's leading-edge Taiwan/Arizona/Japan nodes."
-      why_it_matters: "The clearest example in this tracker of a foreign advanced-foundry leader operating a deliberately mature-node-only fab in China — TSMC has kept Nanjing's technology multiple generations behind its frontier nodes elsewhere, widely read as a deliberate choice to maintain a China manufacturing presence without exposing leading-edge process technology to export-control or diversion risk."
+      why_it_matters: "The clearest example in this tracker of a foreign leading-edge foundry operating a deliberately mature-node-only fab in China. Nanjing stays multiple generations behind TSMC's frontier nodes, and its US tool supply now depends on an annual licence that runs only through 2026. Renewal for 2027 had not been reported as of late November 2026."
     milestones:
-      - date: "2026-01-01"
-        event: "US Commerce Department grants TSMC Nanjing an annual export license for US-origin chipmaking tools, replacing individual per-shipment vendor licenses"
+      - date: '2018-10-31'
+        event: Fab 16 opening and 16nm FinFET mass-production ceremony
+      - date: '2022-12-21'
+        event: TSMC says the 28nm expansion at Nanjing is proceeding as planned, denying reports of a pause
+      - date: '2025-09-02'
+        event: TSMC says the US Government has notified it that TSMC Nanjing's VEU authorisation will be revoked effective 31 December 2025 (reported 3 Sept 2025)
+      - date: '2026-01-01'
+        event: TSMC announces a US annual export licence covering US export-controlled items for TSMC Nanjing, issued before the VEU expiry, replacing individual per-shipment vendor licences for 2026
     complexity:
       technology_difficulty: 3
       foreign_dependence: 2
@@ -1331,18 +1383,22 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: "https://www.cnbc.com/2026/01/01/us-grants-tsmc-licence-to-import-us-chipmaking-tools-into-china.html"
-        title: "U.S. grants TSMC annual licence to import U.S. chipmaking tools into China (CNBC)"
-        date: "2026-01-01"
-      - url: "https://www.scmp.com/tech/big-tech/article/3338380/us-grants-tsmc-annual-licence-import-american-chipmaking-tools-china"
-        title: "US grants TSMC annual licence to import American chipmaking tools into China (SCMP)"
-        date: "2026-01-01"
-      - url: "https://www.chinaflashmarket.com/a/163771"
-        title: "台积电南京12吋晶圆厂量产，2020年月产能达2万片"
-        date: "2018-11-01"
-      - url: "https://www.ithome.com/0/662/580.htm"
-        title: "台积电回应\"南京厂扩产暂停\"传闻：按计划进行"
-        date: "2022-12-21"
+      - url: https://www.yahoo.com/news/articles/us-grants-annual-approval-tsmc-202736102.html
+        title: US grants annual approval to TSMC for chipmaking tool exports to China (Reuters via Yahoo)
+        date: '2026-01-01'
+      - url: https://www.cnbc.com/2026/01/01/us-grants-tsmc-licence-to-import-us-chipmaking-tools-into-china.html
+        title: U.S. grants TSMC annual licence to import U.S. chipmaking tools into China (CNBC)
+        date: '2026-01-01'
+      - url: https://www.theregister.com/2025/09/03/trump_tsmc_china/
+        title: "Absolutely fabless: Trump derails TSMC's China chip-building effort (The Register) — VEU revoked effective 31 Dec 2025"
+        date: '2025-09-03'
+      - url: https://www.chinaflashmarket.com/a/163771
+        title: 台积电南京12吋晶圆厂量产，2020年月产能达2万片 (中国闪存市场)
+        date: '2018-11-01'
+      - url: https://www.ithome.com/0/662/580.htm
+        title: 台积电回应'南京厂扩产暂停'传闻：按计划进行 (IT之家)
+        date: '2022-12-21'
+    last_verified: '2026-11-27'
 
   - id: tsmc-shanghai
     name_en: "TSMC Shanghai"
@@ -1375,14 +1431,14 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "TSMC's original mainland China manufacturing site — Fab 10, a greenfield 200mm fab in the Songjiang Industrial Zone that began trial production on 1 August 2004 (build cost ~$1.3B per the Wikipedia fab-list; ~74,000 wafers/month planning figure), serving legacy-node analog/sensor/mixed-signal demand and still listed on TSMC's official fab-capacity disclosure in 2025 as one of two overseas 8-inch fabs. Node/wafer specifics are now confirmed against the Wikipedia dump cross-check; current capacity figures are not verified."
+      significance: "TSMC's original mainland China manufacturing site: Fab 10, a 200mm fab in the Songjiang Industrial Zone that began trial production in August 2004. It still appears on TSMC's official fab-capacity disclosure as 'TSMC China Company Limited', one of TSMC's 8-inch fabs. Build cost (~$1.3B) and a ~74,000 wafers/month planning figure circulate from secondary compilations and are not verified against TSMC filings; current capacity is not disclosed."
       what_it_makes: "0.25µm–0.11µm-class 200mm foundry wafers — analog, sensor and mixed-signal legacy work, multiple generations behind TSMC's frontier nodes."
-      why_it_matters: "Alongside Nanjing, establishes that TSMC's mainland footprint is deliberately confined to mature/legacy process technology. Not affected by TSMC's Aug 2025 6-inch-exit/8-inch-consolidation plan (which targets Taiwan fabs Fab 5/2, with no verified closure of Fab 10 as of late 2026); it operates under the same annual US tool-export license granted to Nanjing in January 2026."
+      why_it_matters: "Alongside Nanjing, establishes that TSMC's mainland footprint is confined to mature and legacy process technology. TSMC said in August 2025 that it would exit 6-inch manufacturing within two years and keep consolidating 8-inch capacity; 2026 reports describe a plan to move about 80% of its 8-inch output to affiliate Vanguard (VIS). None of the reports I found names Fab 10, and no closure of the Shanghai fab has been verified as of late 2026. The January 2026 US annual tool-export licence covers TSMC Nanjing only, per TSMC's statement; the Shanghai fab was not a VEU site."
     milestones:
-      - date: "2004-08-01"
-        event: "Fab 10 (Songjiang) trial production begins — TSMC's first mainland fab"
-      - date: "2026-01-01"
-        event: "Granted US annual export licence for chipmaking tools to China (shared regime with Nanjing)"
+      - date: '2004-08-01'
+        event: Fab 10 (Songjiang) trial production begins — TSMC's first mainland fab
+      - date: '2026-02-10'
+        event: Reports (Economic Daily News via TrendForce) say TSMC will shift about 80% of its ~5 million wafers/year 8-inch output to affiliate VIS over the coming years; specific fabs not named
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -1394,15 +1450,21 @@ facilities:
       original_expected_completion: null
       date_completion: "2004-08-01"
     sources:
-      - url: "https://www.cnbc.com/2026-01-01/us-grants-tsmc-licence-to-import-us-chipmaking-tools-into-china.html"
-        title: "U.S. grants TSMC annual licence to import U.S. chipmaking tools into China (CNBC) — notes TSMC 'also has a chipmaking plant in Shanghai'"
-        date: "2026-01-01"
-      - url: "https://www.digitimes.com/news/a20040806PR202.html"
-        title: "TSMC Shanghai begins trial production at 8-inch Fab 10 (DigiTimes)"
-        date: "2004-08-06"
-      - url: "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity"
-        title: "TSMC Fab Capacity disclosure — 'TSMC China Company Limited' listed as overseas 8-inch fab"
-        date: "2025-12-31"
+      - url: https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity
+        title: TSMC Fab Capacity disclosure — 'TSMC China Company Limited' listed as one 8-inch wafer fab (TSMC)
+      - url: https://www.digitimes.com/news/a20040806PR202.html
+        title: TSMC Shanghai begins trial production at 8-inch Fab 10 (DigiTimes)
+        date: '2004-08-06'
+      - url: https://www.trendforce.com/news/2026/02/10/news-tsmc-reportedly-set-to-shift-80-of-8-inch-output-to-affiliate-vis-doubling-its-capacity/
+        title: TSMC Reportedly Set to Shift 80% of 8-inch Output to Affiliate VIS (TrendForce)
+        date: '2026-02-10'
+      - url: https://trendforce.com/news/2026/11/03/news-samsung-reportedly-to-exit-8-inch-foundry-by-2030-as-tsmc-also-cuts-capacity
+        title: Samsung Reportedly to Exit 8-inch Foundry by 2030 as TSMC Also Cuts Capacity (TrendForce)
+        date: '2026-11-03'
+      - url: https://www.yahoo.com/news/articles/us-grants-annual-approval-tsmc-202736102.html
+        title: US grants annual approval to TSMC for chipmaking tool exports to China — licence covers TSMC Nanjing (Reuters via Yahoo)
+        date: '2026-01-01'
+    last_verified: '2026-11-27'
 
   - id: umc-xiamen
     name_en: "UMC Xiamen (United Semiconductor)"
@@ -1479,8 +1541,8 @@ facilities:
     category: "State-Backed"
     capability: "12-inch (300mm) DRAM wafer fab — DDR5, LPDDR5X, and HBM3"
     investment:
-      total_rmb_100m: 345
-      source: "Local Govt"
+      total_rmb_100m: null
+      source: "Not disclosed"
     status: "Under Construction"
     entity_list:
       status: false
@@ -1492,14 +1554,16 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "A genuinely new DRAM mega-fab, separate from CXMT's Hefei headquarters site, entering substantive construction in March 2026 — this tracker did not capture it in an earlier pass, and it is one of the single largest individual under-construction projects in this entire dataset. Planned monthly capacity of 400,000-600,000 wafers would be 2-3x CXMT's existing Hefei output."
-      what_it_makes: "High-end DDR5 and LPDDR5X DRAM, plus a dedicated HBM3 line (50,000 wafers/month of the planned total) aimed at AI compute, server, and automotive-grade demand."
-      why_it_matters: "If completed on the stated schedule, this single fab would roughly double CXMT's total DRAM capacity and push the company further up the global DRAM ranking — concrete evidence that the 'many fabs under construction' reality in China is larger than a facility-by-facility reading of status fields that lag real-time news can capture without active, repeated rechecking."
+      significance: "A new CXMT DRAM fab in Shanghai, separate from its Hefei headquarters site, reported by Nikkei Asia (via Tom's Hardware, February 2026) as planned at two to three times the capacity of the Hefei base, with tool move-in in the second half of 2026 and volume production targeted for 2027. CXMT's May 2026 prospectus lists only Hefei and Beijing fabs and gives no Shanghai fab budget. The widely repeated '¥34.5 billion' figure matches the total of CXMT's three IPO fundraising projects (¥345亿), not a disclosed Shanghai fab budget."
+      what_it_makes: "DRAM for server, PC and automotive markets, with dedicated HBM3 lines reported by Nikkei. A separate CXMT HBM packaging plant in Shanghai was reported by Bloomberg in 2024 (≥¥17.1 billion, target 2026)."
+      why_it_matters: "If completed on the reported schedule, this single fab would substantially enlarge CXMT's DRAM capacity and push it further up the global ranking. It also shows that status fields lag real-time news unless they are rechecked. The fab's investment and capacity figures circulate mainly through self-media, so they are not adopted here."
     milestones:
-      - date: "2026-03-01"
-        event: "Project enters substantive construction progress"
-      - date: "2026-09-28"
-        event: "CXMT announces it will deploy ¥18 billion of IPO over-subscription proceeds toward DRAM R&D and a Phase 2 back-end (wafer test) base, part of a combined ¥34.9 billion in related investment"
+      - date: '2026-02-04'
+        event: Nikkei Asia (via Tom's Hardware) reports the Shanghai fab at 2-3x Hefei capacity, tools from 2H 2026, volume production 2027, with dedicated HBM3 lines
+      - date: '2026-03-01'
+        event: Project reported to enter substantive construction (self-media reporting; not confirmed by CXMT or strong press)
+      - date: '2026-11-25'
+        event: Tom's Hardware's 2026 memory-industry survey lists the Shanghai fab as under construction, tools 2H 2026, volume 2027
     complexity:
       technology_difficulty: 4
       foreign_dependence: 3
@@ -1511,15 +1575,19 @@ facilities:
       original_expected_completion: "2028-12-31"
       date_completion: null
     sources:
-      - url: "https://www.toutiao.com/article/7602594871840490030/"
-        title: "长鑫存储上海新厂2027年投产，将填补哪些高端DRAM空白？ (今日头条)"
-        date: "2026-09-28"
-      - url: "https://www.esmchina.com/news/14639.html"
-        title: "长鑫存储宣布349亿元重大项目投资 (国际电子商情)"
-        date: "2026-09-28"
-      - url: "https://news.qq.com/rain/a/20260929A035RG00"
-        title: "超募368亿！长鑫180亿加码DRAM研发与测试！ (腾讯新闻)"
-        date: "2026-09-29"
+      - url: https://www.tomshardware.com/pc-components/dram/chinas-cxmt-and-ymtc-to-expand-memory-output
+        title: China's CXMT and YMTC to increase memory output — two new fabs could close the gap with the 'big three' (Tom's Hardware, citing Nikkei Asia)
+        date: '2026-02-04'
+      - url: https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache
+        title: The state of China's memory industry in 2026 — CXMT and YMTC are booming, but HBM remains a headache (Tom's Hardware)
+        date: '2026-11-25'
+      - url: https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002170_20260517_MGLN.pdf
+        title: 长鑫科技 招股说明书（申报稿） — fundraising projects total ¥345亿; fabs listed in Hefei and Beijing (SSE filing)
+        date: '2026-05-17'
+      - url: https://www.thepaper.cn/newsDetail_forward_34167057
+        title: 总投资349亿元！长鑫科技拟用180亿元超募资金投资研发和测试两大新项目 (澎湃新闻) — projects located in Hefei
+        date: '2026-09-28'
+    last_verified: '2026-11-27'
 
   - id: xian-chipyear-era
     name_en: "Chipyear Era Xi'an (8-inch Power Semiconductor Line)"
@@ -1782,18 +1850,22 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "Missed in this tracker's earlier passes despite being the world's first company to mass-produce 8-inch silicon-based GaN wafers and, by one 2023 estimate, holder of roughly 42.4% of the global GaN power semiconductor market — illustrating a gap in this tracker's own coverage: it has focused heavily on silicon logic and memory, and had zero entries of type 'Compound Semiconductor' until this one, despite that category existing in the schema since Phase 1. Founded December 17, 2015 by chairperson Luo Weiwei; listed on the Hong Kong Stock Exchange (02577.HK) on December 30, 2024."
+      significance: "The world's first company to mass-produce 8-inch GaN-on-Si wafers, and ranked first globally among GaN power semiconductor companies in 2023 by equivalent discrete-chip shipments (42.4% share), both per Frost & Sullivan as cited in its prospectus. This was the tracker's first 'Compound Semiconductor' entry, a reminder that coverage had leaned heavily on silicon logic and memory. The group began in December 2015 in Zhuhai (Inno Zhuhai, founded by Dr Luo Weiwei); the Suzhou parent company was established in July 2017, and its Suzhou plant, described by Frost & Sullivan as the world's largest 8-inch GaN-on-Si fab, began production in October 2021. Listed on the Hong Kong Stock Exchange (02577.HK) on 30 December 2024. FY2025 revenue was ¥1,213.3 million (+46.3%) with a loss of ¥840.5 million; H1 2026 revenue was ¥833.6 million (+50.6%) with a loss of ¥309.1 million and positive operating cash flow of ¥168.6 million."
       what_it_makes: "Gallium nitride (GaN) power semiconductors — not silicon — for AI data center power supplies, automotive (EV), and fast-charging applications. An IDM (integrated device manufacturer): Innoscience designs, fabricates, and packages its own chips rather than using a foundry."
       why_it_matters: "GaN is a materially different technology bet from the silicon-based story that dominates most of this tracker — it targets power efficiency (AI data center power delivery, EV inverters) rather than logic density or export-control-constrained lithography, and China's GaN leadership is comparatively undercovered relative to its advanced-logic and memory narratives despite Innoscience's genuine global market-share lead."
     milestones:
-      - date: "2015-12-17"
-        event: "Founded in Suzhou (Wujiang District) by Luo Weiwei"
-      - date: "2024-12-30"
-        event: "Lists on the Hong Kong Stock Exchange (02577.HK)"
-      - date: "2026-08-29"
-        event: "Reports H1 2026 revenue of ¥834 million (+50.6% YoY) and a narrowed net loss of ¥309 million (-27.9% YoY), alongside reaching positive operating cash flow for the first time"
-      - date: "2026-12-31"
-        event: "Targeted completion of an 8-inch GaN capacity expansion from 13,000 to 20,000 wafers/month"
+      - date: '2015-12-17'
+        event: Inno Zhuhai, the group's first entity, established in Zhuhai with Dr Luo Weiwei as founder
+      - date: '2017-07-21'
+        event: Innoscience (Suzhou) Technology, the listed parent, established in Suzhou (Wujiang)
+      - date: '2021-10-01'
+        event: Suzhou 8-inch GaN-on-Si plant completes construction and begins production
+      - date: '2024-12-30'
+        event: Lists on the Hong Kong Stock Exchange (02577.HK)
+      - date: '2025-12-31'
+        event: Wafer capacity reaches 20,000 wafers/month by end-2025, per the FY2025 results announcement (IPO plan targets 70,000/month by end-2029)
+      - date: '2026-08-28'
+        event: Reports H1 2026 revenue of ¥833.6 million (+50.6% YoY) and a narrowed loss of ¥309.1 million, with operating cash flow positive (¥168.6 million) for the first time
     complexity:
       technology_difficulty: 4
       foreign_dependence: 2
@@ -1805,15 +1877,25 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: "https://en.wikipedia.org/wiki/Innoscience"
-        title: "Innoscience (Wikipedia)"
-        date: "2026-09-28"
-      - url: "https://news.qq.com/rain/a/20260829A00N2A00"
-        title: "英诺赛科发布中期业绩 销售收入同比增长50.6%至8.34亿元 实现经营净现金流转正里程碑 (腾讯新闻)"
-        date: "2026-08-29"
-      - url: "https://www.eet-china.com/news/202507143854.html"
-        title: "英诺赛科扩产：8英寸氮化镓晶圆产能年底将达到每月20000片 (电子工程专辑)"
-        date: "2026-09-28"
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1218/2024121800031.pdf
+        title: InnoScience (Suzhou) Technology Holding — Global Offering prospectus (HKEX; history, Frost & Sullivan market share)
+        date: '2024-12-18'
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032704478.pdf
+        title: Innoscience — Announcement of Annual Results for the Year Ended December 31, 2025 (HKEX)
+        date: '2026-03-27'
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082803672.pdf
+        title: Innoscience — Announcement of Interim Results for the Six Months Ended 30 June 2026 (HKEX)
+        date: '2026-08-28'
+      - url: https://www.cls.cn/detail/2469031
+        title: 英诺赛科上半年营收猛增50.6%！氮化镓高端应用市场起飞 (财联社)
+        date: '2026-08-31'
+    last_verified: '2026-11-27'
+    capacity:
+      basis: installed
+      wafers_per_month: 20000
+      wafer_size: 200mm
+      as_of: 2025-12
+      note: group 8-inch GaN-on-Si wafer capacity, per FY2025 annual results; IPO proceeds plan targets 70,000/month by end-2029
 
   - id: cansemi-guangzhou
     name_en: "CanSemi (Guangzhou)"
@@ -2114,14 +2196,18 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "Reported as China's first domestic automotive-grade 12-inch power-semiconductor fab, from China Resources' CR Micro — the country's largest IDM power-semi maker (MOSFET #1 domestically). Hit its 30,000 wafers/month output target in August 2025, roughly 18 months ahead of plan."
+      significance: "Runxi Micro's 12-inch automotive-grade power-semiconductor line in Chongqing, an associate (参股) of China Resources' CR Micro, the domestic power-semi IDM leader. CR Micro holds 19%, with Big Fund II and Chongqing Xiyong vehicles holding the rest, and chairs the board. The line reached 30,000 wafers/month in 2025, and CR Micro's 2025 annual report targets high utilisation through 2026 with further capacity expansion under the investment plan."
       what_it_makes: "12-inch power wafers: automotive/industrial MOSFETs and IGBTs feeding CR Micro's module business and EV/PV/storage customers."
-      why_it_matters: "Evidence that China's power-semi migration to 12-inch wafers (the global industry's current cost frontier) is happening at scale and ahead of schedule; July 2026 reporting had CR Micro raising prices across categories ~15% amid 9-month order books — the 2026 power-semi shortage cycle in one company."
+      why_it_matters: "Evidence that China's power-semi migration to 12-inch wafers (the global industry's current cost frontier) is happening at scale. CR Micro's 2026 interim report says overall utilisation was close to full and it adjusted product prices, with SGT MOSFET revenue up 40% on the strength of the Chongqing 12-inch platform and the G7 IGBT platform (650-1200V) in volume production."
     milestones:
-      - date: "2021-06-07"
-        event: "¥7.55 billion 12-inch power line (Runxi Micro) announced; registered capital ¥5 billion (CR 19%, Big Fund II and Chongqing Xiyong holders)"
-      - date: "2025-08-01"
-        event: "30,000 wafers/month output achieved, ~18 months ahead of schedule"
+      - date: '2021-06-07'
+        event: ¥7.55 billion 12-inch power line (Runxi Micro) announced; registered capital ¥5 billion (CR 19%, Big Fund II and Chongqing Xiyong holders)
+      - date: '2025-08-01'
+        event: 30,000 wafers/month output achieved
+      - date: '2026-04-25'
+        event: 'CR Micro 2025 annual report: Chongqing 12-inch line at ~30,000/month, to keep high utilisation in 2026 and expand capacity further per the investment plan'
+      - date: '2026-08-25'
+        event: 'CR Micro 2026 interim report: utilisation near full, prices adjusted; SGT MOSFET revenue +40% on the Chongqing 12-inch platform'
     complexity:
       technology_difficulty: 2
       foreign_dependence: 3
@@ -2133,12 +2219,25 @@ facilities:
       original_expected_completion: null
       date_completion: "2025-08-01"
     sources:
-      - url: "https://stcn.com/article/detail/382164.html"
-        title: "华润微子公司拟投建12吋功率半导体晶圆生产线 预计投资75.5亿元 (证券时报)"
-        date: "2021-06-07"
-      - url: "https://www.eet-china.com/mp/a437365.html"
-        title: "30000片！华润微电子重庆12吋项目提前达成目标 (电子工程专辑)"
-        date: "2025-09-11"
+      - url: https://stcn.com/article/detail/382164.html
+        title: 华润微子公司拟投建12吋功率半导体晶圆生产线 预计投资75.5亿元 (证券时报)
+        date: '2021-06-07'
+      - url: http://static.cninfo.com.cn/finalpage/2026-04-25/1225190439.PDF
+        title: 华润微电子有限公司 2025年年度报告 (CR Micro filing)
+        date: '2026-04-25'
+      - url: http://static.cninfo.com.cn/finalpage/2026-08-25/1225497330.PDF
+        title: 华润微电子有限公司 2026年半年度报告 (CR Micro filing)
+        date: '2026-08-25'
+      - url: https://www.eet-china.com/mp/a437365.html
+        title: 30000片！华润微电子重庆12吋项目提前达成目标 (电子工程专辑)
+        date: '2025-09-11'
+    last_verified: '2026-11-27'
+    capacity:
+      basis: installed
+      wafers_per_month: 30000
+      wafer_size: 300mm
+      as_of: 2026-06
+      note: per CR Micro 2025 annual report and 2026 interim report (参股 Chongqing 12-inch line ~30,000/month); further expansion planned per the investment plan
 
   - id: crmicro-shenzhen
     name_en: "CR Micro Shenzhen (Runpeng 12-inch Analog Line)"
@@ -2228,18 +2327,24 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "The Xiamen campus of Silan — China's flagship private power-semi IDM — stacks a 12-inch silicon power fab (¥7 billion first line, in production since December 2020, 2025 output 637,400 wafers) alongside a 6-inch SiC line; two further lines are now in motion at the same campus: the ¥12 billion 8-inch SiC fab (士兰集宏) and ¥20 billion 12-inch high-end analog fab (士兰集华). Investment figure tracked here is the Jike 12-inch project total (¥7bn phase 1 + ¥5bn/¥2bn expansions ≈¥15bn of the ¥17bn two-line plan); the newer phases are covered in milestones."
+      significance: "The Xiamen campus of Silan, China's flagship private power-semi IDM. It stacks a 12-inch silicon power fab (士兰集科, a Silan associate; in production since December 2020, 637,400 wafers output in 2025 and 394,500 in H1 2026 at full load) alongside a 6-inch SiC line (士兰明镓, 10,000 wafers/month, near full). Two newer lines share the campus. The 8-inch SiC fab 士兰集宏 (phase 1 ¥7 billion; Silan 25.18%) reached line-through in Q4 2025, entered formal production in July 2026, and had 5,000 wafers/month in volume production with expansion to 10,000 under way. The ¥20 billion 12-inch high-end analog fab 士兰集华 (two ¥10 billion phases, 540,000 wafers/year at full build) broke ground in January 2026 and was deconsolidated in April 2026 when Silan's stake fell to 29.55%. The investment figure tracked here is the Jike 12-inch project total."
       what_it_makes: "IGBT/MOSFET power chips for EV main drives, PV and industrial IPM modules; SiC devices; MEMS sensors."
-      why_it_matters: "IPM modules exceeding 250 million units shipped in 2025 (+47%) show a Chinese IDM supplying white goods and cars from wafer up; the January 2026 dual event (集宏 8-inch SiC line-out ceremony + 集华 12-inch analog groundbreaking, reported as China's first fully self-IP 8-inch SiC power line) extends the same campus into the two most strategic specialty segments."
+      why_it_matters: "IPM module revenue reached ¥36.48 billion in 2025 (+25%), and more than 250 million Silan IPMs went into domestic white goods that year. That shows a Chinese IDM supplying white goods and cars from wafer up. The 集宏 8-inch SiC line (in formal production since July 2026) and the 集华 12-inch analog line extend the same campus into the two most strategic specialty segments, though Silan holds minority stakes in both."
     milestones:
-      - date: "2020-12-21"
-        event: "Jike 12-inch power line formally enters production (90nm, phase 1 40,000 wafers/month)"
-      - date: "2024-05-21"
-        event: "¥12 billion 8-inch SiC project (士兰集宏) signed with Xiamen city"
-      - date: "2025-10-18"
-        event: "¥20 billion 12-inch high-end analog project (士兰集华) signed (phase 1 ¥10 billion, 45,000 wafers/month planned)"
-      - date: "2026-01-04"
-        event: "集宏 8-inch SiC line-out ceremony (trial production since Nov 2025) + 集华 12-inch groundbreaking, same day"
+      - date: '2020-12-21'
+        event: Jike 12-inch power line formally enters production (90nm, phase 1 40,000 wafers/month)
+      - date: '2024-05-21'
+        event: ¥12 billion 8-inch SiC project (士兰集宏) signed with Xiamen city
+      - date: '2025-10-18'
+        event: ¥20 billion 12-inch high-end analog project (士兰集华) signed (two ¥10 billion phases, 540,000 wafers/year at full build)
+      - date: '2026-01-04'
+        event: 集宏 8-inch SiC line-out ceremony (trial production since Nov 2025) + 集华 12-inch groundbreaking, same day
+      - date: '2026-04-28'
+        event: 士兰集华 deconsolidated after other investors complete subscriptions; Silan's stake falls from 100% to 29.55%
+      - date: '2026-07-01'
+        event: 士兰集宏 8-inch SiC line enters formal production; 5,000 wafers/month in volume production, expansion to 10,000/month under way
+      - date: '2026-08-25'
+        event: 'Silan H1 2026 report: 士兰集科 at full load, 394,500 12-inch wafers output (+32%), revenue ¥1.886 billion (+27%)'
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -2251,15 +2356,28 @@ facilities:
       original_expected_completion: null
       date_completion: "2020-12-21"
     sources:
-      - url: "https://www.silan.com.cn/news/details/78.html"
-        title: "12吋芯片生产线今日正式投产 (士兰微官网)"
-        date: "2020-12-21"
-      - url: "https://www.silan.com.cn/index.php/news/details/286.html"
-        title: "双线里程碑：8英寸碳化硅通线暨12英寸高端模拟开工 (士兰微官网)"
-        date: "2026-01-05"
-      - url: "https://www.xm.gov.cn/xmyw/202510/t20251019_2960816.htm"
-        title: "总投资200亿士兰微新项目签约落地厦门 (厦门市政府)"
-        date: "2025-10-19"
+      - url: https://www.silan.com.cn/news/details/78.html
+        title: 12吋芯片生产线今日正式投产 (士兰微官网)
+        date: '2020-12-21'
+      - url: https://www.silan.com.cn/index.php/news/details/286.html
+        title: 双线里程碑：8英寸碳化硅通线暨12英寸高端模拟开工 (士兰微官网)
+        date: '2026-01-05'
+      - url: https://www.xm.gov.cn/xmyw/202510/t20251019_2960816.htm
+        title: 总投资200亿士兰微新项目签约落地厦门 (厦门市政府)
+        date: '2025-10-19'
+      - url: http://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF
+        title: 杭州士兰微电子股份有限公司 2025年年度报告 (Silan filing; 士兰集科 2025 output 63.74万片, IPM revenue ¥36.48亿)
+        date: '2026-04-25'
+      - url: http://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF
+        title: 杭州士兰微电子股份有限公司 2026年半年度报告 (Silan filing)
+        date: '2026-08-25'
+    last_verified: '2026-11-27'
+    capacity:
+      basis: installed
+      wafers_per_month: 65000
+      wafer_size: 300mm
+      as_of: 2026-06
+      note: 士兰集科 12-inch line only; derived from H1 2026 output of 394,500 wafers at full load (~65,750/month). 士兰明镓 6-inch SiC 10,000/month and 士兰集宏 8-inch SiC 5,000/month (expanding to 10,000) not included
 
   - id: xmc-wuhan
     name_en: "XMC Wuhan (Wuhan Xinxin)"
@@ -2786,18 +2904,20 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "A national manufacturing-innovation center approved by MIIT (October 2017), led by Accelink under CICT; its 12-inch silicon-photonics tape-out platform commissioned in Optics Valley in November 2025 — running on a fully domestic toolset (announced September 2025) with a commercial-grade 40nm PDK — makes it the only national-level platform for domesticized optoelectronic chip wafer R&D."
-      what_it_makes: "Optical-communication and opto-AI chips on 200/300mm wafers: demo silicon-photonic interconnect chips (1.6T, 2T chiplet), 170GHz thin-film-lithium-niobate modulator (March 2026), MPW shuttle services for 300+ organizations."
+      significance: "A national manufacturing-innovation centre approved by MIIT (October 2017), led by Accelink under CICT. Its 12-inch silicon-photonics tape-out platform, built on a 40nm CMOS/SOI process with a fully domestic PDK/TDK/ADK toolkit (released September 2025), was commissioned in Optics Valley in November 2025. In April 2026 the centre was marketing it as China's first commercial 12-inch silicon-photonics wafer tape-out service (the centre's own description)."
+      what_it_makes: 'Optical-communication and opto-AI chips on 200/300mm wafers: silicon-photonic interconnect demonstrators (1.6T, 2Tb/s 3D-integrated chiplet), thin-film modulators (145GHz shown in 2025, 170GHz in 2026), CPO opto-electronic chip and packaging solutions, and MPW shuttle services for 300+ organisations.'
       why_it_matters: "Silicon photonics is China's most credible 'bypass' strategy for AI-interconnect bottlenecks; Hubei's stated 2030 target is a global-top-3 12-inch SiPh specialty line. This platform de-risks that flow from overseas fabs."
     milestones:
-      - date: "2017-10-31"
-        event: "MIIT approves the national manufacturing innovation center (挂牌 April 2018)"
-      - date: "2025-09-29"
-        event: "First fully-domesticized silicon-photonics 'toolkit' (PDK/TDK/ADK) released"
-      - date: "2025-11-11"
-        event: "12-inch SiPh tape-out platform commissioned in Optics Valley"
-      - date: "2026-05-26"
-        event: "Selected into MIIT's second-batch national key pilot-platform list"
+      - date: '2017-10-31'
+        event: MIIT approves the national manufacturing innovation center (挂牌 April 2018)
+      - date: '2025-09-29'
+        event: First fully-domesticized silicon-photonics 'toolkit' (PDK/TDK/ADK) released
+      - date: '2025-11-11'
+        event: 12-inch SiPh tape-out platform commissioned in Optics Valley
+      - date: '2026-04-22'
+        event: Centre markets its 12-inch 40nm SOI active platform as China's first commercial 12-inch SiPh wafer tape-out service, alongside a 170GHz intensity modulator and CPO solutions, ahead of the 2026 Jiufengshan Forum
+      - date: '2026-05-26'
+        event: Reported selection into MIIT's second-batch national key pilot-platform list (not verified against the MIIT list)
     complexity:
       technology_difficulty: 4
       foreign_dependence: 3
@@ -2809,12 +2929,19 @@ facilities:
       original_expected_completion: null
       date_completion: "2025-11-11"
     sources:
-      - url: "https://zrzyhgh.wuhan.gov.cn/dhxjskfqfj/dhxjskfqfj_xwdt/dhxjskfqfj_gzdt/202601/t20260109_2708914.shtml"
-        title: "光谷12寸硅光芯片流片平台投用 (中国光谷)"
-        date: "2025-11-11"
-      - url: "http://jxt.hubei.gov.cn/bmdt/rdjj/202509/t20250929_5782308.shtml"
-        title: "首套全国产化硅光芯片'工具箱'发布 (湖北省经信厅)"
-        date: "2025-09-29"
+      - url: https://zrzyhgh.wuhan.gov.cn/dhxjskfqfj/dhxjskfqfj_xwdt/dhxjskfqfj_gzdt/202601/t20260109_2708914.shtml
+        title: 光谷12寸硅光芯片流片平台投用 (中国光谷)
+        date: '2025-11-11'
+      - url: http://jxt.hubei.gov.cn/bmdt/rdjj/202509/t20250929_5782308.shtml
+        title: 首套全国产化硅光芯片'工具箱'发布 (湖北省经信厅)
+        date: '2025-09-29'
+      - url: https://www.noeic.com/news_center/1148.html
+        title: 展会邀请 | NOEIC期待与您相聚2026九峰山论坛，共话发展机遇 (国家信息光电子创新中心官网)
+        date: '2026-04-22'
+      - url: https://www.noeic.com/index.php/news_center/1132.html
+        title: NOEIC携服务体系及自主产品亮相第四届硅基光电子（硅光）创新论坛 (国家信息光电子创新中心官网)
+        date: '2025-08-25'
+    last_verified: '2026-11-27'
 
   - id: smic-spcl-shanghai
     name_en: "SMIC South (SPCL) Shanghai — Zhangjiang SN1/SN2"
@@ -2849,16 +2976,20 @@ facilities:
       - {year: 2023, node: "N+2 — Kirin 9000S class (TechInsights teardown)"}
       - {year: 2025, node: "N+3 — Kirin 9030 class (TechInsights, Dec 2025)"}
     narrative:
-      significance: "The facility this tracker's own About page flagged as its highest-priority missing entry: SMIC's primary advanced-node fab in Zhangjiang — the JV (established 1 December 2016, SMIC holding 41.56% after the December 2025 capital increase took registered capital from $6.5B to $10.077B) that operates SN1, the only confirmed 7nm-class (N+2/N+3) production line in China and the fab behind the Kirin 9000S/9030 story. Unlike the 28nm-era JVs in this tracker, its exposure is not mature-node competition with the West but the export-control frontier itself: EUV is banned, and it produces leading-edge-adjacent logic on DUV multi-patterning."
+      significance: "SMIC's primary advanced-node fab in Zhangjiang: the JV 中芯南方 (Semiconductor Manufacturing South China Corporation, established 1 December 2016) that operates SN1. SN1 is the only confirmed 7nm-class (N+2/N+3) production line in China and the fab behind the Kirin 9000S/9030 story. Under a 29 December 2025 agreement, registered capital rises from $6.5 billion to $10.0773 billion; SMIC's subscribed share is 41.561% and Big Fund III's 8.361%. New money is paid 40% by end-2025 and 60% by end-2026. On 30 June 2026 SMIC's stake by paid-in capital was 40.90%, and it controls the board (4 of 7 directors). Unlike the 28nm-era JVs in this tracker, its exposure is the export-control frontier itself: EUV is banned, and it produces leading-edge-adjacent logic on DUV multi-patterning. It is named on the US Entity List in the 18 December 2020 SMIC rule."
       what_it_makes: "12-inch FinFET wafers at 14nm and below for Huawei (Kirin SoCs) and, per unverified self-media claims only, other domestic advanced customers; SN2 doubles as an equipment/tool-verification line for domestic toolmakers."
-      why_it_matters: "Capacity figures here are the most contested numbers in the tracker: official filings give registered capital but not output, and media claims of ~35k wafers/month N+2 rising to ~70k in 2026 (and Huawei taking a fixed share) come from self-media sources and are explicitly NOT verified by this tracker. What is confirmed by primary/research sources: the December 2025 capital increase with Big Fund III taking an 8.361% stake, and TechInsights' confirmation of N+3 production in the Kirin 9030 (December 2025)."
+      why_it_matters: "Capacity figures here are the most contested numbers in the tracker. Official filings give registered capital and ownership but not output. Media claims of ~35k wafers/month N+2 rising to ~70k in 2026 (and Huawei taking a fixed share) come from self-media and broker notes and are NOT verified by this tracker. What primary and research sources confirm: the December 2025 capital-increase agreement (Big Fund III subscribing 8.361%), SMIC's 40.90% paid-in stake and board control at mid-2026, and TechInsights' confirmation of N+3 in the Kirin 9030 (December 2025)."
     milestones:
-      - date: "2016-12-01"
-        event: "SMIC South (中芯南方) established as SMIC–Big Fund–Shanghai fund JV in Zhangjiang"
-      - date: "2019-09-01"
-        event: "First FinFET lithography tool installed; SN1 targeted at 35,000 wafers/month"
-      - date: "2025-12-29"
-        event: "Capital increase completed: registered capital $6.5B → $10.077B; Big Fund III appears as 8.361% shareholder; SMIC retains control at 41.56%"
+      - date: '2016-12-01'
+        event: SMIC South (中芯南方) established as SMIC–Big Fund–Shanghai fund JV in Zhangjiang
+      - date: '2019-09-01'
+        event: First FinFET lithography tool installed; SN1 targeted at 35,000 wafers/month
+      - date: '2020-12-18'
+        event: Named on the US Entity List as 'Semiconductor Manufacturing South China Corporation' in the SMIC rule (85 FR 83416)
+      - date: '2025-12-29'
+        event: 'New JV contract and capital-increase agreement signed: registered capital $6.5B → $10.0773B; SMIC subscribes 41.561%, Big Fund III 8.361%; 40% of new capital due by 2025-12-31 and the remaining 60% by 2026-12-31'
+      - date: '2026-06-30'
+        event: SMIC's stake in 中芯南方 by paid-in capital rises from 40.06% to 40.90%; SMIC appoints 4 of 7 directors (2026 interim report)
     complexity:
       technology_difficulty: 5
       foreign_dependence: 5
@@ -2870,15 +3001,25 @@ facilities:
       original_expected_completion: null
       date_completion: "2020-04-01"
     sources:
-      - url: "https://www.eefocus.com/article/1833533.html"
-        title: "中芯南方 Fab8 P1/P2/P3 = SN1/SN2 产线梳理 (是说芯语/EEFocus)"
-        date: "2025-04-27"
-      - url: "https://www.chnfund.com/article/AR550085e5-8164-cf1a-401f-3a1e90be8dde"
-        title: "大基金三期新进中芯南方股东，注册资本增至100.77亿美元 (中国基金报)"
-        date: "2026-01-02"
-      - url: "https://www.seccw.com/document/detail/id/39438.html"
-        title: "TechInsights：麒麟9030采用中芯N+3工艺"
-        date: "2025-12-20"
+      - url: http://static.cninfo.com.cn/finalpage/2025-12-29/1224907053.PDF
+        title: 中芯国际：须予披露的交易及关连交易有关订立中芯南方新合资合同及新增资扩股协议 (SMIC filing)
+        date: '2025-12-29'
+      - url: https://static.cninfo.com.cn/finalpage/2026-08-27/1225521059.PDF
+        title: 中芯国际 2026年半年度报告 (海外监管公告) — 中芯南方 40.90% paid-in stake (SMIC filing)
+        date: '2026-08-27'
+      - url: https://www.federalregister.gov/documents/2020/12/22/2020-28031/addition-of-entities-to-the-entity-list-revision-of-entry-on-the-entity-list-and-removal-of-entities
+        title: Addition of Entities to the Entity List (85 FR 83416) — names Semiconductor Manufacturing South China Corporation (Federal Register)
+        date: '2020-12-22'
+      - url: https://www.chnfund.com/article/AR550085e5-8164-cf1a-401f-3a1e90be8dde
+        title: 大基金三期新进中芯南方股东，注册资本增至100.77亿美元 (中国基金报)
+        date: '2026-01-02'
+      - url: https://www.seccw.com/document/detail/id/39438.html
+        title: TechInsights：麒麟9030采用中芯N+3工艺
+        date: '2025-12-20'
+      - url: https://www.eefocus.com/article/1833533.html
+        title: 中芯南方 Fab8 P1/P2/P3 = SN1/SN2 产线梳理 (是说芯语/EEFocus)
+        date: '2025-04-27'
+    last_verified: '2026-11-27'
 
   - id: smic-nor-beijing
     name_en: "SMIC Beijing NORIC (B1/B2A, Yizhuang)"
@@ -3245,16 +3386,20 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "A Wikipedia cross-check correction: TI Chengdu is NOT a 300mm fab (that common claim conflates the 2017 300mm bumping line). It is TI's 200mm analog fab, bought in October 2010 from Cension — which SMIC had been operating — plus back-end sites, under a 15-year strategy worth up to $1.69 billion; CDAT2 assembly/test entered production after November 2022."
+      significance: "TI Chengdu is not a 300mm wafer fab; that common claim conflates it with the 2017 300mm bumping line. It is TI's 200mm analog fab, bought in October 2010 from Cension (which SMIC had been operating), plus back-end sites, under a strategy announced as worth up to $1.69 billion over 15 years. CDAT2 assembly/test entered production after November 2022. TI's 2025 Form 10-K still lists Chengdu as an owned principal manufacturing site for both Analog and Embedded Processing, and TI China describes it as an integrated base for wafer fabrication, bumping, test and packaging."
       what_it_makes: "Analog and power management chips for industrial/automotive markets; packaging and test for TI products."
-      why_it_matters: "The main foreign-owned wafer fab in western China and the clearest counter-example to the 'foreign majors are exiting China' narrative in 2025-26: while TI closes 150mm fabs in the US/Europe, its Chengdu integrated site stays in production, and the tracker's Chengdu cluster (Intel ATP + TI fab) now matches what actually exists."
+      why_it_matters: "The main foreign-owned wafer fab in western China and a counter-example to the 'foreign majors are exiting China' narrative. TI's 2025 10-K says products shipped into China were about 50% of its 2025 revenue (customers headquartered in China about 20%). That exposure matters because China's Ministry of Commerce opened an anti-dumping investigation on 13 September 2025 into US-origin 40nm-and-above interface and gate-driver analog chips, a category in which TI is a leading supplier (the notice itself names no producers). The tracker's Chengdu cluster (Intel ATP + TI fab) now matches what actually exists."
     milestones:
-      - date: "2010-10-14"
-        event: "TI opens its first China manufacturing plant — 200mm fab acquired from Cension (ex-SMIC-operated)"
-      - date: "2017-04-01"
-        event: "300mm wafer-bumping (not a wafer fab) facility announced"
-      - date: "2022-11-01"
-        event: "CDAT2 assembly/test site announced entering production; second A/T building completed 2021-08"
+      - date: '2010-10-14'
+        event: TI opens its first China manufacturing plant — 200mm fab acquired from Cension (ex-SMIC-operated)
+      - date: '2017-04-01'
+        event: 300mm wafer-bumping (not a wafer fab) facility announced
+      - date: '2022-11-01'
+        event: CDAT2 assembly/test site announced entering production; second A/T building completed 2021-08
+      - date: '2025-09-13'
+        event: China's Ministry of Commerce opens an anti-dumping investigation into US-origin analog interface and gate-driver chips (40nm and above, including wafers and dies); due to conclude by 13 Sept 2026, extendable by six months
+      - date: '2026-02-06'
+        event: TI's 2025 Form 10-K lists Chengdu as an owned principal manufacturing site (Analog and Embedded Processing)
     complexity:
       technology_difficulty: 2
       foreign_dependence: 1
@@ -3266,15 +3411,24 @@ facilities:
       original_expected_completion: null
       date_completion: "2010-10-14"
     sources:
-      - url: "https://www.ti.com/about-ti/newsroom/news-releases/2010/2010-10-14-texas-instruments-opens-the-company-s-first-semiconductor-manufacturing-plant-in-china.html"
-        title: "TI Opens First Semiconductor Manufacturing Plant in China (TI Newsroom)"
-        date: "2010-10-14"
-      - url: "https://www.edn.com/ti-buys-former-smic-fab-in-chengdu"
-        title: "TI buys former SMIC-operated fab in Chengdu (EDN)"
-        date: "2010-10-15"
-      - url: "https://www.jiemian.com/article/8352881.html"
-        title: "进博会：德州仪器成都第二封装测试厂即将投产 (界面新闻)"
-        date: "2022-11-07"
+      - url: https://www.ti.com/about-ti/newsroom/news-releases/2010/2010-10-14-texas-instruments-opens-the-company-s-first-semiconductor-manufacturing-plant-in-china.html
+        title: TI Opens First Semiconductor Manufacturing Plant in China (TI Newsroom)
+        date: '2010-10-14'
+      - url: https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm
+        title: Texas Instruments Form 10-K for fiscal 2025 — Item 2 Properties; China revenue share (SEC)
+        date: '2026-02-06'
+      - url: https://www.ti.com.cn/zh-cn/about-ti/ti-china
+        title: 德州仪器中国 — 成都制造基地 (TI China)
+      - url: https://www.news.cn/fortune/20250913/37be7ecc9ee249b0b33e50ab431f0e9d/c.html
+        title: 商务部对原产于美国的进口相关模拟芯片发起反倾销调查 (新华社)
+        date: '2025-09-13'
+      - url: https://www.edn.com/ti-buys-former-smic-fab-in-chengdu
+        title: TI buys former SMIC-operated fab in Chengdu (EDN)
+        date: '2010-10-15'
+      - url: https://www.jiemian.com/article/8352881.html
+        title: 进博会：德州仪器成都第二封装测试厂即将投产 (界面新闻)
+        date: '2022-11-07'
+    last_verified: '2026-11-27'
 
   - id: hejian-suzhou
     name_en: "Hejian Chip Manufacturing Suzhou (UMC 8N)"
@@ -3306,16 +3460,20 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "UMC's mainland 200mm fab (Fab 8N) — established 2001-11, production since May 2003, controlled by UMC since March 2013; a rare Taiwan-controlled fab operating on mainland soil, and still running at high utilization per UMC's mid-2025 statements, raising prices with the 8-inch cycle in 2026. A planned STAR IPO (filed March 2019) was withdrawn July 2019 over control-chain questions; a frequently repeated 'sold to a local group in 2018' claim found NO supporting source and is not adopted here."
+      significance: "UMC's mainland 200mm fab (Fab 8N): established November 2001, in production since May 2003, controlled by UMC since March 2013. A rare Taiwan-controlled fab on mainland soil, it was still running at high utilisation per UMC's mid-2025 statements. A planned STAR IPO (filed March 2019) was withdrawn in July 2019 over control-chain questions. A frequently repeated 'sold to a local group in 2018' claim found NO supporting source and is not adopted here."
       what_it_makes: "Mature-node analog/power/flash wafers on 200mm for UMC's customer base from mainland China."
-      why_it_matters: "One of the few cross-strait manufacturing assets still intact as of 2026 — alongside UMC Xiamen (联芯) — its continued high utilization and 10-15% 2026 price actions show Taiwan's mature-node operations remain commercially embedded in the mainland cluster."
+      why_it_matters: "One of the few cross-strait manufacturing assets still intact as of 2026, alongside UMC Xiamen (联芯). The 2026 8-inch upcycle raises its value: TrendForce projects global 8-inch utilisation at 85-90% in 2026, and UMC notified customers in April 2026 of case-by-case wafer price increases from H2 2026. UMC has not published Hejian-specific pricing or utilisation for 2026, so Taiwan's mature-node operations stay commercially embedded in the mainland cluster without fab-level transparency."
     milestones:
-      - date: "2003-05-01"
-        event: "Suzhou Industrial Park 8-inch fab begins production"
-      - date: "2013-03-01"
-        event: "UMC completes takeover of controlling stake in Hejian"
-      - date: "2019-07-21"
-        event: "STAR Market IPO application withdrawn"
+      - date: '2003-05-01'
+        event: Suzhou Industrial Park 8-inch fab begins production
+      - date: '2013-03-01'
+        event: UMC completes takeover of controlling stake in Hejian
+      - date: '2019-07-21'
+        event: STAR Market IPO application withdrawn
+      - date: '2025-06-02'
+        event: UMC says its Hejian and Xiamen (联芯) fabs remain at high utilisation
+      - date: '2026-04-17'
+        event: UMC notifies customers of wafer price increases from H2 2026, set case by case by product mix, capacity agreements and long-term partnerships (company-wide, not fab-specific)
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -3327,12 +3485,19 @@ facilities:
       original_expected_completion: null
       date_completion: "2003-05-01"
     sources:
-      - url: "https://pdf.dfcfw.com/pdf/H2_AN201903221308711323_1.pdf"
-        title: "和舰芯片科创板招股说明书（股权/制程/产能） (东方财富)"
-        date: "2019-03-22"
-      - url: "https://finance.sina.com.cn/stock/relnews/cn/2025-06-02/doc-ineyskrx9483691.shtml"
-        title: "联电：和舰、联芯厂区保持高稼动 (新浪财经转全球半导体观察)"
-        date: "2025-06-02"
+      - url: https://pdf.dfcfw.com/pdf/H2_AN201903221308711323_1.pdf
+        title: 和舰芯片科创板招股说明书（股权/制程/产能） (东方财富 PDF mirror of the SSE filing)
+        date: '2019-03-22'
+      - url: https://finance.sina.com.cn/stock/relnews/cn/2025-06-02/doc-ineyskrx9483691.shtml
+        title: 联电：和舰、联芯厂区保持高稼动 (新浪财经转全球半导体观察)
+        date: '2025-06-02'
+      - url: https://finance.technews.tw/2026/04/17/umc-announced-it-will-raise-wafer-prices-starting-in-the-second-half-of-the-year/
+        title: 聯電發函調漲晶圓價格，下半年實施 (TechNews)
+        date: '2026-04-17'
+      - url: https://www.trendforce.com/news/2026/01/14/news-8-inch-foundries-may-raise-prices-5-20-potentially-benefiting-umc-psmc-vanguard/
+        title: 8-inch Foundries May Raise Prices 5-20%, Potentially Benefiting UMC, PSMC, Vanguard (TrendForce)
+        date: '2026-01-14'
+    last_verified: '2026-11-27'
 
   - id: worlds-chongqing
     name_en: "Worlds (Chongqing) Semiconductor"
@@ -3621,16 +3786,20 @@ facilities:
       smuggled_flagged: false
     node_trajectory: []
     narrative:
-      significance: "The emblematic China fab-boom failure and this tracker's first explicit Cancelled entry (the schema always had the status): a 90%-shell-owned '128-billion-yuan 14nm' project that spent ~¥15.3 billion by end-2019, staged a fake production line for investors, took delivery of an ASML NXT:1980Di DUV scanner (repeatedly misreported in Chinese media as 'EUV') in Dec 2019, and mortgaged it for ¥580 million in Jan 2020."
-      what_it_makes: "Nothing — unfinished shells and two vacant dormitory towers; state takeover Nov 2020, staff cut Feb 2021, renamed 武汉新工现代制造 and deregistered 29 June 2021."
-      why_it_matters: "HSMC triggered the 2020-21 central-level cleanup of rogue semiconductor pledges and the 'new-type举国体制' debate over local-government fab financing; site reuse as of 2025-26 is not verified. Keeping cancelled projects in the tracker matters: the denominator of announced Chinese fabs is as analytically important as the operational numerator."
+      significance: "The emblematic China fab-boom failure and this tracker's first explicit Cancelled entry. A ¥128 billion '14nm/7nm' project (Wuhan's 2020 major-project list: ¥52 billion phase 1, ¥76 billion phase 2), 90%-owned by a shell (北京光量蓝图) that paid in nothing of its ¥2 billion registered capital. It had spent ¥15.3 billion by end-2019, took delivery of a new, unused ASML TWINSCAN NXT:1980Di DUV scanner (repeatedly misreported in Chinese media as 'the only 7nm-capable tool in China'), and mortgaged it for about ¥580 million to Wuhan Rural Commercial Bank."
+      what_it_makes: 'Nothing: unfinished shells. Dongxihu district state vehicles took over the shareholding from late 2020, and on 26 February 2021 management told all roughly 240 staff that there was no plan to resume work.'
+      why_it_matters: "HSMC's collapse, flagged publicly by the Dongxihu district government's own 30 July 2020 report (later deleted), fed the 2020-21 central-level push against rogue semiconductor pledges and the debate over local-government fab financing. Site reuse as of 2025-26 is not verified. Keeping cancelled projects in the tracker matters: the denominator of announced Chinese fabs is as analytically important as the operational numerator."
     milestones:
-      - date: "2017-11-01"
-        event: "Registered in Wuhan Linkonggang (Dongxihu) with claimed ¥128B plan"
-      - date: "2019-12-01"
-        event: "ASML NXT:1980Di DUV tool arrives — the only major tool ever delivered"
-      - date: "2020-11-01"
-        event: "State takes over; company deregistered 29 June 2021"
+      - date: '2017-11-01'
+        event: Registered in Wuhan Linkonggang (Dongxihu) with a claimed ¥128B plan (14nm phase 1, 7nm phase 2, 30,000 wafers/month each)
+      - date: '2019-12-01'
+        event: ASML NXT:1980Di DUV tool arrives — the only major tool ever delivered
+      - date: '2020-07-30'
+        event: Dongxihu district government's H1 economic report warns of a large funding gap and risk of the project stalling
+      - date: '2020-11-01'
+        event: Dongxihu district state vehicles take over HSMC's controlling shareholding
+      - date: '2021-02-26'
+        event: Staff told there is no plan to resume work; all employees asked to resign by 5 March 2021
     complexity:
       technology_difficulty: 4
       foreign_dependence: 5
@@ -3642,15 +3811,22 @@ facilities:
       original_expected_completion: "2020-12-31"
       date_completion: null
     sources:
-      - url: "https://zh.wikipedia.org/zh-hans/%E6%AD%A6%E6%BC%A2%E5%BC%98%E8%8A%AF"
-        title: "武汉弘芯（维基百科条目，含ASML/DUV误报澄清）"
-        date: "2026-09-30"
-      - url: "https://www.nbd.com.cn/rss/zaker/articles/1499833.html"
-        title: "弘芯破产调查：注册资本20亿实缴2亿 (每日经济新闻)"
-        date: "2024-05-22"
-      - url: "https://www.eet-china.com/mp/a197317.html"
-        title: "复盘武汉弘芯：3560台设备只到了300台 (电子工程专辑)"
-        date: "2024-06-10"
+      - url: https://m.jiemian.com/article/4970607_yidian.html
+        title: 【深度】千亿投资的芯片项目陷入停摆，武汉弘芯有多少疑问待解？ (界面新闻)
+        date: '2020-09-14'
+      - url: https://www.cna.com.tw/news/acn/202102270062.aspx
+        title: 武漢弘芯千億半導體專案成泡影 遣散所有員工 (中央社)
+        date: '2021-02-27'
+      - url: https://www.scmp.com/news/china/article/3123429/troubled-chinese-semiconductor-plant-has-no-plans-resume-operations-240
+        title: Troubled Chinese semiconductor plant has no plans to resume operations, 240 staff told (SCMP)
+        date: '2021-02-27'
+      - url: https://www.nbd.com.cn/rss/zaker/articles/1499833.html
+        title: 弘芯破产调查：注册资本20亿实缴2亿 (每日经济新闻)
+        date: '2024-05-22'
+      - url: https://www.eet-china.com/mp/a197317.html
+        title: 复盘武汉弘芯：3560台设备只到了300台 (电子工程专辑)
+        date: '2024-06-10'
+    last_verified: '2026-11-27'
 
   - id: dehuai-huainan
     name_en: "Decoma/Tacoma CIS Fabs (Huai'an & Nanjing — cancelled)"

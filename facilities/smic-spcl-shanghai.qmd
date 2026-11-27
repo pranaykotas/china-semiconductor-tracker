@@ -1,7 +1,7 @@
 ---
 title: "SMIC South (SPCL) Shanghai — Zhangjiang SN1/SN2 · 中芯南方集成电路制造有限公司"
 subtitle: "SMIC | Fab"
-description: "The facility this tracker's own About page flagged as its highest-priority missing entry: SMIC's primary advanced-node fab in Zhangjiang — the JV (establis…"
+description: "SMIC's primary advanced-node fab in Zhangjiang: the JV 中芯南方 (Semiconductor Manufacturing South China Corporation, established 1 December 2016) that operate…"
 date: last-modified
 format:
   html:
@@ -14,7 +14,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The facility this tracker's own About page flagged as its highest-priority missing entry: SMIC's primary advanced-node fab in Zhangjiang — the JV (established 1 December 2016, SMIC holding 41.56% after the December 2025 capital increase took registered capital from $6.5B to $10.077B) that operates SN1, the only confirmed 7nm-class (N+2/N+3) production line in China and the fab behind the Kirin 9000S/9030 story. Unlike the 28nm-era JVs in this tracker, its exposure is not mature-node competition with the West but the export-control frontier itself: EUV is banned, and it produces leading-edge-adjacent logic on DUV multi-patterning.
+SMIC's primary advanced-node fab in Zhangjiang: the JV 中芯南方 (Semiconductor Manufacturing South China Corporation, established 1 December 2016) that operates SN1. SN1 is the only confirmed 7nm-class (N+2/N+3) production line in China and the fab behind the Kirin 9000S/9030 story. Under a 29 December 2025 agreement, registered capital rises from $6.5 billion to $10.0773 billion; SMIC's subscribed share is 41.561% and Big Fund III's 8.361%. New money is paid 40% by end-2025 and 60% by end-2026. On 30 June 2026 SMIC's stake by paid-in capital was 40.90%, and it controls the board (4 of 7 directors). Unlike the 28nm-era JVs in this tracker, its exposure is the export-control frontier itself: EUV is banned, and it produces leading-edge-adjacent logic on DUV multi-patterning. It is named on the US Entity List in the 18 December 2020 SMIC rule.
 :::
 
 **Chinese name:** 中芯南方集成电路制造有限公司 (Zhōngxīn Nánfāng Jíchéng Diànlù Zhìzào Yǒuxiàn Gōngsī)
@@ -25,7 +25,7 @@ The facility this tracker's own About page flagged as its highest-priority missi
 
 ## Why does it matter?
 
-Capacity figures here are the most contested numbers in the tracker: official filings give registered capital but not output, and media claims of ~35k wafers/month N+2 rising to ~70k in 2026 (and Huawei taking a fixed share) come from self-media sources and are explicitly NOT verified by this tracker. What is confirmed by primary/research sources: the December 2025 capital increase with Big Fund III taking an 8.361% stake, and TechInsights' confirmation of N+3 production in the Kirin 9030 (December 2025).
+Capacity figures here are the most contested numbers in the tracker. Official filings give registered capital and ownership but not output. Media claims of ~35k wafers/month N+2 rising to ~70k in 2026 (and Huawei taking a fixed share) come from self-media and broker notes and are NOT verified by this tracker. What primary and research sources confirm: the December 2025 capital-increase agreement (Big Fund III subscribing 8.361%), SMIC's 40.90% paid-in stake and board control at mid-2026, and TechInsights' confirmation of N+3 in the Kirin 9030 (December 2025).
 
 ## Key Facts
 
@@ -43,7 +43,7 @@ Capacity figures here are the most contested numbers in the tracker: official fi
 | **Current Node** | N+3 — Kirin 9030 class (TechInsights, Dec 2025) |
 | **Entity List** | Yes — US Commerce BIS (18 Dec 2020) |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Jan 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span>
@@ -59,13 +59,18 @@ Capacity figures here are the most contested numbers in the tracker: official fi
 
 - **Dec 2016** — SMIC South (中芯南方) established as SMIC–Big Fund–Shanghai fund JV in Zhangjiang
 - **Sep 2019** — First FinFET lithography tool installed; SN1 targeted at 35,000 wafers/month
-- **Dec 2025** — Capital increase completed: registered capital $6.5B → $10.077B; Big Fund III appears as 8.361% shareholder; SMIC retains control at 41.56%
+- **Dec 2020** — Named on the US Entity List as 'Semiconductor Manufacturing South China Corporation' in the SMIC rule (85 FR 83416)
+- **Dec 2025** — New JV contract and capital-increase agreement signed: registered capital $6.5B → $10.0773B; SMIC subscribes 41.561%, Big Fund III 8.361%; 40% of new capital due by 2025-12-31 and the remaining 60% by 2026-12-31
+- **Jun 2026** — SMIC's stake in 中芯南方 by paid-in capital rises from 40.06% to 40.90%; SMIC appoints 4 of 7 directors (2026 interim report)
 
 ## Sources
 
-- [中芯南方 Fab8 P1/P2/P3 = SN1/SN2 产线梳理 (是说芯语/EEFocus)](https://www.eefocus.com/article/1833533.html) (27 Apr 2025)
+- [中芯国际：须予披露的交易及关连交易有关订立中芯南方新合资合同及新增资扩股协议 (SMIC filing)](http://static.cninfo.com.cn/finalpage/2025-12-29/1224907053.PDF) (29 Dec 2025)
+- [中芯国际 2026年半年度报告 (海外监管公告) — 中芯南方 40.90% paid-in stake (SMIC filing)](https://static.cninfo.com.cn/finalpage/2026-08-27/1225521059.PDF) (27 Aug 2026)
+- [Addition of Entities to the Entity List (85 FR 83416) — names Semiconductor Manufacturing South China Corporation (Federal Register)](https://www.federalregister.gov/documents/2020/12/22/2020-28031/addition-of-entities-to-the-entity-list-revision-of-entry-on-the-entity-list-and-removal-of-entities) (22 Dec 2020)
 - [大基金三期新进中芯南方股东，注册资本增至100.77亿美元 (中国基金报)](https://www.chnfund.com/article/AR550085e5-8164-cf1a-401f-3a1e90be8dde) (02 Jan 2026)
 - [TechInsights：麒麟9030采用中芯N+3工艺](https://www.seccw.com/document/detail/id/39438.html) (20 Dec 2025)
+- [中芯南方 Fab8 P1/P2/P3 = SN1/SN2 产线梳理 (是说芯语/EEFocus)](https://www.eefocus.com/article/1833533.html) (27 Apr 2025)
 
 ---
 

@@ -21,11 +21,11 @@ The starkest case of a US export-control action landing directly on a named faci
 
 ## What does this facility make?
 
-DRAM chips on 12-inch (300mm) wafers, planned capacity of 60,000 wafers/month.
+DRAM chips on 12-inch (300mm) wafers, using technology originally licensed from UMC (25nm, moving toward 19nm-class), with the current site plan expandable to 100,000 wafers/month.
 
 ## Why does it matter?
 
-Widely reported as crippled by the 2018 ban in the years immediately after — a criminal case against JHICC and UMC followed, later resolved without a conviction against JHICC. 2026 Chinese-language industry coverage reconciles the earlier conflicting reports: the fab survived and stabilized at roughly 40,000 wafers/month with an expansion toward 60,000/month underway in 2026, but the five-year setback cost it competitive position — domestic rankings place it around 5th among Chinese memory makers, and coverage describes it as having fallen out of the global DRAM core supply chain entirely. Survival without competitiveness is the more precise read than either the original 'crippled' framing or an assumption of a clean recovery.
+Widely reported as crippled by the 2018 ban in the years immediately after. A US criminal case against JHICC and UMC followed: UMC pleaded guilty in 2020, and a federal judge acquitted JHICC in February 2024, after Micron and JHICC settled their civil litigation in December 2023. JHICC remains on the Entity List. Taiwanese reporting in July 2026 (citing 財訊快報) put output at roughly 50,000 wafers/month, with about 90% of capacity reportedly serving Huawei since 2022. The read is survival without leading-edge competitiveness: neither the original 'crippled' framing nor a clean recovery.
 
 ## Key Facts
 
@@ -43,7 +43,7 @@ Widely reported as crippled by the 2018 ban in the years immediately after — a
 | **Current Node** | 25nm DDR4 8Gb (in shipping product; teardown date, not mass-prod start) |
 | **Entity List** | Yes — US Commerce BIS (30 Oct 2018) |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 27 Nov 2026 |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -55,17 +55,20 @@ Widely reported as crippled by the 2018 ban in the years immediately after — a
 
 ## Project Timeline
 
-- **Oct 2018** — Added to the US Commerce Department's Entity List amid Micron trade-secret allegations
-- **Nov 2018** — US Attorney's Office files criminal complaint against JHICC and UMC for conspiracy to steal Micron trade secrets
-- **Jan 2026** — Capacity expansion toward 60,000 wafers/month underway, per 2026 domestic industry coverage
+- **Oct 2018** — Added to the US Commerce Department's Entity List (83 FR 54519, effective and published 30 Oct 2018) amid Micron trade-secret allegations
+- **Nov 2018** — US Justice Department unseals indictment charging JHICC, UMC and three individuals with conspiracy to commit economic espionage against Micron, and files a civil suit to block exports
+- **Feb 2024** — US federal judge acquits JHICC of the economic-espionage and trade-secret charges after a bench trial
+- **Jul 2026** — Reported at ~50,000 wafers/month, with about 90% of capacity shifted to Huawei-related demand since 2022 (財訊快報 via TechNews)
 
 ## Sources
 
-- [Addition of Fujian Jinhua Integrated Circuit Company, Ltd (Jinhua) to the Entity List — US Department of Commerce](https://www.commerce.gov/news/press-releases/2018/10/addition-fujian-jinhua-integrated-circuit-company-ltd-jinhua-entity-list) (30 Oct 2018)
-- [370亿建厂，量产前夜被美国'锁死'：福建晋华的血泪十年，给国产芯片留下了什么？ (Zhihu)](https://zhuanlan.zhihu.com/p/2056339740492878403) (28 Sep 2026)
-- [Fujian Jinhua Integrated Circuit (Wikipedia)](https://en.wikipedia.org/wiki/Fujian_Jinhua_Integrated_Circuit) (28 Sep 2026)
-- [華為跨足 DRAM 製造！借力福建晉華技術，攜昇維旭、地方政府拚供應鏈自主](https://technews.tw/2026/07/14/china-huawei-jhicc-dram/) (14 Jul 2026)
-- [JHICC CA4S8G16V 25nm 8Gb DDR4 DRAM Array Process Analysis](https://techinsights.com/ko/node/60764) (25 Nov 2025)
+- [Addition of an Entity to the Entity List (83 FR 54519) — Fujian Jinhua (Federal Register)](https://www.federalregister.gov/documents/2018/10/30/2018-23693/addition-of-an-entity-to-the-entity-list) (30 Oct 2018)
+- [Addition of Fujian Jinhua Integrated Circuit Company, Ltd (Jinhua) to the Entity List — US Department of Commerce](https://www.commerce.gov/news/press-releases/2018/10/addition-fujian-jinhua-integrated-circuit-company-ltd-jinhua-entity-list) (29 Oct 2018)
+- [PRC State-Owned Company, Taiwan Company, and Three Individuals Charged With Economic Espionage (US DOJ)](https://www.justice.gov/opa/pr/prc-state-owned-company-taiwan-company-and-three-individuals-charged-economic-espionage) (01 Nov 2018)
+- [Chinese chip maker cleared of spying charges in US criminal trade secrets case (SCMP)](https://amp.scmp.com/news/world/united-states-canada/article/3253436/chinese-chip-maker-cleared-spying-charges-us-criminal-trade-secrets-case) (28 Feb 2024)
+- [TrendForce: JHICC and Innotron delay trial production; JHICC fab US$5.3 billion (TrendForce press release)](https://www.trendforce.com/presscenter/news/20180419-9983.html) (19 Apr 2018)
+- [華為跨足 DRAM 製造！借力福建晉華技術，攜昇維旭、地方政府拚供應鏈自主 (TechNews, citing 財訊快報)](https://technews.tw/2026/07/14/china-huawei-jhicc-dram/) (14 Jul 2026)
+- [JHICC CA4S8G16V 25nm 8Gb DDR4 DRAM Array Process Analysis (TechInsights)](https://techinsights.com/ko/node/60764) (25 Nov 2025)
 
 ---
 
