@@ -94,7 +94,7 @@ for (i in 1:nrow(firms)) {
   } else "*Production sites not yet researched.*"
 
   # Same freshness rule as facility pages: explicit date, else newest source
-  source_dates <- as.Date(vapply(this_firm$sources %||% list(), function(s) as.character(s$date), character(1)))
+  source_dates <- as.Date(vapply(this_firm$sources %||% list(), function(s) as.character(s$date %||% NA), character(1)))
   last_verified_text <- if (!is.na(f$last_verified)) {
     format(f$last_verified, "%d %b %Y")
   } else if (length(source_dates) > 0) {

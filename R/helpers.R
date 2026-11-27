@@ -161,7 +161,7 @@ load_facilities <- function(path = "data/facilities.yml") {
 
     # Latest source date: shown on profile pages as a freshness signal when
     # no explicit last_verified date has been recorded.
-    source_dates <- as.Date(vapply(f$sources %||% list(), function(s) as.character(s$date), character(1)))
+    source_dates <- as.Date(vapply(f$sources %||% list(), function(s) as.character(s$date %||% NA), character(1)))
     latest_source <- if (length(source_dates) > 0) max(source_dates) else as.Date(NA)
 
     tibble(
