@@ -1,7 +1,7 @@
 ---
 title: "Innosilicon Technology · 芯动科技"
 subtitle: "Fabless"
-description: "China's most valuable domestic semiconductor-IP supplier — the quiet enabler whose PCIe/DRAM/UCIe/UALink PHYs sit inside AI-startup roadmaps across the tra…"
+description: "A leading domestic supplier of high-speed interface IP whose PCIe, DRAM-PHY, UCIe and UALink blocks feed Chinese AI-chip roadmaps."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's most valuable domestic semiconductor-IP supplier — the quiet enabler whose PCIe/DRAM/UCIe/UALink PHYs sit inside AI-startup roadmaps across the tracker; its February 2026 120-lane Gen5 PCIe switch and June 2026 UALink suite (224G UALink IP taped out, licensing from H2 2026) make it central to de-NVLink scale-up fabrics, alongside a January 2026 first commercial LPDDR6/5X delivery and GDDR7 PHY pushed to 32Gbps. 风华3号 (September 2025) keeps a homegrown full-function GPU alive outside the four listed startups — and is now finding a commercial vehicle: an August 2026 战略合作 with 汉唐云 targets '万P级' all-domestic compute clusters, while GPU head 何颖 confirmed in May that 风华4/5 are in development. IPO remains rumor-only: an HKEX chapter-18C attempt at ¥8–15bn valuation is tracked by secondary sources but no prospectus or CSRC tutoring filing for 芯动 exists as of October 2026.
+A leading domestic supplier of high-speed interface IP whose PCIe, DRAM-PHY, UCIe and UALink blocks feed Chinese AI-chip roadmaps. 科技日报 reported in February 2026 its 120-lane PCIe Gen5 switch (16 GPUs, 115ns latency, validated with domestic servers; 'world first' is the company's claim). In June 2026 it announced a full UALink IP suite with a 224G PHY taped out and global licensing planned within 2026, making it relevant to non-NVLink scale-up fabrics. Its LPDDR6 subsystem IP was delivered to lead customers in January 2026. On GPUs, 风华3号 (launched 22 September 2025 in Zhuhai) is a full-function graphics/compute part integrating the open-source 南湖V3 RISC-V core, keeping a homegrown GPU line alive outside the listed GPU startups. It is unlisted: I found no prospectus, HKEX filing or CSRC tutoring record as of November 2026, so IPO talk remains unconfirmed.
 :::
 
 ## What does this firm design?
 
-Interface IP cores, PCIe switches, custom AI SoCs and chiplets, Fenghua-series graphics/compute GPUs.
+Interface IP cores (DDR/LPDDR/GDDR/HBM PHYs, PCIe, SerDes, UCIe, UALink), PCIe switches, custom AI SoCs and chiplets, Fenghua-series graphics/compute GPUs.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ Interface IP cores, PCIe switches, custom AI SoCs and chiplets, Fenghua-series g
 | **Founded** | 2006 |
 | **Location** | Wuhan, Hubei |
 | **Product Focus** | High-speed interface IP (PCIe 3/4/5/6+CXL3.0, GDDR7, HBM3E/4 PHY, LPDDR6, 224G SerDes, UCIe, full UALink suite), 风华 Fenghua GPUs, custom ASIC/chiplet services |
-| **Node Sophistication** | IP proven across advanced nodes (HBM/UCIe/224G PHY imply ≤N5-class enablement); Fenghua GPUs ≤12nm; latest node not verified |
+| **Node Sophistication** | Company says its IP and custom-chip services span foundry processes from 55nm to 5nm; HBM3E/4, UCIe and 224G PHYs imply leading-node enablement. Fenghua GPU process nodes are not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 04 Jun 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
@@ -42,13 +42,19 @@ Interface IP cores, PCIe switches, custom AI SoCs and chiplets, Fenghua-series g
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-speed SerDes (224G), HBM and LPDDR6 PHYs and a full-function GPU sit at the hard end of mixed-signal and compute design.
+- **IP ownership 4/5:** PHY and controller IP is developed and licensed by the company itself; the Fenghua 3 GPU uses an open-source RISC-V core (南湖V3) rather than a licensed CPU.
+- **Design completeness 4/5:** Repeated PHY tape-outs across 55nm-5nm processes plus several full-chip GPU and switch tape-outs; GPU nodes undisclosed.
+- **Market readiness 3/5:** IP licensing is commercial with named delivery milestones, but GPU and switch volumes are not disclosed and no audited financials are public.
 
 ## Sources
 
 - [全球首款120通道PCIe Gen5交换芯片在湖北武汉发布 (科技日报)](https://www.stdaily.com/web/gdxw/2026-02/27/content_477518.html) (27 Feb 2026)
 - [INNOSILICON Unveils Full Suite of High-Speed UALink IP (company site)](https://www.innosilicon.com/news/17) (04 Jun 2026)
-- [国产全功能GPU “风华3号” 重磅发布：拿下多项国内第一！(快科技, reprinting 芯智讯)](https://news.mydrivers.com/1/1076/1076214.htm) (22 Sep 2025)
+- [芯动科技官网 (company site, Chinese)](https://www.innosilicon.com.cn/)
+- [国产全功能GPU '风华3号' 重磅发布 (快科技, reprinting 芯智讯)](https://news.mydrivers.com/1/1076/1076214.htm) (22 Sep 2025)
 
 ---
 

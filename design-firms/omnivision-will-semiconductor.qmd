@@ -1,7 +1,7 @@
 ---
 title: "OmniVision (formerly Will Semiconductor) · 豪威集成电路（集团）股份有限公司"
 subtitle: "Fabless"
-description: "OmniVision Technologies (originally a US company) was acquired by a Chinese consortium led by Will Semiconductor in 2019; the parent formally renamed itsel…"
+description: "Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501)."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-OmniVision Technologies (originally a US company) was acquired by a Chinese consortium led by Will Semiconductor in 2019; the parent formally renamed itself from Will Semiconductor (韦尔股份) to OmniVision Group (豪威集团/豪威集成电路（集团）股份有限公司) and completed its Hong Kong listing in mid-January 2026 (first day +16.2%, market cap >HK$152.9bn) — a notable case of a Chinese fabless firm acquiring a once-independent Western chip brand outright rather than building one from scratch. Unlike most other entries updated in this tracker's 2026 sweep, OmniVision's recent results moved the other direction: Q1 2026 net profit fell 41.9% YoY to ¥503 million, and H1 2026 revenue was essentially flat at ¥14.03 billion with net profit down 39.9% to ¥1.22 billion (CIS -10.5% on smartphone softness and storage-cost crowding-out; analog +17.1%, display +12.9%, 'emerging' machine-vision/robotics CIS +47.1% and +71.2% respectively) — a useful reminder that China's chip sector is not uniformly booming even where AI/memory-linked names are. Management then did something unusual for an A-share name and pre-disclosed Q3 operating data (25 August): Q3 revenue ¥7.58–8.13 billion, i.e. between -3.2% and +3.9% YoY, with gross margin recovering sequentially to 29.4–30.7% — stabilization guidance rather than a new spiral. 2025 full-year net profit had been reported up ~498% YoY to ¥3.3 billion, making the 2026 decline a reversal from an unusually strong prior-year base.
+Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501). It bought Beijing OmniVision, the Chinese consortium vehicle that had taken US-based OmniVision Technologies private in 2016, completing the deal in 2019. The company renamed itself 豪威集成电路（集团）股份有限公司 in June 2025 and listed H shares in Hong Kong on 12 January 2026 (0501.HK; 50.7 million shares at HK$104.80, about HK$5.32 billion gross). FY2025 revenue was ¥28.85 billion (+12.1%) and net profit ¥4.05 billion (+21.7%); image sensors brought in ¥21.2 billion, and about ¥4.9 billion came from low-margin chip distribution. 2026 has been weaker: H1 revenue was flat at ¥14.02 billion (+0.5%) with net profit down 39.9% to ¥1.22 billion, and January–September revenue was ¥22.15 billion (+1.7%) with net profit down 28.4% to ¥2.30 billion. Q3 showed some recovery (revenue ¥8.12 billion, +3.8%; net profit ¥1.08 billion, up 50.5% on Q2). Design-business revenue for the nine months fell 9.4% to ¥16.35 billion.
 :::
 
 ## What does this firm design?
 
-CMOS image sensors (smartphone and automotive cameras), plus analog and display driver solutions.
+CMOS image sensors for smartphones, cars (the company claims the world's largest share in automotive CIS), security, medical and machine vision, plus display driver and touch-display chips and analog/power chips.
 
 ## Key Facts
 
@@ -33,7 +33,7 @@ CMOS image sensors (smartphone and automotive cameras), plus analog and display 
 | **Product Focus** | CMOS image sensors, analog and display solutions |
 | **Node Sophistication** | Not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 28 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
@@ -42,13 +42,19 @@ CMOS image sensors (smartphone and automotive cameras), plus analog and display 
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** CMOS image sensors and analog chips are sensor and mixed-signal design, the middle of the difficulty range.
+- **IP ownership 4/5:** Owns OmniVision's CIS pixel and process technology portfolio and in-house analog designs, while relying on foundry partners for specialised sensor processes.
+- **Design completeness 5/5:** Full CIS product families shipped across mobile, automotive, security and medical markets over many generations.
+- **Market readiness 5/5:** Volume leader with ¥21.2 billion FY2025 image-sensor revenue and a claimed top share in automotive CIS.
 
 ## Sources
 
-- [OmniVision Group (Wikipedia)](https://en.wikipedia.org/wiki/OmniVision_Group) (28 Sep 2026)
-- [Firms act on sensor maker OmniVision's HKD4.8bn IPO on HKEX](https://law.asia/omnivision-hkex-ipo/) (28 Sep 2026)
-- [千亿芯片龙头韦尔股份拟更名'豪威集团'，去年净利增498%至33亿 (瑞财经)](https://m.rccaijing.com/news-7330236719361095012.html) (28 Sep 2026)
+- [豪威集团2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF) (31 Mar 2026)
+- [豪威集团2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-25/1225498539.PDF) (25 Aug 2026)
+- [豪威集团2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-29/1225637015.PDF) (29 Oct 2026)
+- [上海韦尔半导体股份有限公司首次公开发行股票招股说明书（申报稿） (东方财富 filing mirror)](https://pdf.dfcfw.com/pdf/H2_AN201703160412950988_1.PDF) (16 Mar 2017)
 
 ---
 

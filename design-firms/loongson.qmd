@@ -1,7 +1,7 @@
 ---
 title: "Loongson Technology · 龙芯中科技术股份有限公司"
 subtitle: "State-Backed Design House"
-description: "Formally established in Beijing's Zhongguancun district in April 2010 with funding traced to China's 10th and 11th Five-Year Plans — the clearest case in t…"
+description: "The clearest case in this tracker of a design house built for instruction-set independence: it commercialises the Godson CPU line using its own LoongArch I…"
 date: last-modified
 format:
   html:
@@ -16,24 +16,24 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Formally established in Beijing's Zhongguancun district in April 2010 with funding traced to China's 10th and 11th Five-Year Plans — the clearest case in this tracker of a design house built explicitly for indigenous instruction-set independence, developing its own LoongArch ISA rather than licensing ARM or x86. Revenue is growing but the company remains unprofitable: the formal H1 2026 report (29 August) showed revenue ¥271.9 million (+11.6% YoY) with a net loss of ¥223.9 million (narrowed 24%), gross margin up 9.6 points to 52.1%, and R&D absorbing 90.9% of revenue. The sell-side 2026 forecast has been cut (Huachuang, ¥771M on 31 August) and the equity-incentive hurdle — 2026 revenue +80%/+100% vs 2024 (~¥907M/¥1.01B) — looks a near-certain miss at the H1 run-rate. A ¥2.3 billion private placement to fund the 7000-series server CPU and GPU programs passed inquiry on 31 August and remains under SSE review.
+The clearest case in this tracker of a design house built for instruction-set independence: it commercialises the Godson CPU line using its own LoongArch ISA rather than licensing Arm or x86. The company was incorporated in Beijing on 5 March 2008 as 北京龙芯中科技术服务中心有限公司, renamed 龙芯中科技术有限公司 in 2011, and converted to a joint-stock company in November 2020. It listed on the STAR Market (688047) after CSRC registration in March 2022. BIS added it to the Entity List effective 2 March 2023. It remains loss-making: FY2025 revenue was ¥635.3 million (+26.0%) with a net loss of ¥455.1 million. H1 2026 revenue was ¥271.9 million (+11.6%), the net loss was ¥223.9 million, and gross margin was 52.1% (+9.6 points). In Q3 2026 revenue was ¥122.5 million (+14.3%) and the net loss ¥188.6 million, taking January to September revenue to ¥394.4 million (+12.5%) and the net loss to ¥412.5 million. On 16 October 2026 it cut a planned private placement from ¥2.3 billion to at most ¥1.621 billion, for 'Xnm'-process informatisation chips, CPU and GPGPU R&D. The SSE found the application compliant on 11 November 2026 and it now awaits CSRC registration.
 :::
 
 ## What does this firm design?
 
-General-purpose CPUs (the Loongson 3-series and successors) built on the self-developed LoongArch architecture, used primarily in government, state-owned enterprise, and industrial systems, with growing consumer availability. H1 2026 segment mix: informatization/IT chips ¥147M (+27.8% YoY), industrial-control chips ¥68M (-22.6% YoY), and solutions/services ¥58M (+38.7% YoY). The 3C6000 server family (16C 3C6000/S, 32C dual-die 3D6000, 64C quad-die 3E6000, all on LA664 cores) entered small-batch shipment, with management guiding order-of-magnitude 2026 growth off a tiny base; the 9A1000 GPGPU returned from fab and is scheduled for card launch H1 2027, and the 3D7000 server chip is slated for tape-out before H1 2028.
+General-purpose CPUs on its own LoongArch ISA and LA664 cores for government, state-owned enterprise, industrial-control and growing commercial markets. Server parts are the 16-core 3C6000/S, the 32-core 3C6000/D (3D6000, two dies) and the 64-core 3C6000/Q (3E6000, four dies). It also makes the 3B6000 workstation/industrial CPU and desktop 3A-series chips, and is developing a GPGPU (9A1000) with a card launch targeted for H1 2027. H1 2026 segment mix: informatisation chips ¥147 million, industrial-control chips ¥68 million, solutions ¥58 million.
 
 ## Key Facts
 
 | | |
 |---|---|
 | **Category** | State-Backed Design House |
-| **Founded** | 2010 |
+| **Founded** | 2008 |
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | General-purpose CPUs for government, industrial, and (increasingly) consumer use |
 | **Node Sophistication** | Not confirmed at leading-edge nodes; primarily mature-node CPU production |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Newest source dated 28 Sep 2026 (4 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,14 +42,21 @@ General-purpose CPUs (the Loongson 3-series and successors) built on the self-de
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-performance general-purpose server and desktop CPUs plus an in-development GPGPU sit in the brief's 4–5 band; mature nodes keep it at 4.
+- **IP ownership 5/5:** Own LoongArch ISA (since 2020) and own LA664 microarchitecture; no licensed CPU cores.
+- **Design completeness 4/5:** Several full CPU families taped out, including multi-die 32- and 64-core server packages, but on mature rather than leading nodes.
+- **Market readiness 3/5:** Volume production for government and industrial buyers, but revenue stays small (¥635 million in FY2025) and losses persist.
 
 ## Sources
 
-- [Loongson (Wikipedia)](https://en.wikipedia.org/wiki/Loongson) (28 Sep 2026)
+- [龙芯中科2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-29/1225234886.PDF) (29 Apr 2026)
+- [龙芯中科2025年度合并及母公司财务报表审计报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-29/1225235001.PDF) (29 Apr 2026)
 - [龙芯中科2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-29/1225524354.PDF) (29 Aug 2026)
-- [龙芯中科半年报业绩说明会：3C6000出货量将数量级增长、9A1000显卡H1 2027上市 (科创板日报 via 东方财富)](https://finance.eastmoney.com/a/202609113871997130.html) (11 Sep 2026)
-- [U.S. Govt Blacklists Chinese Tech Firms Loongson and Inspur](https://www.tomshardware.com/news/us-govt-blacklists-loongson-and-inspur) (06 Mar 2023)
+- [龙芯中科2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225640966.PDF) (30 Oct 2026)
+- [龙芯中科关于2026年度向特定对象发行A股股票申请收到上海证券交易所审核意见通知的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-13/1225668776.PDF) (13 Nov 2026)
+- [Additions and Revisions of Entities to the Entity List, 88 FR 13673 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2023-03-06/html/2023-04558.htm) (06 Mar 2023)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "HiSilicon · 海思技术有限公司"
 subtitle: "Fabless"
-description: "Huawei's wholly-owned chip design arm, and the entity behind China's most publicized export-control test case: the Kirin 9000S in the August 2023 Mate 60 P…"
+description: "Huawei's chip design arm and the centre of China's most watched export-control test case."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Huawei's wholly-owned chip design arm, and the entity behind China's most publicized export-control test case: the Kirin 9000S in the August 2023 Mate 60 Pro, fabricated domestically by SMIC at a 7nm-class node despite Huawei itself being Entity List-restricted since 2019. In May 2026, Huawei semiconductor unit president He Tingbo announced at ISCAS 2026 a new 'logic folding' (τ/韬 scaling) architecture — stacking two device layers vertically to raise transistor density by a claimed 53.5% — as a way to keep advancing performance without smaller lithography. The Kirin 9050 Pro shipped on 1 October 2026 across the Mate 90 series (claimed +31% overall device performance, first Geekbench results ~1,117/5,076); an updated September 2026 paper claims 41%/58%/66% CPU/GPU/NPU power reductions versus the prior generation at equal performance. On AI, Huawei Connect 2026 (Shanghai, 17 September) unveiled the Ascend 960 SuperPoD — a 4,096-card supernode using near-package optics (Hi-ONE), 8 EFLOPS FP8 — with the roadmap pulled forward: 960DT Q1 2027, Ascend 970 in 2028, 980 in 2029.
+Huawei's chip design arm and the centre of China's most watched export-control test case. HiSilicon Technologies was added to the US Entity List with its parent and 67 other Huawei affiliates effective 16 May 2019; TechInsights later found the Kirin 9000S in the August 2023 Mate 60 Pro was made by SMIC on a 7nm-class (N+2) process. Its parent, Huawei, is also on the DoD 1260H list; HiSilicon is not named separately there. On 25 May 2026, at the IEEE ISCAS conference in Shanghai, Huawei semiconductor business president He Tingbo set out the 'τ law' (韬定律), which favours 'time scaling' over geometric scaling. Huawei says it has designed and mass-produced 381 chips on this approach over six years and expects high-end chips to match 1.4nm-class transistor density by 2031 (Xinhua). The Mate 90 series launched on 1 October 2026: the base model uses the Kirin 9030, the Pro the Kirin 9035, and the Pro Max the Kirin 9050 Pro. Science and Technology Daily (13 October 2026) called the Kirin 9050 series the first product use of logic folding. At Huawei Connect on 17 September 2026, Huawei unveiled the Atlas 960E SuperPoD (up to 4,096 NPUs, 8 EFLOPS FP8, near-packaged optics) and brought its Ascend roadmap forward: 960DT in Q1 2027, 960PR in Q3 2027, 970 in 2028 and 980 in 2029. HiSilicon does not publish separate financial results.
 :::
 
 ## What does this firm design?
 
-Full-stack SoCs across smartphone (Kirin), server/PC (Kunpeng, based on ARM architecture licensed before restrictions tightened), AI accelerator (Ascend), and modem (Balong) product lines.
+Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), AI accelerator (Ascend) and modem (Balong) lines. For outside customers it designs connectivity (cellular IoT, Wi-Fi/NearLink, power-line communication), smart-vision, media, MCU, sensing, analog and optical-module chips. Kirin 9050-series blocks include the Lingxi CPU, Maliang GPU, Da Vinci NPU and Balong AI modem.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ Full-stack SoCs across smartphone (Kirin), server/PC (Kunpeng, based on ARM arch
 | **Founded** | 2004 |
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | Smartphone SoCs (Kirin), server/PC CPUs (Kunpeng), AI accelerators (Ascend), modem/baseband (Balong) |
-| **Node Sophistication** | 7nm-class via multipatterning (Kirin 9000S, August 2023); the Kirin 9050 Pro (launched 1 October 2026 in the Mate 90 series) and the rest of that 'tau-law' cohort use 3D 'logic folding' (dual-layer vertical die stacking) to raise effective transistor density by a claimed 53.5% (238 MTr/mm²) without requiring a smaller lithography node |
+| **Node Sophistication** | 7nm-class: TechInsights identified the Kirin 9000S (Mate 60 Pro, August 2023) as made on SMIC's 7nm N+2 process without EUV. The Kirin 9050 series (October 2026) is Huawei's first product use of 'logic folding' (two-layer vertically stacked logic), with a reported density of 238 MTr/mm²; no smaller lithography node is claimed |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Newest source dated 01 Oct 2026 (6 sources) |
+| **Last Verified** | 26 Nov 2026 (7 sources) |
 
 ### Design Scores
 
@@ -42,16 +42,22 @@ Full-stack SoCs across smartphone (Kirin), server/PC (Kunpeng, based on ARM arch
 | **Ambition** | <span class="complexity-bar" title="Ambition: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Domain difficulty 5, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 5, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Designs flagship mobile SoCs, server CPUs, AI accelerators and 5G modems, covering most of the hardest digital and RF design domains.
+- **IP ownership 5/5:** In-house Da Vinci NPU, Maliang GPU, Lingxi CPU cores and Balong modem, plus the logic-folding stacking method; Kunpeng stays on the Arm architecture.
+- **Design completeness 5/5:** Repeated full-SoC tape-outs at China's most advanced available node (SMIC N+2), and a 3D-stacked Kirin 9050 series in volume phones in October 2026.
+- **Market readiness 4/5:** Kirin powers Huawei's whole Mate 90 line and Ascend runs large domestic clusters; scale is limited by foundry capacity under US controls, and HiSilicon had 4% of global smartphone SoC shipments in Q1 2026 (Counterpoint via IT之家).
 
 ## Sources
 
-- [HiSilicon (Wikipedia)](https://en.wikipedia.org/wiki/HiSilicon) (28 Sep 2026)
-- [HiSilicon: What you need to know about HUAWEI's chip design unit](https://www.androidauthority.com/huawei-hisilicon-852231/) (28 Sep 2026)
-- [麒麟2026芯片今秋面世 (新浪)](https://www.sina.cn/news/detail/5302408323273587.html) (28 Sep 2026)
-- [Huawei unveils Mate 90 phones, leans on homegrown chip design to offset US curbs (Reuters)](https://www.reuters.com/business/retail-consumer/huawei-unveils-mate-90-phones-leans-homegrown-chip-design-offset-us-curbs-2026-10-01/) (01 Oct 2026)
+- [Addition of Entities to the Entity List, 84 FR 22961 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm) (21 May 2019)
+- [海思 公司简介 (HiSilicon official)](https://www.hisilicon.com/cn/about-us/company)
+- [TechInsights finds SMIC 7nm (N+2) in Huawei Mate 60 Pro (TechInsights)](https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro)
+- [华为推出“韬定律” 改写全球半导体规则 (新华网)](http://www.news.cn/tech/20260526/75603364bbae42bab67933d63d63e373/c.html) (26 May 2026)
+- [麒麟9050系列首次实现逻辑折叠技术落地 (科技日报)](https://www.stdaily.com/web/gdxw/2026-10/13/content_595385.html) (13 Oct 2026)
 - [Huawei unveils Mate 90 series with flagship Tau chips adopting logic folding (Global Times)](https://www.globaltimes.cn/page/202610/1371635.shtml) (01 Oct 2026)
-- [华为麒麟芯片'重出江湖'：性能提升36%，去年海思营收翻倍 (新浪财经)](https://finance.sina.com.cn/roll/2025-09-04/doc-infpkxsr1059506.shtml) (04 Sep 2025)
+- [HUAWEI CONNECT 2026 keynote: Atlas 960E SuperPoD and Ascend roadmap (Huawei official)](https://www.huawei.com/en/news/2026/9/hc-wang-keynote) (17 Sep 2026)
 
 ---
 

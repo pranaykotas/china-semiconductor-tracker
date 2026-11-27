@@ -1,7 +1,7 @@
 ---
 title: "MetaX Integrated Circuits · 沐曦集成电路（上海）股份有限公司"
 subtitle: "Fabless"
-description: "The 'second stock of domestic GPU' — STAR IPO 17 December 2025 raised ¥41.97亿 with a +693% first day and ¥330 billion initial cap, the peak moment of the G…"
+description: "One of the four domestic GPU start-ups that listed in the 2025–26 wave."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The 'second stock of domestic GPU' — STAR IPO 17 December 2025 raised ¥41.97亿 with a +693% first day and ¥330 billion initial cap, the peak moment of the GPU listing frenzy; FY2025 revenue ¥16.44亿 (+121%) still loss-making (-¥7.89亿). H1 2026 (formal filing, 30 August): revenue ¥13.24亿 (+44.7%) with headline net profit turning positive at ¥6.12亿 — but only because of ¥8.87亿 of non-cash fair-value gains; excluding non-recurring items the company still lost ¥4900万, and gross margin was 57.2%. A tranche of IPO offline-allotment shares (3.49% of the company) came off lock-up on 17 September, and the market cap had eased to roughly ¥2,080亿 by late September. A plan to issue up to 5% new H shares in Hong Kong was announced 12 June 2026, pending CSRC filing. Its C600 fully-domestic-chain closure is the flagship proof that AI chips can be built without TSMC.
+One of the four domestic GPU start-ups that listed in the 2025–26 wave. Its STAR IPO on 17 December 2025 raised about ¥41.97亿 at ¥104.66 a share and the stock closed up 692.95% on day one. FY2025 revenue was ¥16.44亿 (+121.3%) with a net loss of ¥7.89亿. 2026 brought the turn: January–September revenue reached ¥28.24亿 (+128.5%) and attributable net profit ¥6.39亿, with profit excluding non-recurring items of ¥2.59亿. Q3 alone brought revenue of ¥15.0亿, more than all of H1, and ex-items profit of ¥3.08亿, the second straight quarter of ex-items profit (Q2: about ¥0.54亿). Earlier in the year headline profit had leaned on fair-value gains, so the Q3 ex-items figure is the more meaningful signal. A board resolution of 12 June 2026 approved a plan to issue up to 5% new H shares in Hong Kong; no HKEX filing had been found by late November.
 :::
 
 ## What does this firm design?
 
-Data-center GPGPU chips/cards, GPU IP, MetaXLink cluster interconnect, AI software stack. Flagship 曦云C600 — the first high-performance GPU on a fully domestic process chain, with HBM3e and FP8 support, having passed China's national security-certification (安可) evaluation — entered mass production and delivery in H1 2026 (May); the C700 (H100-class) is in core verification with tape-out targeted within 2026 and volume around H2 2027; MXMACA reports compatibility for 6,000+ CUDA applications.
+Data-centre GPGPU chips and cards (曦云C training/inference, 曦思N inference, 曦索X scientific compute), 曦景S supernode systems, MetaXLink interconnect and the MXMACA software stack. The 曦云C600, built on a fully domestic supply chain, entered mass production in May 2026; its successor C700 had core design and functional verification largely complete as of September 2026, with tape-out still ahead.
 
 ## Key Facts
 
@@ -33,21 +33,29 @@ Data-center GPGPU chips/cards, GPU IP, MetaXLink cluster interconnect, AI softwa
 | **Product Focus** | Full-stack GPGPU: 曦云C training/inference (C500/C600, C700 in dev), 曦思N inference, 曦索X scientific compute, 曦彩G graphics |
 | **Node Sophistication** | C500 N7-equivalent + HBM2e; C600 domestic advanced node + HBM; C700 targeting ~H100-level (per company statements relayed by 21经济, exact node undisclosed) |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 26 Mar 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** High-performance training/inference GPGPU with HBM and cluster interconnect: top of the difficulty scale.
+- **IP ownership 4/5:** Self-developed GPU architecture and MXMACA software stack; no licensed GPU cores reported.
+- **Design completeness 4/5:** Several full GPU products taped out and shipped (C500, C600 in mass production); next generation C700 not yet taped out.
+- **Market readiness 4/5:** Volume production with material revenue: ¥28.24亿 in the first nine months of 2026 and two consecutive quarters of ex-items profit.
 
 ## Sources
 
-- [沐曦股份科创板上市首日涨693% (上观新闻)](https://www.jfdaily.com/news/detail?id=1037108) (17 Dec 2025)
-- [沐曦2025年报：营收16.44亿，C600全国产供应链 (电子工程专辑)](https://www.eet-china.com/mp/a492274.html) (26 Mar 2026)
+- [华泰联合证券关于沐曦集成电路（上海）股份有限公司首次公开发行股票并在科创板上市之上市保荐书 (上交所披露 via 东方财富)](https://pdf.dfcfw.com/pdf/H2_AN202510181764072252_1.pdf) (18 Oct 2025)
+- [A股国产算力再添一员！沐曦股份登陆科创板 (财联社)](https://www.cls.cn/detail/2232260) (17 Dec 2025)
+- [沐曦股份上市后首份年报：营收与GPU销量翻倍增长下 净亏损收窄至7.89亿元 (财联社)](https://www.cls.cn/detail/2326549) (27 Mar 2026)
+- [沐曦股份商业化拐点初现 (经济参考报 via 同花顺)](https://stock.10jqka.com.cn/20260921/c680106722.shtml) (21 Sep 2026)
+- [沐曦股份前三季度营收翻倍扣非扭亏 系统级算力布局加速完善 (智通财经 via 同花顺)](https://news.10jqka.com.cn/20261030/c681306253.shtml) (30 Oct 2026)
 
 ---
 

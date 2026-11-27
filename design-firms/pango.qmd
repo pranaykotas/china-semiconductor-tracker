@@ -1,7 +1,7 @@
 ---
 title: "Pango Micro (Shenzhen) · 深圳市紫光同创电子股份有限公司"
 subtitle: "Fabless"
-description: "The last big unlisted domestic FPGA asset and the volume player in comms-side programmable logic; 2025 net loss narrowed to ¥108m (from ¥344m)."
+description: "The last large unlisted domestic FPGA house and the volume supplier of comms-side programmable logic."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The last big unlisted domestic FPGA asset and the volume player in comms-side programmable logic; 2025 net loss narrowed to ¥108m (from ¥344m). STAR listing tutoring (CICC) filed April 2025 — the fifth progress report was filed with the Shenzhen CSRC bureau on 15 July and published 3 August 2026, still pre-acceptance, with the fundraising plan undetermined; a January 2026 round made 北京京国管股权投资基金 a >5% shareholder. On the product front, it launched the PG3T500 (a first domestic ~50M-gate FPGA) and PG2K100 heterogeneous SoPC in October 2025, with 28nm in volume and 14nm capability claimed — a near-term test of FPGA valuations after Fudan Micro's scarcity-driven rally.
+The last large unlisted domestic FPGA house and the volume supplier of comms-side programmable logic. It is still loss-making: Unigroup Guoxin's 2025 annual report shows Pango's FY2025 net loss at ¥2.75亿, of which Unigroup Guoxin booked ¥0.78亿. CITIC Securities has been tutoring it for an A-share IPO since the Shenzhen CSRC bureau registration in spring 2025; I found no exchange acceptance as of November 2026. Two capital increases in 2025 diluted Unigroup Guoxin's stake from 28.24% to 26.58%. On product, it showed the PG2K100 SoPC and PG2T160H FPGA in 2025 and in July 2026 launched the FinFET Titan-3 family (PG3T1300/PG3T1500), which it calls China's first self-owned-IP 'hundred-million-gate' FPGA, plus a PG3T1300 accelerator card. The listing will test FPGA valuations after Fudan Micro's scarcity-driven rally.
 :::
 
 ## What does this firm design?
 
-Communication/industrial FPGAs (Logos-2/Titan-2/Kosmo-2) and in-house design software.
+Communication, industrial and data-centre FPGAs (Logos, Titan, Kosmo, Titan-3), heterogeneous SoPCs, accelerator cards and in-house design software.
 
 ## Key Facts
 
@@ -30,25 +30,30 @@ Communication/industrial FPGAs (Logos-2/Titan-2/Kosmo-2) and in-house design sof
 | **Category** | Fabless |
 | **Founded** | 2013 |
 | **Location** | Shenzhen, Guangdong |
-| **Product Focus** | FPGA: Logos-2/Titan-2/Kosmo-2 lines + in-house EDA — comms, industrial, consumer |
-| **Node Sophistication** | Mid-range FPGA nodes (28nm-class mainstream in domestic comms); high-end FinFET line not yet demonstrated vs Fudan/Anlogic |
+| **Product Focus** | FPGA and SoPC: Logos/Titan/Kosmo lines, the FinFET Titan-3 (PG3T1300/PG3T1500) high-end family launched July 2026, PG2K100 heterogeneous SoPC, plus in-house EDA; telecom, industrial, data-centre acceleration |
+| **Node Sophistication** | 28nm-class mainstream; Titan-3 high-end FPGAs on a FinFET process launched at electronica China, July 2026 (node not stated) |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 03 Aug 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-end FinFET FPGAs with PCIe Gen4 and high-speed SerDes hard cores are hard digital designs, a notch below RF or GPU work.
+- **IP ownership 4/5:** Own FPGA architecture and in-house EDA; company reports nearly 80% of 700+ IP filings as core IP.
+- **Design completeness 3/5:** Several FPGA families in volume at 28nm-class; the FinFET Titan-3 has only just launched and volume is unproven.
+- **Market readiness 3/5:** Raised from 2 to 3: revenue passed ¥15亿 in 2022 per the company, in volume with telecom customers, but still loss-making (FY2025 -¥2.75亿).
 
 ## Sources
 
-- [紫光同创科创板上市辅导备案 (证券时报)](https://www.stcn.com/article/detail/1764250.html) (30 Apr 2025)
-- [中信证券关于紫光同创首次公开发行股票并上市辅导第五期工作报告 (CITIC Securities)](https://cs.ecitic.com/newsite/tzgg/ipoqyfdgg/202608/t20260803_1215249.html) (03 Aug 2026)
-- [紫光同创获新融资：京国管基金持股超5% (新浪财经)](https://finance.sina.com.cn/roll/2026-01-20/doc-inhhxqwx6212594.shtml) (20 Jan 2026)
+- [紫光同创启动A股上市辅导，中信证券担任辅导机构 (DoNews, citing 芯东西 and CSRC)](https://www.donews.com/news/detail/1/5139983.html) (06 May 2025)
+- [紫光国微2025年年度报告：联营企业紫光同创财务信息 (深交所)](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-21/4f2f2ee1-d0a8-4539-b324-4191f3bd9f5d.PDF) (21 Apr 2026)
+- [紫光同创发布国内首款自主产权亿门级高端FPGA产品，采用FinFET工艺 (IT之家)](https://www.ithome.com/0/972/407.htm) (03 Jul 2026)
 
 ---
 

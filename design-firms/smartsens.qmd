@@ -1,7 +1,7 @@
 ---
 title: "SmartSens Technology · 思特威（上海）电子科技股份有限公司"
 subtitle: "Fabless"
-description: "The clearest import-substitution winner in CIS: #1 globally in surveillance CIS, now cracking flagship smartphone cameras (Xiaomi/OPPO main and sub cameras…"
+description: "STAR-listed (688213) fabless CIS designer."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The clearest import-substitution winner in CIS: #1 globally in surveillance CIS, now cracking flagship smartphone cameras (Xiaomi/OPPO main and sub cameras) and scaling automotive CIS — FY2025 revenue ¥90.31亿 (+51.3%), of which smartphone ¥46.75亿 and automotive ¥11.22亿 (+113%). H1 2026 (formal filing 21 Aug): revenue ¥46.00亿 (+21.5%), net profit ¥5.28亿 (+33.2%); automotive ¥6.36亿 (+28.6%, Q2 +106% QoQ); its 200MP SCC62HS flagship sensor (announced June) is slated for mass production from Q3. The ≤¥32亿 capital raise — first floated in March 2026 — cleared CSRC registration on 4 June and launched issuance on 30 September, funding high-performance CIS (¥1.445bn), automotive CIS (¥753m) and AI-CIS/edge-ASIC (¥740m) — an attempt to outgrow the sensor business.
+STAR-listed (688213) fabless CIS designer. TSR data cited in its FY2025 report rank it first globally by security-camera CIS shipments in 2024, fifth in smartphone CIS and fourth in automotive CIS. FY2025 revenue was ¥90.31亿 (+51.3%) and net profit ¥10.01亿 (+154.9%); smartphone sales were ¥46.75亿 and automotive ¥11.22亿 (+113.0%). Growth slowed in 2026. In H1, smartphone revenue rose only 1.2% to ¥17.51亿, while security/AIoT grew 45.6% to ¥17.18亿 and automotive 28.6% to ¥6.36亿. For January–September 2026, revenue was ¥75.61亿 (+19.7%) and net profit ¥8.40亿 (+20.1%). In October 2026 it completed a ¥32.0亿 private placement (36,760,482 shares at ¥87.05), with the proceeds earmarked for high-performance CIS, automotive CIS and AI-vision/edge-ASIC projects, a bid to grow beyond sensors.
 :::
 
 ## What does this firm design?
 
-1–50MP+ CMOS image sensors (security, smartphone, automotive, machine vision) plus emerging AI-vision/edge ASIC solutions.
+CMOS image sensors from 1MP to 200MP for security/AIoT, smartphones, automotive (1–8MP AT series), drones and machine vision, plus emerging AI-vision and edge-ASIC products.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ The clearest import-substitution winner in CIS: #1 globally in surveillance CIS,
 | **Founded** | 2017 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | CMOS image sensors for security/AIoT, smartphone, automotive and machine vision |
-| **Node Sophistication** | Specialty CIS platforms; 50MP flagship main-camera sensors (SC585XS family, LOFIC HDR 2.0) described by the company as a fully domesticated process flow; exact nm not disclosed |
+| **Node Sophistication** | Specialty CIS processes including stacked BSI; 50MP flagship sensors (SC585XS/SC595XS/SC5A5XS, pixels up to 1.6µm), a 200MP 0.61µm sensor (SCC80XS, October 2025) and the SCC62HS 200MP sensor on its domestic stacked-BSI platform (H1 2026); the company says its high-end products have a fully domestic production flow; nm not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 25 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
@@ -42,12 +42,19 @@ The clearest import-substitution winner in CIS: #1 globally in surveillance CIS,
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-end stacked-BSI smartphone and automotive CIS with LOFIC HDR is harder than commodity sensors; kept at 4 but note the rubric places sensors at 3.
+- **IP ownership 5/5:** Pixel, readout and LOFIC HDR technologies are in-house, with no licensed sensor cores.
+- **Design completeness 4/5:** Full product families taped out and shipping across four end-markets (monthly CIS shipments reached 200 million units in December 2025, per the FY2025 report).
+- **Market readiness 5/5:** Global leader in security CIS by 2024 shipments (TSR) with ¥90.31亿 FY2025 revenue and ¥10.01亿 net profit.
 
 ## Sources
 
-- [思特威2025年年度报告 (巨潮资讯)](http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260327/cbe93bc5c61443d880f37708a0126825.PDF) (27 Mar 2026)
-- [思特威半年报：营收46亿+21%，拟定增32亿投向高性能CIS与端侧AI (腾讯新闻)](https://news.qq.com/rain/a/20260825A034UX00) (25 Aug 2026)
+- [思特威2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-28/1225631523.PDF) (28 Oct 2026)
+- [思特威2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-22/1225488534.PDF) (22 Aug 2026)
+- [思特威2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-28/1225047323.PDF) (28 Mar 2026)
+- [思特威关于2026年度向特定对象发行股票发行结果暨股本变动公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-14/1225603719.PDF) (14 Oct 2026)
 
 ---
 

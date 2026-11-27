@@ -1,7 +1,7 @@
 ---
-title: "Cambricon Technologies · 寒武纪科技股份有限公司"
+title: "Cambricon Technologies · 中科寒武纪科技股份有限公司"
 subtitle: "Fabless"
-description: "Spun out of the Chinese Academy of Sciences' Institute of Computing Technology in March 2016; originally supplied AI silicon IP to Huawei before going inde…"
+description: "Founded on 15 March 2016 by Chen Tianshi with the Chinese Academy of Sciences' asset vehicle (中科算源), and listed on the STAR Market (688256) on 20 July 2020…"
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-cambricon.png"
 ---
 
-**Chinese name:** 寒武纪科技股份有限公司 (Hánwǔjì Kējì Gǔfèn Yǒuxiàn Gōngsī)
+**Chinese name:** 中科寒武纪科技股份有限公司 (Zhōngkē Hánwǔjì Kējì Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-Spun out of the Chinese Academy of Sciences' Institute of Computing Technology in March 2016; originally supplied AI silicon IP to Huawei before going independent, Cambricon is now one of China's most closely watched Nvidia-alternative plays, briefly becoming China's most valuable listed company by market cap. Added to the US Entity List on 16 December 2022 alongside YMTC and SMEE. Full-year 2025 revenue reached ¥6.497 billion with ¥2.059 billion net profit — its first clearly profitable year — and H1 2026 brought ¥5.996 billion revenue (+108.1% YoY) and ¥2.311 billion net profit (+122.6%); Q1 2026 alone was ¥2.885 billion revenue (+159.6% YoY). The stock crossed a ¥1 trillion market capitalization on 30 June 2026 (first STAR Market member to reach it), easing to roughly ¥7,500亿 after the 7 August results. Its July 2026 restricted-share incentive plan sets a 2026 revenue target of ≥¥13.5 billion (implying H2 ≥¥7.5 billion) and a cumulative 2026–28 target of ¥100 billion; supply remains the binding constraint — inventory was ¥8.248 billion (45.3% of assets) at mid-2026.
+Founded on 15 March 2016 by Chen Tianshi with the Chinese Academy of Sciences' asset vehicle (中科算源), and listed on the STAR Market (688256) on 20 July 2020. Cambricon is the most closely watched domestic alternative to Nvidia accelerators. BIS added ten Cambricon entities to the Entity List effective 16 December 2022, all with a footnote 4 (foreign direct product) designation. FY2025 revenue reached ¥6.497 billion (+453%) with net profit of ¥2.059 billion, its first profitable year. In January to September 2026 revenue was ¥9.526 billion (+106.8%) and net profit ¥3.715 billion; Q3 alone brought ¥3.531 billion of revenue (+104.5%) and ¥1.404 billion of profit. Its market capitalisation crossed ¥1 trillion intraday on 30 June 2026, the first STAR Market stock to do so (Xinhua Finance). The July 2026 restricted-share plan sets, for its first grantee class, a 2026 revenue target of ≥¥13.5 billion (trigger ¥10.8 billion) and cumulative 2026–28 revenue of ≥¥100 billion. Supply is the binding constraint: inventory rose to ¥11.66 billion at 30 September 2026, from ¥4.94 billion at end-2025.
 :::
 
 ## What does this firm design?
 
-AI accelerator chips spanning cloud training/inference and edge inference, positioned as a domestic substitute as US export controls restrict Nvidia GPU access in China.
+AI accelerator chips (the MLU line) and boards for cloud servers, edge computing devices and terminals, with its own neural-network instruction set and software stack, positioned as a domestic substitute as US controls restrict Nvidia GPU sales in China.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ AI accelerator chips spanning cloud training/inference and edge inference, posit
 | **Founded** | 2016 |
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | AI accelerator chips for cloud training/inference and edge devices |
-| **Node Sophistication** | Not disclosed; treated by markets as China's leading domestic alternative to Nvidia accelerators |
-| **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Newest source dated 28 Sep 2026 (6 sources) |
+| **Node Sophistication** | Not disclosed in filings |
+| **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
@@ -42,22 +42,26 @@ AI accelerator chips spanning cloud training/inference and edge inference, posit
 | **Ambition** | <span class="complexity-bar" title="Ambition: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Domain difficulty 5, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Cloud training and inference accelerators are top-tier (5) design work.
+- **IP ownership 5/5:** Own neural-network ISA and processor architecture developed from its CAS research lineage; no licensed accelerator cores.
+- **Design completeness 4/5:** Multiple generations of cloud and edge MLU chips taped out and shipping, but node and foundry details are undisclosed, so 5 is not confirmed.
+- **Market readiness 5/5:** ¥9.5 billion revenue and ¥3.7 billion profit in the first nine months of 2026 make it the largest listed domestic AI-chip vendor at volume.
 
 ## Sources
 
-- [Cambricon Technologies (Wikipedia)](https://en.wikipedia.org/wiki/Cambricon_Technologies) (28 Sep 2026)
-- [Cambricon's second act: From Huawei's castoff to China's AI hopeful](https://www.digitimes.com/news/a20250829PD213/cambricon-huawei-ai-chip-startup-shanghai.html) (28 Sep 2026)
-- [寒武纪2026年一季度归母净利润增超185%，存货跌价计提2.46亿元 (每日经济新闻)](https://www.nbd.com.cn/articles/2026-04-29/4374207.html) (29 Apr 2026)
-- [长江存储、上海微电子、寒武纪等36家公司被美纳入实体清单 (财新)](https://www.caixin.com/m/2022-12-16/101978580.html) (16 Dec 2022)
-- [寒武纪交出半年报：营收60亿元、净利23亿元双双翻倍 (每日经济新闻)](https://www.nbd.com.cn/articles/2026-08-07/4535627.html) (07 Aug 2026)
-- [中科寒武纪科技股份有限公司2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-08/1225464971.PDF) (08 Aug 2026)
+- [中科寒武纪科技股份有限公司2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF) (13 Mar 2026)
+- [中科寒武纪科技股份有限公司2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF) (24 Oct 2026)
+- [寒武纪2026年限制性股票激励计划（草案）摘要公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-07-29/1225445752.PDF) (29 Jul 2026)
+- [Additions and Revisions to the Entity List and Conforming Removal From the Unverified List, 87 FR 77505 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2022-12-19/html/2022-27151.htm) (19 Dec 2022)
+- [科创板首只万亿市值股票诞生 (新华财经)](https://www.cnfin.com/yw-lb/detail/20260630/4433498_1.html) (30 Jun 2026)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for Cambricon Technologies**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Cambricon%20Technologies&firm-name=Cambricon%20Technologies%20%E5%AF%92%E6%AD%A6%E7%BA%AA%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for Cambricon Technologies**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Cambricon%20Technologies&firm-name=Cambricon%20Technologies%20%E4%B8%AD%E7%A7%91%E5%AF%92%E6%AD%A6%E7%BA%AA%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

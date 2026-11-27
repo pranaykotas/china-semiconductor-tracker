@@ -1,7 +1,7 @@
 ---
 title: "Enflame Technology · 上海燧原科技股份有限公司"
 subtitle: "Fabless"
-description: "Founded March 2018 by two former AMD engineers, with Tencent among its backers; completed its Shanghai STAR Market IPO on September 11, 2026 — priced 31 Au…"
+description: "Incorporated in Shanghai on 19 March 2018 and co-founded by Zhao Lidong, a former AMD senior director, with Zhang Yalin."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded March 2018 by two former AMD engineers, with Tencent among its backers; completed its Shanghai STAR Market IPO on September 11, 2026 — priced 31 August at ¥142.18/share for ¥6.119 billion gross ($912M), the stock closed up 179% on debut at ¥397, pushing market capitalization past ¥170 billion. The concentration caveat that defined its prospectus carried into listing: Tencent (a ~20% shareholder through affiliated vehicles) accounted for 83.79% of FY2025 revenue, and the top five customers 96.89%; long-term strategic allotments included GigaDevice, Xiaomi, Tongfu Microelectronics and Hua Hong subsidiaries (Tencent's vehicle 上海启善 locked up for 36 months). H1 2026 revenue was ¥1.12 billion (+279% YoY) against a ¥632 million net loss, with January–September revenue guided at ¥2.3–3.0 billion; chairman Zhao Lidong said signed orders are executable into 2027 and the Gen4 product has passed multiple customers' hardware and model tests, with small-volume delivery expected within 2026.
+Incorporated in Shanghai on 19 March 2018 and co-founded by Zhao Lidong, a former AMD senior director, with Zhang Yalin. Tencent and its concert party hold 20.26%. It listed on the STAR Market (688801) on 11 September 2026 at ¥142.18 per share, raising ¥6.119 billion gross. Customer concentration is the defining risk in its prospectus: sales to Tencent (direct and via its AVAP model) were 83.79% of FY2025 revenue, and the top five customers took 96.89%. FY2025 revenue was ¥990.2 million (2024: ¥722.4 million) with a net loss of ¥1.164 billion. H1 2026 revenue was ¥1.120 billion (+279%) with a ¥632 million net loss. January to September 2026 revenue reached ¥2.332 billion (+331.7%), with a net loss of ¥754 million, inside the ¥2.3–3.0 billion range the prospectus had guided. Its fourth-generation L600 training/inference module had returned from fab but was not yet in volume delivery when the prospectus was signed.
 :::
 
 ## What does this firm design?
 
-AI training and inference accelerators (branded GCUs) for cloud compute, with an accompanying software stack.
+Cloud AI training and inference chips, sold as AI accelerator cards/modules and Cloud Blazer POD (云燧智算机) rack systems with its own software stack. It has developed four architecture generations and five cloud AI chips, and more than 80% of card revenue in the reporting period came from inference products.
 
 ## Key Facts
 
@@ -33,22 +33,27 @@ AI training and inference accelerators (branded GCUs) for cloud compute, with an
 | **Product Focus** | AI training and inference accelerators (GCU — general-purpose compute units) |
 | **Node Sophistication** | Not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 28 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Cloud AI training/inference accelerators are top-tier (5) design work.
+- **IP ownership 4/5:** Own accelerator architecture across four in-house generations (prospectus); reliance on licensed interface IP is not detailed, so 4 is kept.
+- **Design completeness 4/5:** Five cloud AI chips across four architecture generations taped out, with the fourth-generation L600 back from fab.
+- **Market readiness 4/5:** Revenue of ¥2.3 billion in nine months of 2026 shows volume shipment, but 84% dependence on Tencent and continued losses keep it at 4.
 
 ## Sources
 
-- [Enflame (Wikipedia)](https://en.wikipedia.org/wiki/Enflame) (28 Sep 2026)
-- [AI chipmaker Enflame sets subscription date for near $900 million Shanghai IPO](https://finance.yahoo.com/technology/ai/articles/ai-chipmaker-enflame-sets-subscription-date-for-near-900-million-shanghai-ipo-030523823.html) (28 Sep 2026)
-- [美禁令重塑半導體供應鏈？中國燧原科技搭上「國產替代」熱潮，IPO 籌 61 億攻自主算力 (TechOrange)](https://techorange.com/2026/09/14/tencent-enflame-shanghai-912-million-ipo/) (14 Sep 2026)
+- [燧原科技首次公开发行股票并在科创板上市招股说明书 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) (08 Sep 2026)
+- [燧原科技首次公开发行股票科创板上市公告书 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-10/1225556294.PDF) (10 Sep 2026)
+- [上海燧原科技股份有限公司2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225650150.PDF) (31 Oct 2026)
 
 ---
 

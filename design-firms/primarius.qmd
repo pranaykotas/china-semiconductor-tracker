@@ -1,7 +1,7 @@
 ---
 title: "Primarius Technologies · 上海概伦电子股份有限公司"
 subtitle: "EDA & IP Provider"
-description: "STAR-listed (688206, January 2022) specialist in the most physics-heavy corner of EDA — compact modeling/TCAD and memory design tools, the layer where Syno…"
+description: "STAR-listed (688206) since 28 December 2021."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-STAR-listed (688206, January 2022) specialist in the most physics-heavy corner of EDA — compact modeling/TCAD and memory design tools, the layer where Synopsys/Cadence still set the bar — that pivoted in 2026 into consolidation: its purchase of analog-IP vendor 锐成芯微 (100%) and its subsidiary 纳能微 (45.64%) for ~¥2.17bn in shares and cash cleared CSRC registration on 26 June 2026 (证监许可〔2026〕1505号, ~6 months from acceptance to approval), assets transferred by 31 July, and 67.5m new shares registered at ¥17.42 in mid-August with a ≤¥1.05bn matching financing still in progress — the template deal for Beijing's push to build scale domestic EDA champions. The organic business remains small: H1 2026 revenue ¥2.40亿 (+10.1%) swinging to a ¥6.7m net loss (deal fees, lower investment income), with domestic EDA license revenue +19.8% and test systems +31.1% and R&D at 55.9% of revenue.
+STAR-listed (688206) since 28 December 2021. It works in the most physics-heavy part of EDA: device modelling and characterisation, circuit simulation and memory design flows, plus semiconductor parameter test systems. In 2026 it became an EDA-plus-IP company by buying 100% of analog and physical-IP vendor 锐成芯微 and 45.64% of 纳能微. The CSRC registration approval (证监许可〔2026〕1505号) was disclosed on 27 June 2026, and 67,456,798 consideration shares were issued at ¥17.42. A matching placement of 26,978,417 shares at ¥38.92 (about ¥10.50亿) was registered on 3 September, taking total shares to 531,014,050. FY2025 revenue was ¥4.84亿 (+15.4%) with net profit of ¥0.34亿. Consolidating the two IP firms lifted Q3 2026 revenue to ¥1.77亿 (+84.5%), so revenue for January–September was ¥4.18亿 (+32.8%), net profit ¥0.66 million, and the result excluding non-recurring items a ¥24.9 million loss.
 :::
 
 ## What does this firm design?
 
-EDA tools (device characterization, compact models, memory and power-semiconductor flows, DTCO) and, post-deal, 1,000+ physical IP packages across 30+ global foundry processes licensed to chip designers.
+EDA tools (device characterisation and compact modelling, SPICE simulation, memory and power-device flows, DTCO), semiconductor parameter test systems, and, since 2026, more than 1,000 mature physical-IP solutions built with 30-plus foundries worldwide.
 
 ## Key Facts
 
@@ -33,7 +33,7 @@ EDA tools (device characterization, compact models, memory and power-semiconduct
 | **Product Focus** | EDA for device-level design and characterization (SPICE modeling, TCAD, memory/compound-semiconductor flows) plus test/verification systems; since 2026, a large semiconductor-IP portfolio via the 锐成芯微 acquisition |
 | **Node Sophistication** | Not applicable — an EDA software and IP vendor; tools qualified across mature-to-advanced domestic nodes |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 27 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
@@ -42,11 +42,19 @@ EDA tools (device characterization, compact models, memory and power-semiconduct
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Device modelling and SPICE-class simulation are among the most physics-intensive EDA segments, where Synopsys and Cadence still lead.
+- **IP ownership 4/5:** Core modelling and simulation engines are in-house (the company traces them to its ProPlus-era founding team); the IP portfolio came through acquisition rather than organic development.
+- **Design completeness 3/5:** Point tools are strong but it does not offer a full design flow; the IP business adds blocks rather than full chips.
+- **Market readiness 3/5:** Small revenue base (¥4.84亿 in FY2025) and near break-even in 2026; adoption is real but narrow.
 
 ## Sources
 
+- [概伦电子2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225648713.PDF) (31 Oct 2026)
 - [概伦电子2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-27/1225514208.PDF) (27 Aug 2026)
+- [概伦电子2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-16/1225108676.PDF) (16 Apr 2026)
+- [概伦电子首次公开发行股票科创板上市公告书 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2021-12-27/1212022272.PDF) (27 Dec 2021)
 - [概伦电子关于发行股份及支付现金购买锐成芯微100%股权及纳能微45.64%股权之标的资产过户完成的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-04/1225455594.PDF) (04 Aug 2026)
 
 ---

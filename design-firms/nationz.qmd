@@ -1,7 +1,7 @@
 ---
 title: "NSING Technologies (Nations Technologies) · 国民技术股份有限公司"
 subtitle: "Fabless"
-description: "The security-silicon incumbent — much of China's compliant TPM/TCM supply for government PCs and banks — and an unexpectedly AI-adjacent one: its April 202…"
+description: "A long-standing supplier of trusted-computing and security silicon that is now selling into AI infrastructure."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The security-silicon incumbent — much of China's compliant TPM/TCM supply for government PCs and banks — and an unexpectedly AI-adjacent one: its April 2026 N32H493 is the first domestic MCU designed for 800G/1.6T optical modules, now in 量产导入 at tier-1/2 module makers with the M32H5 (1.6T+) next in line. H1 2026 marked the first half-year profit after years of losses (revenue ¥9.06亿 +43.4%, 归母 net ¥4.41 million) — though ex-items it still lost ¥23.6 million, the chip line (¥4.30亿, +38.1%) roughly balanced by the still-sinking graphite-anode materials arm (¥4.38亿, +50.5% at tiny margins). Two price letters in 2026 (March +15–20%; 11 August, +10–20% effective 1 October) track the analog inflation cycle; H shares listed 23 March 2026 (02701.HK, HK$10.80, ~HK$945m). Live risk flag: outstanding guarantees to subsidiaries (¥1.24bn) equal ~135% of audited net assets. FY2025 revenue ¥13.60亿 with loss halved.
+A long-standing supplier of trusted-computing and security silicon that is now selling into AI infrastructure. Its MCUs have reached sales in AI server power supplies, and its high-speed optical-module MCU is in customer introduction and testing. In H1 2026 it posted a half-year profit after years of losses: revenue ¥9.06亿 (+43.39%) and net profit ¥4.41 million, though it still lost ¥23.57 million excluding one-off items. The chip business (¥4.35亿, +35%) was smaller than the low-margin graphite anode business (¥4.55亿, +56%). By 9M 2026 revenue had reached ¥15.19亿 (+58.5%) and net profit ¥8.99 million, with Q3 revenue up 87.74%. Its H shares listed on 23 March 2026 at HK$10.80. Risk flag: guarantee balances of ¥12.32亿 equal 70.09% of net assets (H1 2026). FY2025 revenue was ¥13.60亿 (+16.51%) and the net loss narrowed to ¥1.15亿.
 :::
 
 ## What does this firm design?
 
-32-bit general/auto MCUs, secure elements/TPM/TCM, BMS PMICs, optical-module control MCUs, IoT RF.
+32-bit general-purpose and automotive MCUs, security and trusted-computing chips, BMS chips, optical-module and server-power control MCUs, IoT RF chips.
 
 ## Key Facts
 
@@ -30,24 +30,30 @@ The security-silicon incumbent — much of China's compliant TPM/TCM supply for 
 | **Category** | Fabless |
 | **Founded** | 2000 |
 | **Location** | Shenzhen, Guangdong |
-| **Product Focus** | General+secure MCUs (N32 line), TPM/TCM security chips (Z32H330TC dual-algorithm for Windows PCs), BMS/PMIC, RF; legacy battery-materials arm |
-| **Node Sophistication** | 40nm-class secure MCU/TCM (NS350); mainstream N32 on mature nodes |
+| **Product Focus** | General-purpose and secure MCUs (N32 line, Arm Cortex-M4/M7 based), trusted-computing and security chips, BMS chips, RF chips; graphite anode materials arm |
+| **Node Sophistication** | Mature nodes; process nodes not disclosed in filings |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 22 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 3, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Security MCUs, BMS and RF are mixed-signal but mature-node, commodity-adjacent products.
+- **IP ownership 3/5:** In-house security, power and RF platforms, but MCU CPU cores are licensed Arm Cortex-M4/M7.
+- **Design completeness 4/5:** Full-chip MCU, security and BMS families taped out and in volume.
+- **Market readiness 4/5:** Chip revenue ¥4.35亿 in H1 2026 (+35%) from volume shipments; group profitable only marginally.
 
 ## Sources
 
-- [国民技术半年报首盈+国内首款光模块MCU N32H493 (财联社)](https://www.cls.cn/detail/2461409) (22 Aug 2026)
-- [NSING Technologies 2026中期報告 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101371.pdf) (21 Aug 2026)
+- [国民技术2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225061567.PDF) (31 Mar 2026)
+- [国民技术2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-22/1225492105.PDF) (22 Aug 2026)
+- [国民技术2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-27/1225625901.PDF) (27 Oct 2026)
 
 ---
 

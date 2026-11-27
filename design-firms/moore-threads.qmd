@@ -1,7 +1,7 @@
 ---
-title: "Moore Threads · 摩尔线程智能科技（北京）有限责任公司"
+title: "Moore Threads · 摩尔线程智能科技（北京）股份有限公司"
 subtitle: "Fabless"
-description: "Founded June 2020 by Zhang Jianzhong, Nvidia's former China general manager; filed for a mainland China IPO in late 2024 and completed it on the Shanghai S…"
+description: "Incorporated in Beijing on 11 June 2020 and led by Zhang Jianzhong, formerly Nvidia's China general manager."
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-moore-threads.png"
 ---
 
-**Chinese name:** 摩尔线程智能科技（北京）有限责任公司 (Mó'ěr Xiànchéng Zhìnéng Kējì (Běijīng) Yǒuxiàn Zérèn Gōngsī)
+**Chinese name:** 摩尔线程智能科技（北京）股份有限公司 (Mó'ěr Xiànchéng Zhìnéng Kējì (Běijīng) Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded June 2020 by Zhang Jianzhong, Nvidia's former China general manager; filed for a mainland China IPO in late 2024 and completed it on the Shanghai STAR Market on December 5, 2025 at an issue price of ¥114.28/share — the stock later traded as high as ¥657.02 intraday. Added to the Entity List the same day as Biren (October 17, 2023), underscoring how directly the US targeted China's two leading GPU startups together. On 7 August 2026 its board approved a plan to pursue an H-share listing on the Hong Kong Stock Exchange (announced 9–10 August); a special shareholders' meeting approved the H-share plan (≤10% of post-issuance shares plus a 15% greenshoe) on 28 August 2026, though no CSRC overseas-listing filing or HKEX A1 had been published as of 11 October 2026.
+Incorporated in Beijing on 11 June 2020 and led by Zhang Jianzhong, formerly Nvidia's China general manager. BIS added three Moore Threads entities to the Entity List effective 17 October 2023 with a footnote 4 designation, in the same action as Biren. It listed on the STAR Market (688795) on 5 December 2025, issuing 70 million shares at ¥114.28. FY2025 revenue was ¥1.506 billion (+243%) with a net loss of ¥1.001 billion and R&D of ¥1.305 billion. Growth has since accelerated: January to September 2026 revenue was ¥3.289 billion (+319%), and the company swung to a net profit of ¥37.7 million (still a ¥130.7 million loss excluding non-recurring items). Q3 2026 revenue alone was ¥1.552 billion. On 7 August 2026 the board approved a plan to issue H shares and list on the HKEX Main Board. It still needs shareholder approval, a CSRC filing and HKEX review, and no HKEX application had been found as of 26 November 2026.
 :::
 
 ## What does this firm design?
 
-Consumer and data-center GPUs, explicitly positioned in domestic coverage as 'China's answer to Nvidia.' H1 2026 (filing 9 August): revenue ¥1.736 billion (+147.4% YoY — already more than full-year 2025's ¥1.506 billion), cloud/data-center products 97.5% of sales, headline net loss narrowed 95.7% to ¥11.6 million (still ¥151 million loss on an adjusted basis) with gross margin 56.95%; the Kuae (夸娥) cluster business booked ¥660 million of contracted sales in the half. Next-generation '花港' architecture (unpublished December 2025) targets >100,000-card clusters.
+Full-function GPUs for AI training and inference, graphics rendering and video, all built on its own MUSA unified architecture across five generations (苏堤, 春晓, 曲院, 平湖 and, from 2025, 花港). The flagship MTT S5000 training/inference card offers up to 1,000 TFLOPS dense AI compute and underpins KUAE (夸娥) clusters of 10,000+ cards. Planned 花港-based chips are 华山 (AI training/inference) and 庐山 (graphics).
 
 ## Key Facts
 
@@ -33,28 +33,35 @@ Consumer and data-center GPUs, explicitly positioned in domestic coverage as 'Ch
 | **Product Focus** | Consumer and data-center GPUs |
 | **Node Sophistication** | Designed for leading-edge nodes; fabrication access constrained by its Entity List status |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
-| **Last Verified** | Newest source dated 28 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Full-function data-centre and graphics GPUs are top-tier (5) design work.
+- **IP ownership 4/5:** Five generations of its own MUSA GPU architecture per the FY2025 annual report; use of any licensed third-party blocks is not disclosed, so 4 is kept.
+- **Design completeness 4/5:** Several GPU generations taped out and shipping, from consumer cards to the S5000 data-centre part.
+- **Market readiness 4/5:** ¥3.3 billion revenue in nine months of 2026 and first quarterly profit show volume data-centre shipments, though scale is far below Nvidia's China peak.
 
 ## Sources
 
-- [Moore Threads (Wikipedia)](https://en.wikipedia.org/wiki/Moore_Threads) (28 Sep 2026)
-- [摩尔线程智能科技（北京）股份有限公司首次公开发行股票并在科创板上市招股说明书 (Shanghai Stock Exchange prospectus)](https://static.sse.com.cn/stock/disclosure/announcement/c/202509/002098_20250919_IP6Z.pdf) (19 Sep 2025)
-- [摩尔线程关于筹划发行H股股票并在香港联交所主板上市的提示性公告（公告2026-030）](https://pdf.dfcfw.com/pdf/H2_AN202608091827791238_1.pdf) (09 Aug 2026)
+- [摩尔线程2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-27/1225197717.PDF) (27 Apr 2026)
+- [摩尔线程2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF) (29 Oct 2026)
+- [摩尔线程关于筹划发行H股股票并在香港联合交易所有限公司主板上市的提示性公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-10/1225465337.PDF) (10 Aug 2026)
+- [摩尔线程智能科技（北京）股份有限公司首次公开发行股票并在科创板上市招股说明书 (上交所)](https://static.sse.com.cn/stock/disclosure/announcement/c/202509/002098_20250919_IP6Z.pdf) (19 Sep 2025)
+- [Entity List Additions, 88 FR 71991 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2023-10-19/html/2023-23048.htm) (19 Oct 2023)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for Moore Threads**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Moore%20Threads&firm-name=Moore%20Threads%20%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%EF%BC%88%E5%8C%97%E4%BA%AC%EF%BC%89%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for Moore Threads**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Moore%20Threads&firm-name=Moore%20Threads%20%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%EF%BC%88%E5%8C%97%E4%BA%AC%EF%BC%89%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

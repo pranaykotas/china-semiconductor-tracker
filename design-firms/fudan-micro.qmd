@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Fudan Microelectronics Group · 上海复旦微电子集团股份有限公司"
 subtitle: "Fabless"
-description: "Flagship of domestic FPGA independence — its parts underpin satellite, power-grid and telecom infrastructure — and the highest-profile pure-commercial desi…"
+description: "The flagship of domestic FPGA independence, with parts in satellite, power-grid and telecom infrastructure, and the highest-profile commercial design firm …"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Flagship of domestic FPGA independence — its parts underpin satellite, power-grid and telecom infrastructure — and the highest-profile pure-commercial design victim so far of US controls: added 12 September 2025 with Footnote 4, hitting fabs, EDA and IP outputs simultaneously; no status change through October 2026. The forced pivot (strategic wafer/tooling stockpile grew from ~¥600m 2020 to ~¥3.1bn by H1 2025; inventory was still 32.8% of current assets at mid-2026) paid off handsomely under scarcity: FY2025 revenue ¥39.82亿 (+10.9%); H1 2026 revenue ¥22.25亿 (+21.0%) and net profit ¥8.49亿 (+338.6%) — though ¥4.66–4.70亿 of that was a one-off fair-value gain on its 盛合晶微 (SJ Semi) strategic placement, leaving adjusted profit at ¥4.12亿 (+125.9%). FPGA was ¥7.4亿 (+8.7%) of the half, non-volatile memory ¥6.21亿 (+41.1%) on NAND/NOR price hikes, and car-grade MCUs passed 20M units annualized.
+The flagship of domestic FPGA independence, with parts in satellite, power-grid and telecom infrastructure, and the highest-profile commercial design firm hit by US controls so far: BIS added it to the Entity List effective 12 September 2025 (Federal Register, 16 September 2025) with a Footnote 4 designation, citing supply to China's military and security apparatus and to Russian military end users; its test arm Sino IC Technology (华岭) was listed with Footnote 4 in the same rule. Scarcity has since lifted results. FY2025 revenue was ¥39.82亿 (+10.9%) though net profit fell 59.4% to ¥2.32亿. H1 2026 revenue rose 21.0% to ¥22.25亿 and net profit 338.6% to ¥8.49亿, but ¥4.68亿 came from fair-value gains on financial assets (mainly its strategic-placement stake in 盛合晶微); adjusted profit was ¥4.12亿 (+125.9%). Q3 2026 revenue was ¥13.38亿 (+12.9%), giving 9M revenue of ¥35.64亿 (+17.8%) and 9M net profit of ¥10.6亿 (+221%), with adjusted 9M profit ¥7.69亿 (+153.8%). In the nine months, FPGA and other chips brought ¥11.96亿 (+7.2%), non-volatile memory ¥10.92亿 (+39.5%) on NAND/NOR price rises, and security/ID chips ¥7.26亿. Inventory was ¥25.36亿 at mid-2026 (36.3% of net assets).
 :::
 
 ## What does this firm design?
 
-FPGAs/PSoCs/RF-FPGAs/FPAI programmable-AI chips + EDA, secure-identity/smartcard ICs, non-volatile memory, smart-meter MCUs.
+FPGAs, PSoCs, RF-FPGAs/RFSoCs and FPAI programmable-AI chips with in-house EDA; secure-identity and smartcard ICs; non-volatile memory; smart-meter MCUs.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ FPGAs/PSoCs/RF-FPGAs/FPAI programmable-AI chips + EDA, secure-identity/smartcard
 | **Founded** | 1998 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | FPGA family (million-gate 28nm mainstream, billion-gate FinFET, RF-FPGA, PSoC, FPAI), security/ID chips, EEPROM/NOR/SLC NAND, metering MCUs; test via 华岭股份 |
-| **Node Sophistication** | 28nm CMOS mainline; 1x-nm-class FinFET products in customer intro; 2.5D packaging; FN4 constraint blocks foreign tools/output at advanced nodes |
-| **Entity List** | Yes — US Commerce BIS (Entity List, Footnote 4) |
-| **Last Verified** | Newest source dated 28 Mar 2026 (2 sources) |
+| **Node Sophistication** | 1x-nm FinFET and mature-node SRAM FPGA, RF-FPGA, PSoC and FPAI product lines (2025 annual report); 28nm mainline; Footnote 4 designation extends US jurisdiction to foreign-made items destined for the company |
+| **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
@@ -42,12 +42,19 @@ FPGAs/PSoCs/RF-FPGAs/FPAI programmable-AI chips + EDA, secure-identity/smartcard
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** SRAM FPGAs up to 4,000K logic cells with 32Gbps SerDes and RF-direct-sampling RFSoCs are among the hardest programmable-logic designs.
+- **IP ownership 4/5:** Own FPGA architecture and its own FPGA place-and-route EDA; processing-system CPU cores in PSoCs are not disclosed as in-house.
+- **Design completeness 4/5:** Full FPGA, PSoC, RFSoC and FPAI families shipped at 28nm and 1x-nm FinFET, but FinFET parts are a minority of volume.
+- **Market readiness 4/5:** Volume supplier with ¥39.82亿 FY2025 revenue and ¥11.96亿 FPGA revenue in 9M 2026; leading domestic FPGA position but small globally.
 
 ## Sources
 
-- [复旦微电回应被列入实体清单：战略备货与国产化工具链 (观察者网)](https://www.guancha.cn/economy/2025_09_15_790121.shtml) (15 Sep 2025)
-- [复旦微电2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-28/1225048628.PDF) (28 Mar 2026)
+- [Additions and Revisions to the Entity List, 90 FR 44496 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17893.htm) (16 Sep 2025)
+- [复旦微电2025年年度报告摘要 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-28/1225048628.PDF) (28 Mar 2026)
+- [复旦微电：2026年上半年净利润8.49亿元 同比增长338.58% (中国证券报·中证网, via 东方财富)](https://finance.eastmoney.com/a/202608173843569380.html) (17 Aug 2026)
+- [复旦微电：前三季净利增2.2倍 单季扣非反超归母 (面包财经, via 同花顺)](https://stock.10jqka.com.cn/20261029/c681250933.shtml) (29 Oct 2026)
 
 ---
 

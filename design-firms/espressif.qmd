@@ -1,7 +1,7 @@
 ---
 title: "Espressif Systems (Shanghai) · 乐鑫信息科技（上海）股份有限公司"
 subtitle: "Fabless"
-description: "The only Chinese fabless with genuine global developer-ecosystem dominance (Wi-Fi MCU #1 worldwide) — FY2025 revenue ¥25.65亿 (+27.8%), net ¥4.98亿, overseas…"
+description: "The Chinese fabless firm with the strongest global developer following, ranked first in the Wi-Fi MCU segment and fifth in the overall Wi-Fi market by TSR …"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The only Chinese fabless with genuine global developer-ecosystem dominance (Wi-Fi MCU #1 worldwide) — FY2025 revenue ¥25.65亿 (+27.8%), net ¥4.98亿, overseas revenue +40.4%. H1 2026 (interim 30 July): revenue ¥14.81亿 (+18.9%) with net profit ¥3.34亿 (+27.9%) and record 49.3% gross margin — Q2 was the first-ever >¥8亿 quarter; management also announced a ¥50–100m share buyback for equity incentives. Product cadence stayed fast: ESP32-E22 tri-band Wi-Fi 6E (CERTIFIED 6E mark obtained in Q2) and the ESP32-S31 dual-core RISC-V SoC (sampled May, in mass production since July); Wi-Fi 7 capability is targeted by mid-2027. Its pivot to fully self-developed RISC-V cores removes the last foreign-IP dependency across its mainstream line.
+The Chinese fabless firm with the strongest global developer following, ranked first in the Wi-Fi MCU segment and fifth in the overall Wi-Fi market by TSR (cited in its 2025 annual report). FY2025 revenue ¥25.65亿 (+27.8%), net profit ¥4.98亿 (+46.7%). H1 2026 revenue ¥14.81亿 (+18.9%), net profit ¥3.34亿 (+27.9%) and gross margin 49.3%, with a ¥50-100m buyback for staff incentives. Q3 2026 revenue was ¥8.89亿 (+33.4%) and net profit ¥2.19亿 (+89.4%), giving 9M revenue ¥23.70亿 (+23.9%) and net profit ¥5.53亿 (+46.8%). Product cadence is fast: ESP32-E22 received Wi-Fi CERTIFIED 6E in June 2026, and the dual-core RISC-V ESP32-S31 (unveiled March) entered mass production on 27 July 2026. Its shift to self-developed RISC-V cores reduces foreign CPU-IP dependence, though the Xtensa-based ESP32-S3 remains in the line-up.
 :::
 
 ## What does this firm design?
 
-Wi-Fi/BLE/Thread connectivity SoCs and MCUs with self-designed RISC-V CPUs, plus modules/devkits (M5Stack majority-owned).
+Wi-Fi/BLE/Thread/Zigbee connectivity SoCs and MCUs with self-designed RISC-V CPUs, Wi-Fi 6E co-processors, plus modules and devkits.
 
 ## Key Facts
 
@@ -30,10 +30,10 @@ Wi-Fi/BLE/Thread connectivity SoCs and MCUs with self-designed RISC-V CPUs, plus
 | **Category** | Fabless |
 | **Founded** | 2008 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | Wi-Fi/Bluetooth/802.15.4 connectivity SoCs — the ESP32 family (C/H/P/S lines) from entry MCU to dual-band Wi-Fi 6 (ESP32-C5) and BLE 6.0 (ESP32-H4) |
-| **Node Sophistication** | 40nm-class mainstream — deliberately mature; value is in integration and software, not geometry |
+| **Product Focus** | Wi-Fi/Bluetooth/802.15.4 connectivity SoCs: ESP32 C, H, S, P and E series, from entry RISC-V MCUs to dual-band Wi-Fi 6 (ESP32-C5), tri-band Wi-Fi 6E co-processor (ESP32-E22) and the dual-core RISC-V ESP32-S31 |
+| **Node Sophistication** | Mature nodes (40nm-class, not disclosed in filings); value lies in integration and software, not geometry |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 30 Jul 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
@@ -42,13 +42,20 @@ Wi-Fi/BLE/Thread connectivity SoCs and MCUs with self-designed RISC-V CPUs, plus
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Integrated RF transceivers for Wi-Fi 6/6E and BLE alongside MCU cores are demanding mixed-signal designs.
+- **IP ownership 5/5:** Own RF, baseband and RISC-V cores for most lines; ESP32-S3 still licenses Xtensa LX7, so 5 is generous but defensible.
+- **Design completeness 5/5:** Many full SoC families taped out and in mass production each year (C5, C6, H2, H4, P4, E22, S31).
+- **Market readiness 5/5:** Global Wi-Fi MCU leader per TSR, ¥25.65亿 FY2025 revenue and record quarterly sales in 2026.
 
 ## Sources
 
 - [乐鑫科技2025年年度报告摘要 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-21/1225022430.PDF) (21 Mar 2026)
-- [乐鑫2025年报解读：净利4.98亿+47%，海外+40% (新浪财经)](https://finance.sina.com.cn/stock/aigc/stockfs/2026-03-20/doc-inhrrvnu0725505.shtml) (20 Mar 2026)
-- [乐鑫科技2026年上半年净利3.34亿元同比增27.93%，拟回购5000万-1亿元 (东方财富)](https://finance.eastmoney.com/a/202607303827106633.html) (30 Jul 2026)
+- [乐鑫科技2026年上半年净利3.34亿元，拟回购5000万-1亿元 (证券时报网, via 东方财富)](https://finance.eastmoney.com/a/202607303827106633.html) (30 Jul 2026)
+- [乐鑫科技前三季度营收23.70亿元，净利润5.53亿元 (证券之星)](https://wap.stockstar.com/detail/IG2026102300031521) (23 Oct 2026)
+- [ESP32-S31 Now in Mass Production and Available for Purchase (company site)](https://www.espressif.com/en/news/ESP32_S31_Mass_Production) (27 Jul 2026)
+- [Espressif Milestones (company site)](https://www.espressif.com/en/company/about-us/milestones)
 
 ---
 

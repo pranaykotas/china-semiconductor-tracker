@@ -1,7 +1,7 @@
 ---
 title: "Novosense Semiconductor · 苏州纳芯微电子股份有限公司"
 subtitle: "Fabless"
-description: "China's most credible challenger to ADI/TI in automotive/energy infrastructure analog, where certification — not lithography — is the moat."
+description: "A leading domestic challenger to ADI and TI in automotive and energy-infrastructure analog, where qualification and certification matter more than lithogra…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's most credible challenger to ADI/TI in automotive/energy infrastructure analog, where certification — not lithography — is the moat. Revenue is exploding (+71.8% FY2025 to ¥33.68亿; +66.7% H1 2026 to ¥25.40亿), and the accounting turnaround arrived in H1 — net profit ¥67.6m, but ex-non-recurring items still -¥47.9m, with the true inflection being Q2's first positive adjusted quarter (+¥6.9m) partly flattered by PE-fund fair-value gains. Automotive now 32.4% of revenue (19.5亿 cumulative car chips) and pan-energy ~58%; the MagIc magnetic-sensor consolidation lifted sensors to the #2-margin line, a third-generation isolation platform (packages 50–70% smaller) launched 10 October, and the automotive HSMT SerDes (6.4Gbps) is verified at a head ADAS customer with mass-production adoption in progress — the 'buy share with R&D' stage of the climb, now with price-hike leverage as TI/ADI repriced in September 2026.
+A leading domestic challenger to ADI and TI in automotive and energy-infrastructure analog, where qualification and certification matter more than lithography. FY2025 revenue was ¥33.68亿 (+71.8%), with automotive electronics 35.2% and pan-energy 52.9% of sales; the 2025 purchase of magnetic-sensor maker 麦歌恩 (MagnTek) widened the sensor line. Growth accelerated in 2026: H1 revenue ¥25.40亿 (+66.7%) with net profit ¥6,759万 and pan-energy up to 58.0% of revenue, then Q3 revenue ¥16.86亿 (+100.3% year on year). For January–September revenue reached ¥42.26亿 (+78.7%) and attributable net profit ¥0.84亿, but profit excluding non-recurring items was still about -¥0.35亿, so the core business is near break-even rather than solidly profitable. Founders Wang Shengyang and Sheng Yun are ex-ADI engineers (annual report biographies).
 :::
 
 ## What does this firm design?
 
-Sensor signal conditioning, isolation/interface, gate drivers and power-path protection for EVs, PV/storage, and industrial systems.
+Sensor signal conditioning and magnetic/pressure sensors, digital isolators and isolated interfaces, gate drivers, power-path protection, automotive SBCs and real-time control MCUs for EVs, PV/storage, AI-server power and industrial systems.
 
 ## Key Facts
 
@@ -31,23 +31,30 @@ Sensor signal conditioning, isolation/interface, gate drivers and power-path pro
 | **Founded** | 2013 |
 | **Location** | Suzhou, Jiangsu |
 | **Product Focus** | Automotive and industrial analog: sensor signal-chain ASICs, magnetic/pressure sensors, digital isolators, gate drivers, LED/motor drivers |
-| **Node Sophistication** | Specialty analog nodes undisclosed; flagship metrics: <1µV-referred sensor ASICs, AEC-Q100/Q103 parts, ASIL-D safety chain, 4,200+ SKUs |
+| **Node Sophistication** | Specialty analog/BCD and isolation processes, nodes undisclosed; AEC-Q100 automotive parts and an ISO 26262 functional-safety flow; 3,900+ orderable part numbers at end-2025 (FY2025 annual report); third-generation capacitive isolation parts in packages 50–70% smaller launched 10 October 2026 |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 28 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Mixed-signal analog, isolation and sensor ICs: hard to qualify for automotive but in the rubric's mixed-signal band (3), not high-performance compute or RF.
+- **IP ownership 4/5:** Own analog and capacitive-isolation IP developed in-house since 2013; founding team from ADI; no evidence of licensed core analog blocks.
+- **Design completeness 4/5:** Full product families taped out and shipped (3,900+ orderable parts at end-2025), on mature specialty nodes rather than leading-edge.
+- **Market readiness 4/5:** Volume production with material revenue: ¥33.68亿 in FY2025 and ¥42.26亿 in the first nine months of 2026, though still loss-making ex-items.
 
 ## Sources
 
-- [纳芯微2026年半年度报告 (上交所)](http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-28/688052_20260828_S5WN.pdf) (28 Aug 2026)
 - [纳芯微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225059424.PDF) (31 Mar 2026)
+- [纳芯微上半年泛能源业务收入占比上升 多款AI服务器电源芯片实现批量供货 (证券日报 via 同花顺)](https://stock.10jqka.com.cn/20260904/c679601957.shtml) (04 Sep 2026)
+- [纳芯微(688052)：下游需求旺盛 三季度收入同环比持续高增 (长江证券研报 via 格隆汇)](https://m.gelonghui.com/news/5345572) (05 Nov 2026)
+- [纳芯微推出小型化封装的数字隔离器和隔离接口 (人民财讯/证券时报 via 同花顺)](https://news.10jqka.com.cn/20261010/c680546366.shtml) (10 Oct 2026)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
-title: "Rockchip · 福州瑞芯微电子股份有限公司"
+title: "Rockchip · 瑞芯微电子股份有限公司"
 subtitle: "Fabless"
-description: "Founded 2001 in Fuzhou, Fujian — one of China's longest-running fabless SoC vendors, widely used in white-label and embedded hardware globally (notably in …"
+description: "Founded on 25 November 2001 in Fuzhou as 福州瑞芯微电子有限公司, converted to a joint-stock company in July 2015 and listed on the Shanghai Stock Exchange on 7 Februa…"
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-rockchip.png"
 ---
 
-**Chinese name:** 福州瑞芯微电子股份有限公司 (Fúzhōu Ruìxīnwēi Diànzǐ Gǔfèn Yǒuxiàn Gōngsī)
+**Chinese name:** 瑞芯微电子股份有限公司 (Ruìxīnwēi Diànzǐ Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded 2001 in Fuzhou, Fujian — one of China's longest-running fabless SoC vendors, widely used in white-label and embedded hardware globally (notably in the single-board-computer and IoT hobbyist hardware market). H1 2026 revenue reached ¥2.877 billion (+40.6% YoY) with net profit of ¥859 million (+61.7% YoY), Q2 alone ¥1.67 billion (+44%) with a strategic inventory build (¥1.52 billion) against tight foundry capacity; management citing an edge-AI product push across multiple end markets. At the 11 September interim briefing management guided Q3 to 'continue growing normally' and confirmed its RK186X next-gen AI co-processor for a Q4 launch window (RK182X already in mass production across AI TVs, robots and NAS); the long-promised flagship RK3688 remained unannounced as of 11 October, with the company only promising it 'as soon as possible'.
+Founded on 25 November 2001 in Fuzhou as 福州瑞芯微电子有限公司, converted to a joint-stock company in July 2015 and listed on the Shanghai Stock Exchange on 7 February 2020 (603893). Its SoCs are widely used in white-label tablets, set-top boxes, single-board computers and embedded hardware. FY2025 revenue was ¥4.40 billion (+40.4%) and net profit ¥1.04 billion (+74.8%). H1 2026 revenue rose 40.6% to ¥2.877 billion and net profit 61.7% to ¥859 million, with inventory built up to ¥1.52 billion against tight supply. For January–September 2026 revenue was ¥4.45 billion (+41.6%) and net profit ¥1.33 billion (+70.9%); Q3 alone brought ¥1.57 billion revenue (+43.6%) and ¥473 million net profit (+90.5%). The Q3 report says RK182X volume ramps and large RK3572 shipments come in Q4 2026, a new co-processor is due within the year, RK3668 is about to enter production and RK3688 will follow.
 :::
 
 ## What does this firm design?
 
-Application processor SoCs for tablets, set-top boxes, and embedded/IoT devices.
+Arm-based AIoT application processors (RK3588, RK3576, RK3572 and the RV11 vision series) with in-house NPU, ISP and video codec IP, audio processors (RK2116/RK2118), streaming-media SoCs, and the RK182X AI co-processor for running on-device large models, plus companion chips (power management, wireless, interface).
 
 ## Key Facts
 
@@ -30,30 +30,38 @@ Application processor SoCs for tablets, set-top boxes, and embedded/IoT devices.
 | **Category** | Fabless |
 | **Founded** | 2001 |
 | **Location** | Fuzhou, Fujian |
-| **Product Focus** | Application processor SoCs for tablets, set-top boxes, IoT, and embedded devices |
-| **Node Sophistication** | Mature nodes typical of embedded/IoT application processors |
+| **Product Focus** | AIoT application processor SoCs and AI co-processors for tablets, set-top boxes, vision, automotive, industrial and robotics devices |
+| **Node Sophistication** | 8nm for the RK3588, RK3576 and RK3572 flagship-to-mid-range tier (2025 annual report); next-generation RK3668/RK3688 described only as 'more advanced process' |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 18 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 3, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 5, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Mid-to-high-end 8nm AIoT SoCs with NPUs are mixed-complexity, below server CPU or GPU design.
+- **IP ownership 3/5:** CPU cores are licensed from Arm; NPU, ISP and codec IP are in-house ('IP先行' strategy), so a mix.
+- **Design completeness 5/5:** Repeated full-SoC tape-outs across a flagship-to-entry range, three of them at 8nm.
+- **Market readiness 4/5:** Volume production with ¥4.4 billion FY2025 revenue, but no third-party ranking found to support 'market leader at scale'.
 
 ## Sources
 
+- [瑞芯微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-15/1225103780.PDF) (15 Apr 2026)
+- [瑞芯微2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-18/1225478618.PDF) (18 Aug 2026)
+- [瑞芯微2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-27/1225627336.PDF) (27 Oct 2026)
+- [下游需求持续释放 瑞芯微上半年净利同比增逾六成 (上海证券报, via 同花顺)](https://stock.10jqka.com.cn/20260818/c679025072.shtml) (18 Aug 2026)
 - [国产IC设计龙头瑞芯微上市首日涨44% (财联社)](https://m.cls.cn/detail/438950) (07 Feb 2020)
-- [下游需求持续释放 瑞芯微上半年净利同比增逾六成 (上海证券报)](https://stock.10jqka.com.cn/20260818/c679025072.shtml) (18 Aug 2026)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for Rockchip**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Rockchip&firm-name=Rockchip%20%E7%A6%8F%E5%B7%9E%E7%91%9E%E8%8A%AF%E5%BE%AE%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for Rockchip**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Rockchip&firm-name=Rockchip%20%E7%91%9E%E8%8A%AF%E5%BE%AE%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

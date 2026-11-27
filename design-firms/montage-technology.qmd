@@ -1,7 +1,7 @@
 ---
 title: "Montage Technology · 澜起科技股份有限公司"
 subtitle: "Fabless"
-description: "Founded 2004 in Shanghai; a global leader in server memory interface chips (DDR5 registering clock drivers), a niche but structurally important part of the…"
+description: "Founded in Shanghai in 2004 and headquartered in Xuhui District; listed on the STAR Market (688008) and, from 9 February 2026, in Hong Kong (6809.HK; 75.8 …"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded 2004 in Shanghai; a global leader in server memory interface chips (DDR5 registering clock drivers), a niche but structurally important part of the data-center supply chain, with an active collaboration with Intel on AI-related chips. H1 2026 revenue reached ¥3.335 billion (+26.7% YoY) with net profit of ¥1.997 billion (+72.3%; adjusted ¥1.322 billion +21.2%) — one of the stronger, steadier growth stories among this tracker's design firms, benefiting from the same AI-driven memory/data-center demand cycle; the four 'new products' (MRCD/MDB second-gen, PCIe retimer, CKD, CXL MXC) grew 80.7% to ¥538 million. A+H completed on 9 February 2026 (6809.HK, ~HK$8bn incl. greenshoe). The season's tail risk is regulatory, not commercial: on 15 July 2026 Seoul prosecutors raided Montage's Korean office (alongside Renesas and Rambus) over alleged price collusion in memory interface chips — the three hold >93% share — with no charges announced as of early October; Korea accounted for ¥2.93 billion of FY2025 revenue.
+Founded in Shanghai in 2004 and headquartered in Xuhui District; listed on the STAR Market (688008) and, from 9 February 2026, in Hong Kong (6809.HK; 75.8 million H shares at HK$106.89 including the over-allotment, about HK$8.1 billion gross). Frost & Sullivan ranks it first in memory interconnect chips with 36.8% of a market where the top three hold 93.4% (2024), and second in PCIe retimers (10.9%). FY2025 revenue was ¥5.46 billion (+49.9%) and net profit ¥2.24 billion (+58.4%). H1 2026 revenue was ¥3.335 billion (+26.7%) and net profit ¥1.997 billion (+72.3%); for January–September 2026 revenue reached ¥5.41 billion (+33.4%) and net profit ¥3.24 billion (+98.3%), with Q3 revenue ¥2.08 billion (+46.0%). The main risk is regulatory: on 15 July 2026 the fair-trade division of the Seoul Central District Prosecutors' Office searched Montage's Korean office over suspected antitrust violations (Renesas and Rambus were also searched, according to 中国基金报). Montage said on 17 July that neither it nor its staff had been charged; no charges had been reported as of 26 November 2026.
 :::
 
 ## What does this firm design?
 
-Memory interface chips for server DRAM modules and data-center/AI interconnect chips, including CXL-related products.
+Interconnect chips for servers and AI infrastructure: DDR5 memory interface chips (RCD/DB, MRCD/MDB for MRDIMM, CKD for client modules) and module companion chips, PCIe 5.0/CXL 2.0 and PCIe 6.x/CXL 3.x retimers on its own SerDes IP, CXL memory expansion controllers (MXC) and clock chips, plus the Jintide server CPU product line.
 
 ## Key Facts
 
@@ -30,25 +30,32 @@ Memory interface chips for server DRAM modules and data-center/AI interconnect c
 | **Category** | Fabless |
 | **Founded** | 2004 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | Memory interface chips (DDR5 registering clock drivers) and data-center/AI interconnect chips |
+| **Product Focus** | Memory interface chips (DDR5 RCD/DB, MRCD/MDB, CKD), PCIe/CXL retimers, CXL memory expansion controllers (MXC), clock chips and Jintide server CPUs |
 | **Node Sophistication** | Not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 28 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 3, IP ownership 5 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** DDR5 memory interface and PCIe 6/CXL 3 retimer design at 9,200–12,800 MT/s is advanced high-speed mixed-signal work.
+- **IP ownership 5/5:** Leads JEDEC DDR5 memory interface standard work and uses in-house PCIe SerDes IP in its retimers.
+- **Design completeness 5/5:** Complete DDR4 and DDR5 interface families plus retimer and CXL lines taped out and shipped across several generations.
+- **Market readiness 5/5:** World number one in memory interconnect chips (36.8%, Frost & Sullivan 2024) with ¥5.46 billion FY2025 revenue.
 
 ## Sources
 
-- [Montage Technology (Wikipedia)](https://en.wikipedia.org/wiki/Montage_Technology) (28 Sep 2026)
-- [Chinese IC design company Montage Technology cooperates with Intel to produce more AI chips](https://ijiwei.com/n/850608) (28 Sep 2026)
-- [澜起科技：2026年中报净利润为19.97亿元 (腾讯新闻)](https://news.qq.com/rain/a/20260829A04V7600) (29 Aug 2026)
+- [澜起科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225057736.PDF) (31 Mar 2026)
+- [澜起科技2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-29/1225530401.PDF) (29 Aug 2026)
+- [澜起科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF) (30 Oct 2026)
+- [澜起科技关于配合韩国相关调查的说明公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-07-17/1225429161.PDF) (17 Jul 2026)
+- [全球最大内存接口芯片公司突遭变故 韩国检方突击搜查澜起科技 (中国基金报, via 东方财富)](https://finance.eastmoney.com/a/202607163808974074.html) (16 Jul 2026)
 
 ---
 

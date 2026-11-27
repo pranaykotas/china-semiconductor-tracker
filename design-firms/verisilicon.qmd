@@ -1,7 +1,7 @@
 ---
 title: "VeriSilicon · 芯原微电子（上海）股份有限公司"
 subtitle: "EDA & IP Provider"
-description: "Founded August 2001; the world's seventh-largest silicon IP vendor by one industry ranking (IPnest, 2023), and China's leading chip-design-service/IP-licen…"
+description: "STAR-listed (688521) and China's largest silicon-IP vendor: IPnest ranks it first in mainland China and eighth globally by 2024 IP-licensing revenue, and s…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded August 2001; the world's seventh-largest silicon IP vendor by one industry ranking (IPnest, 2023), and China's leading chip-design-service/IP-licensing firm — a different business model from every other entry in this tracker, since it designs chips for customers rather than selling its own branded product. Revenue has grown very fast but profitability has not followed: H1 2026 revenue reached ¥1.864 billion (+91.4% YoY, a record half-year, with chip量产 services +185%), while net loss widened to ¥612 million (roughly 91% worse than the prior year). Demand visibility sharpened in August: backlog stood at ¥12.45 billion at 30 June (+142.5% vs Q1-end, 83%+ from data-center/AI ASIC work) and ¥15.14 billion of new orders were booked 1 January–17 August — and management issued its first-ever profit outlook (adjusted EBITDA positive in H2 2026; adjusted net profit positive in FY2027). Its UCIe die-to-die PHY IP passed silicon validation inside customer projects, and an H-share listing A1 was filed with HKEX on 1 April 2026 (CITIC/UBS), pending CSRC and HKEX clearance.
+STAR-listed (688521) and China's largest silicon-IP vendor: IPnest ranks it first in mainland China and eighth globally by 2024 IP-licensing revenue, and sixth globally by royalty revenue (as cited in its FY2025 annual report). Most firms in this tracker sell their own chips; VeriSilicon instead designs chips for customers. Revenue has grown fast but profit has not followed. FY2025 revenue was ¥31.52亿 (+35.8%) with a net loss of ¥5.28亿. For January–September 2026, revenue was ¥31.81亿 (+41.1%) and the net loss ¥8.69亿 (Q3 alone: revenue ¥13.17亿, net loss ¥2.57亿). The order book is the main development. Backlog reached ¥185.69亿 at 30 September 2026 (+265.9% on end-2025), with over 81% from data-processing applications, mainly AI compute, and new orders signed between 1 January and 30 October came to about 2.88 times the ¥59.60亿 signed in all of 2025. Mass-production services, not IP licensing, now drive growth (¥18.98亿 in the first nine months, +86.8%; IP licensing flat at ¥4.83亿). An H-share listing application was filed with HKEX on 1 April 2026 (CITIC Securities and UBS as joint sponsors); no listing had followed by late November.
 :::
 
 ## What does this firm design?
 
-Licensable semiconductor IP blocks and full custom ASIC/SoC design services for other companies' chip products, increasingly weighted toward AI ASIC design services.
+Licensable semiconductor IP (GPU, NPU, video, display and other processor IP) plus turnkey ASIC/SoC design and mass-production services for other companies' chips, now weighted heavily towards AI and data-centre ASICs.
 
 ## Key Facts
 
@@ -31,23 +31,29 @@ Licensable semiconductor IP blocks and full custom ASIC/SoC design services for 
 | **Founded** | 2001 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Semiconductor IP licensing and one-stop chip customization (ASIC/SoC design services) |
-| **Node Sophistication** | Not applicable — a design-service and IP-licensing firm, not a chip brand owner |
+| **Node Sophistication** | Leading-node design services for customers: in January–September 2026, 55.3% of design-service revenue came from 7nm-and-below projects and 70.9% from 14nm-and-below (Q3 2026 report); it does not sell its own branded chips |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 18 Aug 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Over half of 2026 design-service revenue comes from 7nm-and-below projects and over 81% of backlog is AI/data-processing ASIC work, which puts it in the high-performance tier rather than mixed-signal.
+- **IP ownership 4/5:** Owns a broad in-house IP portfolio (GPU, NPU, VPU, display IP) that IPnest ranks eighth globally by licensing revenue, though customer ASICs also integrate licensed third-party CPU cores.
+- **Design completeness 4/5:** Delivers full-chip tape-outs for customers (110 design projects in execution at 30 September 2026) but does not own complete branded product families.
+- **Market readiness 4/5:** Material revenue at scale (¥31.52亿 in FY2025; ¥31.81亿 in the first nine months of 2026) and a ¥185.69亿 backlog, but still loss-making.
 
 ## Sources
 
-- [China-based VeriSilicon became the world's 7th largest silicon IP vendor, says IPnest](https://www.digitimes.com/news/a20230425VL206/ic-design-distribution-ip-verisilicon.html) (25 Apr 2023)
-- [芯原股份上半年营收增长91%，仍亏损6.12亿元 (TechNode China)](https://cn.technode.com/post/2026-08-18/verisilicon-first-half-2026-revenue-loss-orders/) (18 Aug 2026)
+- [芯原股份2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225649712.PDF) (31 Oct 2026)
+- [芯原股份2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-18/1225478749.PDF) (18 Aug 2026)
+- [芯原股份2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225060349.PDF) (31 Mar 2026)
 - [芯原股份关于向香港联交所递交H股发行并上市申请并刊发申请资料的公告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-02/1225073660.PDF) (02 Apr 2026)
 
 ---

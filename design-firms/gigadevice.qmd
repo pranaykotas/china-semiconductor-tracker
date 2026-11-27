@@ -1,7 +1,7 @@
 ---
 title: "GigaDevice Semiconductor · 兆易创新科技集团股份有限公司"
 subtitle: "Fabless"
-description: "Founded 2005; one of the largest NOR flash and MCU suppliers globally, representing the mass-market, lower-complexity end of China's fabless sector rather …"
+description: "Incorporated on 6 April 2005 in Beijing as 北京芯技佳易微电子科技有限公司 by Zhu Yiming and Tsinghua Science Park's incubator; listed in Shanghai on 18 August 2016 (60398…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded 2005; one of the largest NOR flash and MCU suppliers globally, representing the mass-market, lower-complexity end of China's fabless sector rather than the leading-edge/AI segment most export-control coverage focuses on. It has gone dual-listed (H shares on HKEX since 13 January 2026, 03986.HK, ~HK$4.61bn net) and is a listed proxy on China's memory champion: it holds ~1.80% of CXMT/长鑫科技, which IPO'd on the STAR Market on 27 July 2026 in the largest STAR listing ever (¥57.92 billion raised, day-one market cap >¥3 trillion) — though, per the interim report, that stake is carried as 其他权益工具投资, so its revaluation flows to equity, not to P&L. The 2026 global memory supply crunch (AI-driven DRAM/NAND demand tightening prices across the board) lifted GigaDevice's pricing power sharply: H1 2026 revenue of ¥11.57 billion (+178.7% YoY) and net profit of ¥6.86 billion (+1,091.5% YoY, incl. ¥2.23bn fair-value gains on listed securities other than CXMT), per the interim report of 18 August 2026. Management's 1 September briefing guided H2 DRAM up 'moderately', expects 2027 tightness not to ease, and SLC NAND strength to run at least through 2027; the CXMT foundry-related procurement cap was raised again on 29 September to ¥7.85 billion for 2026 (¥4.41 billion pre-estimated for Jan–Apr 2027).
+Incorporated on 6 April 2005 in Beijing as 北京芯技佳易微电子科技有限公司 by Zhu Yiming and Tsinghua Science Park's incubator; listed in Shanghai on 18 August 2016 (603986) and in Hong Kong on 13 January 2026 (3986.HK; HK$162 a share, estimated net proceeds about HK$4.61 billion before over-allotment). Frost & Sullivan ranks it second worldwide in NOR flash (18.5% share in 2024; Omdia also ranks it second by Q1 2025 revenue) and eighth in MCUs (1.2%), first among mainland Chinese firms in both, per the 2025 annual report. FY2025 revenue was ¥9.20 billion (+25.1%) and net profit ¥1.65 billion (+49.5%). The 2026 memory shortage then lifted results sharply: H1 2026 revenue ¥11.57 billion (+178.7%) and net profit ¥6.86 billion (+1,091.5%); for January–September revenue reached ¥20.30 billion (+197.1%) and net profit ¥11.07 billion (+921.6%), with Q3 revenue alone ¥8.73 billion (+225.7%). It holds about 1.80% of CXMT (长鑫科技), carried as an other equity instrument investment; CXMT closed its STAR Market debut on 27 July 2026 at a ¥3.28 trillion market value. GigaDevice buys its DRAM foundry output from CXMT; on 28 September 2026 its board raised the 2026 related-party cap to ¥7.854 billion and set ¥4.411 billion for January–April 2027, citing rising DRAM foundry prices.
 :::
 
 ## What does this firm design?
 
-NOR flash memory chips, general-purpose microcontrollers, and sensors for consumer electronics, industrial, and automotive applications.
+NOR flash and SLC NAND flash, niche DRAM (DDR4, DDR3L, LPDDR4 for consumer, industrial and networking markets, manufactured by CXMT), general-purpose 32-bit MCUs (GD32, on Arm Cortex-M and RISC-V cores), fingerprint and other sensors, and analog chips.
 
 ## Key Facts
 
@@ -30,26 +30,32 @@ NOR flash memory chips, general-purpose microcontrollers, and sensors for consum
 | **Category** | Fabless |
 | **Founded** | 2005 |
 | **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | NOR flash memory, microcontrollers (MCUs), sensors |
+| **Product Focus** | NOR and SLC NAND flash, niche DRAM, microcontrollers (MCUs), sensors and analog chips |
 | **Node Sophistication** | Mature nodes typical of flash memory and MCU products |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 18 Aug 2026 (5 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 2, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 2/5:** Mature-node NOR/NAND flash, niche DRAM and MCUs are mainstream memory and commodity digital products, not leading-edge logic.
+- **IP ownership 4/5:** Memory array and peripheral circuits are in-house designs; MCUs use licensed Arm Cortex-M and RISC-V cores.
+- **Design completeness 4/5:** Broad product families in volume, but on mature nodes and with DRAM dependent on CXMT's process.
+- **Market readiness 5/5:** Second in global NOR flash by Frost & Sullivan and Omdia, with ¥9.2 billion FY2025 revenue.
 
 ## Sources
 
-- [兆易创新上半年净利润同比增长逾10倍 (财联社)](https://www.cls.cn/detail/2457600) (18 Aug 2026)
-- [存储芯片供不应求，兆易创新Q1营收同比增长119% (华尔街见闻)](https://wallstreetcn.com/articles/3771244) (29 Apr 2026)
-- [市场底部信号已现？存储芯片龙头兆易创新二季度业绩显著回暖 (界面新闻)](https://m.jiemian.com/article/3449968.html) (27 Aug 2019)
-- [兆易创新关于H股挂牌并上市交易的公告（2026年1月13日，03986.HK） (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-01-14/1224931525.PDF) (14 Jan 2026)
+- [兆易创新2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225061352.PDF) (31 Mar 2026)
+- [兆易创新2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF) (19 Aug 2026)
+- [兆易创新2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF) (30 Oct 2026)
+- [兆易创新关于H股挂牌并上市交易的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-01-14/1224931525.PDF) (14 Jan 2026)
+- [兆易创新关于增加2026年度日常关联交易预计额度及预计2027年1-4月日常关联交易额度的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-29/1225584778.PDF) (29 Sep 2026)
 - [长鑫科技上市首日哪些数据刷A股纪录？ (财联社)](https://m.cls.cn/detail/2438405) (28 Jul 2026)
 
 ---

@@ -1,7 +1,7 @@
 ---
-title: "UNISOC · 紫光展锐（上海）科技有限公司"
+title: "UNISOC · 紫光展锐（上海）科技股份有限公司"
 subtitle: "Fabless"
-description: "Part of Tsinghua Unigroup (the same state-linked group behind YMTC), formed from the 2018 merger of Spreadtrum Communications (founded 2001) and RDA Microe…"
+description: "Controlled by New Unigroup (新紫光集团) and formed from the 2018 merger of Spreadtrum Communications (founded 2001) and RDA Microelectronics."
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-unisoc.png"
 ---
 
-**Chinese name:** 紫光展锐（上海）科技有限公司 (Zǐguāng Zhǎnruì (Shànghǎi) Kējì Yǒuxiàn Gōngsī)
+**Chinese name:** 紫光展锐（上海）科技股份有限公司 (Zǐguāng Zhǎnruì (Shànghǎi) Kējì Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-Part of Tsinghua Unigroup (the same state-linked group behind YMTC), formed from the 2018 merger of Spreadtrum Communications (founded 2001) and RDA Microelectronics — one of the highest-volume mobile chipset vendors globally by unit shipments, concentrated in the mass market rather than flagship tier. The fourth-largest smartphone SoC vendor worldwide per Counterpoint, behind MediaTek, Qualcomm and Apple, with 12.1% share for full-year 2025 and 14% in Q1 2026; FY2025 revenue was ~¥20 billion (first time above that mark, up from ¥14.5 billion in 2024). IPO: sponsors 国泰海通+中信建投 filed the third tutoring-progress report in April 2026 (prospectus framework and filing drafts reportedly assembled), but as of 11 October 2026 no SSE acceptance or published prospectus had occurred.
+Controlled by New Unigroup (新紫光集团) and formed from the 2018 merger of Spreadtrum Communications (founded 2001) and RDA Microelectronics. It is a high-volume mobile chipset vendor focused on the mass market rather than the flagship tier. Counterpoint ranks it the fourth-largest smartphone SoC vendor worldwide, behind MediaTek, Qualcomm and Apple: its share was 10%, 13%, 14% and 15% across the four quarters of 2025 and 14% in Q1 2026. It completed conversion to a joint-stock company (紫光展锐（上海）科技股份有限公司) on 1 April 2025, when 2024 revenue was reported as ¥14.5 billion (+11%). Press reports put 2025 revenue at about ¥20 billion and annual chip shipments above 1.6 billion, but no audited figure has been published. Its STAR Market IPO tutoring is with Guotai Haitong and CITIC Securities. The third tutoring report (January to March 2026) said the prospectus framework had been built, but as of 26 November 2026 no SSE acceptance or prospectus had been published.
 :::
 
 ## What does this firm design?
 
-Mobile SoCs and baseband chipsets for entry-level and mid-range smartphones, plus IoT and automotive chip lines — a global top-two player in sub-$99 smartphone silicon, with Transsion its largest customer. The 6nm T8300 (launched March 2025, benchmarking >510k) was its first SoC integrating 5G NR NTN satellite communications, first shipped in nubia's Neo 3 gaming phones; 5G handsets on UNISOC silicon ship to 76+ countries.
+Mobile SoCs and cellular baseband for entry-level and mid-range smartphones, plus IoT, automotive (smart cockpit), smart-display, wearable and tablet/laptop chips, with in-house 5G, Wi-Fi and multimedia technology. The 6nm T8300 5G SoC (launched 13 March 2025, above 510,000 on AnTuTu V10) was its first chip to integrate 5G NR NTN satellite communication and debuted in nubia's Neo 3 5G gaming phone.
 
 ## Key Facts
 
@@ -33,30 +33,36 @@ Mobile SoCs and baseband chipsets for entry-level and mid-range smartphones, plu
 | **Product Focus** | Mobile communication chipsets (mid-range and entry-level), IoT chipsets, automotive chipsets |
 | **Node Sophistication** | Mid-range mobile nodes; not confirmed at the most advanced nodes |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 10 Jun 2026 (5 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Cellular baseband and RF for 2G–5G (including NR NTN satellite links) is one of the hardest mixed-signal/RF domains, even though its application processors are mid-range.
+- **IP ownership 3/5:** In-house 5G modem, Wi-Fi and multimedia IP, but application processors are built on licensed Arm CPU cores, so ownership is mixed.
+- **Design completeness 4/5:** Repeated full-SoC tape-outs, including the 6nm T8300 5G SoC, across phone, IoT and automotive families, though not at the leading 3–4nm nodes.
+- **Market readiness 5/5:** Fourth-largest smartphone SoC vendor by shipments (Counterpoint: 14% in Q1 2026), with more than a billion chips a year reported.
 
 ## Sources
 
+- [关于紫光展锐 (UNISOC official)](https://www.unisoc.com/cn/about)
+- [紫光展锐发布5G SoC T8300，首次融合5G NR NTN卫星通信 (UNISOC official)](https://www.unisoc.com/cn/news/T8300-2025-03-13) (13 Mar 2025)
 - [紫光展锐完成股改！2024年营收145亿 加速冲刺IPO (财联社)](https://www.cls.cn/detail/1990697) (01 Apr 2025)
 - [Counterpoint：2026 年 Q1 智能手机芯片出货 ... 紫光展锐 14% (IT之家)](https://www.ithome.com/0/962/610.htm) (10 Jun 2026)
-- [登陆科创板在望：紫光展锐即将完成IPO辅导验收 (C114通信网)](https://m.c114.com.cn/w16-1308696.html) (18 Apr 2026)
-- [全球第四！年销16亿颗芯片，营收突破200亿，国产手机芯片第一股要来了 (电子工程专辑)](https://www.eet-china.com/mp/a489604.html) (22 Apr 2026)
-- [紫光展锐发布5G SoC T8300，首次融合5G NR NTN卫星通信 (UNISOC官方)](https://www.unisoc.com/cn/news/T8300-2025-03-13) (13 Mar 2025)
+- [5G芯片被小米卖到印度，紫光展锐终于熬出头了 (界面新闻)](https://m.jiemian.com/article/14965722.html)
+- [紫光国芯微电子股份有限公司2025年年度报告 (深交所; names 紫光展锐（上海）科技股份有限公司 as a related party)](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-21/4f2f2ee1-d0a8-4539-b324-4191f3bd9f5d.PDF) (21 Apr 2026)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for UNISOC**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20UNISOC&firm-name=UNISOC%20%E7%B4%AB%E5%85%89%E5%B1%95%E9%94%90%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for UNISOC**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20UNISOC&firm-name=UNISOC%20%E7%B4%AB%E5%85%89%E5%B1%95%E9%94%90%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

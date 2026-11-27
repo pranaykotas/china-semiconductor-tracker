@@ -1,7 +1,7 @@
 ---
 title: "Chipsea Technologies (Shenzhen) · 芯海科技（深圳）股份有限公司"
 subtitle: "Fabless"
-description: "The TI/ADI-substitution test case for precision analog: its PC EC/SuperIO chips sit in domestic AI-PCs (Honor Book Pro 14, Intel PCL) — a quiet sovereign-P…"
+description: "A test case for replacing TI and ADI in precision analog, and a supplier of PC embedded controllers (EC) to domestic AI PCs."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The TI/ADI-substitution test case for precision analog: its PC EC/SuperIO chips sit in domestic AI-PCs (Honor Book Pro 14, Intel PCL) — a quiet sovereign-PC node — and by the H1 2026 report Chipsea is mainland China's only Intel-PCL-and-AMD-AVL dual-certified EC vendor (the 4th globally), shipping into Lenovo with a world-first Zephyr-OS EC co-launched there and the second-gen EC through Intel PCL validation; an edge-BMC for AI-NAS/edge servers is in volume and an ASIL-D automotive MCU is at Tier-1 joint validation after sample light-up. Q2 2026 delivered a small quarterly profit (¥623k), though H1 2026 as a whole still lost ¥38.6m; FY2025 revenue ¥8.49亿 (+20.8%), still loss-making.
+A test case for replacing TI and ADI in precision analog, and a supplier of PC embedded controllers (EC) to domestic AI PCs. Its EC was the first from mainland China to pass both Intel and AMD certification, it ships to Lenovo, and with Lenovo it launched an EC running the Zephyr OS (per the H1 2026 report). Honor's MagicBook Pro 14 AI PC also uses Chipsea chips. An edge-BMC chip for edge servers and AI-NAS is in volume. Its ASIL-D automotive MCU has returned working silicon and is sampling to Tier-1s for joint validation. Q2 2026 brought a small quarterly profit (¥0.62 million), but H1 still lost ¥38.6 million. Q3 revenue fell 5.13% and the quarterly loss was ¥36.7 million, leaving 9M 2026 revenue at ¥6.64亿 (+7.97%) and the net loss at ¥75.0 million. FY2025 revenue was ¥8.49亿 (+20.82%), with a net loss of ¥1.05亿.
 :::
 
 ## What does this firm design?
 
-High-precision ADC/AFE, health-sensing and haptic SoCs, PC embedded controllers and PD/BMS, MCUs.
+High-precision ADC/AFE, health-sensing (BIA/PPG) and haptic SoCs, PC embedded controllers, USB hub and PD chips, BMS and edge-BMC chips, MCUs.
 
 ## Key Facts
 
@@ -31,24 +31,29 @@ High-precision ADC/AFE, health-sensing and haptic SoCs, PC embedded controllers 
 | **Founded** | 2003 |
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | Precision ADC/AFE + MCU platform: health-sensing SoCs (BIA/PPG), force-touch HMI SoCs, PC embedded controllers (EC/SuperIO/PD, Thunderbolt), BMS, HarmonyOS ecosystem chips |
-| **Node Sophistication** | Mature mixed-signal (55/40nm-class typical, undisclosed); 24-bit ADC measuring ~21nV |
+| **Node Sophistication** | Mature mixed-signal nodes (not disclosed); 24-bit sigma-delta ADC resolving signals down to 21nV |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 02 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Precision 24-bit ADC/AFE and PC EC/BMC chips are demanding mixed-signal designs; ASIL-D MCU still pre-production.
+- **IP ownership 4/5:** Own MCU cores developed since 2008 and in-house precision analog front ends.
+- **Design completeness 4/5:** Multiple full-chip families (ADC, health SoC, EC, BMS) taped out and in volume on mature nodes.
+- **Market readiness 4/5:** Volume revenue of ¥8.49亿 in FY2025 with Lenovo/Honor PC wins, but still loss-making.
 
 ## Sources
 
-- [芯海科技2025年报摘要 (上海证券报)](https://paper.cnstock.com/html/2026-03/31/content_2194715.htm) (31 Mar 2026)
-- [芯海科技2026年中报：端侧AI放量营收+16.43%、单季扭亏 (证券之星)](https://wap.stockstar.com/detail/RB2026090200007343) (02 Sep 2026)
-- [芯海科技2025年营收8.49亿元 AI战略多点开花驶入增长快车道 (证券时报)](https://www.stcn.com/article/detail/3718301.html) (31 Mar 2026)
+- [芯海科技2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225064570.PDF) (31 Mar 2026)
+- [芯海科技2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-28/1225522336.PDF) (28 Aug 2026)
+- [芯海科技2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-31/1225649032.PDF) (31 Oct 2026)
 
 ---
 

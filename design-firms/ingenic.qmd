@@ -1,7 +1,7 @@
 ---
 title: "Ingenic Semiconductor · 北京君正集成电路股份有限公司"
 subtitle: "Fabless"
-description: "The closest thing China has to a global automotive/industrial memory design house — 82.7% of revenue is overseas and ISSI qualifies with world carmakers, p…"
+description: "China's closest equivalent to a global automotive/industrial memory design house: 82.67% of 2025 revenue came from outside mainland China, mostly through I…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The closest thing China has to a global automotive/industrial memory design house — 82.7% of revenue is overseas and ISSI qualifies with world carmakers, precisely the niche US Dec-2024 rules tried to fence. The DRAM supercycle fully monetized in H1 2026 (interim, 28 August): revenue ¥39.57亿 (+76.0%) and net profit ¥11.98亿 (+489.6%), Q2 ¥23.97亿/¥8.79亿; storage line +90.1% to ¥26.32亿, compute +72.7%, gross margin 51.8%. DRAM contract re-pricing began Q1 and continued after July, with the company expecting tight supply until H2 2027 — but the 3D DRAM AI-bandwidth tape-out has slipped on the very capacity crunch it profits from. An A+H route opened: H-share application refiled 26 May 2026 with CSRC overseas-listing备案 received 24 June. FY2025 ¥47.41亿 (+12.5%).
+China's closest equivalent to a global automotive/industrial memory design house: 82.67% of 2025 revenue came from outside mainland China, mostly through ISSI, and its filing says its car-grade SRAM, DRAM and NOR Flash hold an important position in the global automotive memory market. The memory upcycle turned into profit in 2026. H1 revenue was ¥39.57亿 (+75.95%) and net profit ¥11.98亿 (+489.6%). Q3 alone brought revenue of ¥31.45亿 (+164.85%) and net profit of ¥14.19亿, so the first nine months reached ¥71.02亿 revenue and ¥26.16亿 net profit (+922.95%). Storage revenue rose 130.73% over the nine months on DRAM price increases. The 3D DRAM project for AI bandwidth has been delayed by the same capacity shortage that is driving those profits. Ingenic became an A+H company when its H shares began trading on the HKEX Main Board on 25 August 2026 (03223.HK). Its A-share short name is now 君正股份. FY2025 audited revenue was ¥47.41亿 (+12.54%), with net profit of ¥3.76亿.
 :::
 
 ## What does this firm design?
 
-Car-grade SRAM/DRAM/NOR/eMMC, RISC/MIPS AIoT-video SoCs, automotive LED drivers and LIN/CAN transceivers.
+Car-grade SRAM, DRAM and NOR Flash, MIPS/RISC-V AIoT and video SoCs, automotive LED drivers and LIN/CAN interconnect chips.
 
 ## Key Facts
 
@@ -30,25 +30,31 @@ Car-grade SRAM/DRAM/NOR/eMMC, RISC/MIPS AIoT-video SoCs, automotive LED drivers 
 | **Category** | Fabless |
 | **Founded** | 2005 |
 | **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | Automotive/industrial memory via ISSI (¥29.11亿 of 2025 sales: SRAM world #2, niche DRAM, NOR/eMMC), MIPS/RISC-V AIoT & video SoCs, analog & car interconnect (LIN/CAN) |
-| **Node Sophistication** | DRAM ramping 20nm→18nm→16nm; LPDDR5 in development; 3D DRAM targeting 2026 tape-out; SoCs ~22nm-class |
+| **Product Focus** | Automotive/industrial memory via ISSI (storage line ¥29.11亿, 61.4% of 2025 revenue: SRAM, niche DRAM, NOR Flash), MIPS/RISC-V AIoT and video SoCs (compute ¥12.93亿), analog and interconnect chips (LED drivers, LIN/CAN; ¥5.06亿) |
+| **Node Sophistication** | DRAM on 20nm/18nm/16nm processes in volume (DDR3/DDR4/LPDDR4); 3D DRAM wafer starts delayed by DRAM foundry capacity shortages (H1 2026 report); SoC nodes not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 28 Aug 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Automotive-grade DRAM/SRAM on 16-20nm processes is demanding mixed memory design but not leading-edge HBM/LPDDR5-class; 3D DRAM remains in development.
+- **IP ownership 4/5:** Own XBurst CPU microarchitecture (MIPS ISA) and self-developed RISC-V cores shipped in more than 100 million chips; memory IP inherited from ISSI.
+- **Design completeness 4/5:** Full product families taped out and in volume across memory, compute and analog lines, but on mature rather than leading nodes.
+- **Market readiness 5/5:** Revenue of ¥47.41亿 in FY2025 and ¥71.02亿 in 9M 2026; global automotive customer base with 82.67% revenue from outside mainland China.
 
 ## Sources
 
-- [北京君正2025年报：存储收入占比61% (新浪科技)](https://finance.sina.com.cn/tech/roll/2026-03-29/doc-inhssmvq4607958.shtml) (29 Mar 2026)
-- [Q1净利3.19亿+332%：存储超级周期下的北京君正 (长江商报)](https://finance.sina.com.cn/roll/2026-04-30/doc-inhwfpqq6340036.shtml) (30 Apr 2026)
-- [北京君正2026年半年报：营收39.57亿+76%，净利11.98亿+489.6% (爱集微)](https://www.ijiwei.com/n/1101129) (28 Aug 2026)
+- [北京君正2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-28/1225045085.PDF) (28 Mar 2026)
+- [君正股份2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-29/1225524759.PDF) (29 Aug 2026)
+- [君正股份2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-28/1225631045.PDF) (28 Oct 2026)
+- [北京君正2026年第三季度报告摘要 (证券之星)](https://wap.stockstar.com/detail/AN2026102700042381) (27 Oct 2026)
 
 ---
 

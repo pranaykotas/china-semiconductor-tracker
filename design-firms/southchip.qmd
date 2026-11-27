@@ -1,7 +1,7 @@
 ---
 title: "Southchip Semiconductor Technology · 上海南芯半导体科技股份有限公司"
 subtitle: "Fabless"
-description: "Won the flagship fast-charging socket from TI/Qualcomm/NXP inside Xiaomi/OPPO/vivo/Honor/Samsung flagships — import substitution essentially completed — th…"
+description: "STAR-listed (688484) fabless designer of charging and power-management chips, built by a team with long Texas Instruments experience."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Won the flagship fast-charging socket from TI/Qualcomm/NXP inside Xiaomi/OPPO/vivo/Honor/Samsung flagships — import substitution essentially completed — then hit the ceiling of that niche: FY2025 revenue ¥32.61亿 (+27.0%) but profit -22%, and the first half-year loss post-IPO in H1 2026 (-¥44.87 million on revenue of just ¥15.46亿, +5.2%) as smartphone demand softened, gross margin slipping to 35.3%. The pivot is now explicit in guidance rather than realized in numbers: consumer remains 87% of sales, AI-compute power revenue only ~¥20 million in H1, but management targets a 60A multiphase server controller in small-batch by year-end, 90A volume in 2027, 800V rack-power products within two years, and roughly doubling automotive revenue (from a ¥2亿+ base — the '+140.6% H1' figure circulating in sell-side notes is not supported by the filing); DrMOS SD13050/CPU controllers shipped into AI-server designs in August–September. A ¥1.587 billion convertible completed June 2026 funds the same escape route.
+STAR-listed (688484) fabless designer of charging and power-management chips, built by a team with long Texas Instruments experience. Its consumer charging business has stalled. FY2025 revenue was ¥32.61亿 (+27.0%), but net profit fell 22.3% to ¥2.39亿. H1 2026 brought a net loss of ¥0.45亿 on revenue of ¥15.46亿 (+5.2%), with consumer electronics still 87.1% of revenue and gross margin down to 35.28%. For January–September 2026, revenue was ¥24.56亿 (+3.2%) and the net loss ¥0.89亿, as R&D spending rose 34.3%. Management is pushing into automotive (PMICs, high-side switches, eFuses, motor drivers), industrial and AI/data-centre power (PFC+LLC controllers, multiphase controllers, 30A point-of-load parts). On 18 June 2026 it issued ¥15.87亿 of convertible bonds (南芯转债, 118070, listed 10 July) to fund AI-compute and automotive power-management chips.
 :::
 
 ## What does this firm design?
 
-10–300W charging/battery-management IC chains (adapter-to-cell), automotive PMICs, GaN-integrated AC-DC controllers, RISC-V power MCUs.
+Charging and battery-management chains from adapter to cell (charge pumps, switching chargers, AC-DC controllers, wireless charging), automotive PMICs and drivers, and power chips for servers and AI compute.
 
 ## Key Facts
 
@@ -31,23 +31,29 @@ Won the flagship fast-charging socket from TI/Qualcomm/NXP inside Xiaomi/OPPO/vi
 | **Founded** | 2015 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Wired/wireless charging and power management: charge pumps, switch charging, AC-DC adapters, BMS, automotive PMIC, power MCUs |
-| **Node Sophistication** | High-voltage BCD (700V-class), GaN combo/drive AC-DC, 4:1/6:2 charge-pump topologies at 98.65% peak efficiency (120W SC8571); Qi2.2 25W wireless modules among world's first certified |
+| **Node Sophistication** | High-voltage BCD power processes (nm not disclosed); charge-pump, switching-charger and GaN-integrated AC-DC topologies; the company says its 25W Qi2.2 wireless-charging modules were among the first certified worldwide |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 17 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Power management and charging ICs are mixed-signal tier work; the move into multiphase server power raises difficulty but is still early.
+- **IP ownership 4/5:** Charge-pump and charger architectures are designed in-house by its ex-TI team; no licensed product cores identified.
+- **Design completeness 4/5:** Several full product families (charge pumps, chargers, AC-DC, wireless, automotive PMIC) are taped out and shipping in volume.
+- **Market readiness 4/5:** Volume supplier to Android phone makers with ¥32.61亿 FY2025 revenue, though now loss-making and dependent on consumer electronics.
 
 ## Sources
 
+- [南芯科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-29/1225635499.PDF) (29 Oct 2026)
+- [南芯科技2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-18/1225478670.PDF) (18 Aug 2026)
 - [南芯科技2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-30/1225265339.PDF) (30 Apr 2026)
-- [南芯科技2026年半年度报告 (巨潮资讯)](http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260817/e6e65d63adba4955a2cc6774d1f61c8d.PDF) (17 Aug 2026)
 
 ---
 

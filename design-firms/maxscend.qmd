@@ -1,7 +1,7 @@
 ---
 title: "Maxscend Microelectronics · 江苏卓胜微电子股份有限公司"
 subtitle: "Fabless"
-description: "The boldest bet by a Chinese design house to conquer RF filters — the last big chokepoint held by Broadcom/Murata/Skyworks — and the financially punish-ing…"
+description: "ChiNext-listed (300782) RF front-end designer making China's boldest bet on in-house filter and RF process capacity, a field dominated by Murata, Broadcom,…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The boldest bet by a Chinese design house to conquer RF filters — the last big chokepoint held by Broadcom/Murata/Skyworks — and the financially punish-ing one: FY2025 revenue ¥37.26亿 (-17.0%) with the company's first-ever annual loss (¥-2.93亿), deepening to ¥-3.71亿 in H1 2026 (interim 25 Aug, on revenue +6.2%) as fab depreciation hit. The industrial payoff is arriving even as P&L suffers: the 6-inch SAW line runs at 15,000 wafers/month, the 12-inch RF platform at ~9,000 wafers/month SOI capacity (expandable within existing cleanroom), yield 'first-tier' per management, and the fully-domestic-supply-chain L-PAMiD entered large-scale batch shipment at multiple flagship-brand customers in H2 2026 — so much so that L-PAMiD shipment growth is the core KPI of the company's 2026–28 equity incentive.
+ChiNext-listed (300782) RF front-end designer making China's boldest bet on in-house filter and RF process capacity, a field dominated by Murata, Broadcom, Qorvo and Skyworks. The cost shows in the accounts. FY2025 revenue fell 17.0% to ¥37.26亿, with its first annual net loss (¥2.93亿). For January–September 2026, revenue was ¥26.86亿 (-3.0%) and the net loss ¥7.68亿; Q3 revenue fell 17.7%, and a ¥2.41亿 asset-impairment charge, mostly inventory write-downs, hit the nine-month result. The manufacturing side is maturing. By mid-2026 the 6-inch filter line had 15,000 wafers/month of capacity and the 12-inch line 9,000 wafers/month, and cumulative investment in the 芯卓 project reached ¥94.21亿. Its L-PAMiD module, which it calls the industry's first with a fully domestic supply chain, moved from small batches into large-scale delivery during 2025. L-PAMiD shipment growth is the company-level condition of its 2026 restricted-stock plan, with graded 2026 targets of 216.5–374.8% growth over 2025. Murata has sued it for patent infringement in Seoul, Shanghai and Munich; the plaintiff withdrew three of the Chinese cases, and the rest are pending.
 :::
 
 ## What does this firm design?
 
-RF front-end chips and modules for smartphones/IoT, WiFi-7 and NTN satellite front-ends, plus 6G-stage research.
+RF switches, LNAs, SAW/MAX-SAW filters and front-end modules (DiFEM, L-DiFEM, L-PAMiD) for smartphones and IoT, plus WiFi and satellite-communication front ends.
 
 ## Key Facts
 
@@ -31,22 +31,30 @@ RF front-end chips and modules for smartphones/IoT, WiFi-7 and NTN satellite fro
 | **Founded** | 2012 |
 | **Location** | Wuxi, Jiangsu |
 | **Product Focus** | Smartphone RF front-end: switches, LNAs, DiFEM/L-DiFEM modules, SAW/MAX-SAW filters, L-PAMiD, WiFi/BLE, satellite NTN front-ends |
-| **Node Sophistication** | 12-inch silicon-based RF platform (switch/LNA, second-gen in volume); 6-inch TCSAW/MAX-SAW filter process; fully domestic-supply-chain L-PAMiD transmit module shipping to top brands — a Chinese first |
+| **Node Sophistication** | 12-inch silicon RF platform (switches and LNAs on its second-generation platform in volume); 6-inch SAW/MAX-SAW filter process; L-PAMiD transmit module that the company calls the industry's first with a fully domestic supply chain |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 26 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Domain difficulty 5, IP ownership 5 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** RF front-end modules with integrated filters are among the hardest analog/RF domains and are dominated by Murata, Broadcom, Qorvo and Skyworks.
+- **IP ownership 5/5:** Designs its own devices and runs its own SAW filter and 12-inch RF processes, so it owns design and process IP.
+- **Design completeness 4/5:** Full discrete and module families taped out and shipping; L-PAMiD moved into large-scale delivery in 2025.
+- **Market readiness 4/5:** Volume production with material revenue (¥37.26亿 in FY2025) meets the tier-4 definition even though the fab build-out has made it loss-making.
 
 ## Sources
 
-- [卓胜微2025年年度报告摘要（Fab-Lite转型细节） (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-28/1225220150.PDF) (28 Apr 2026)
+- [卓胜微2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225644202.PDF) (30 Oct 2026)
+- [卓胜微2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-26/1225506703.PDF) (26 Aug 2026)
+- [卓胜微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-28/1225220151.PDF) (28 Apr 2026)
+- [卓胜微2026年限制性股票激励计划实施考核管理办法 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-30/1225267497.PDF) (30 Apr 2026)
 - [卓胜微半年报亏损3.71亿元 (央广网)](https://finance.cnr.cn/ycbd/20260826/t20260826_527792588.shtml) (26 Aug 2026)
 
 ---

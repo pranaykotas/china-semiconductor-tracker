@@ -1,7 +1,7 @@
 ---
 title: "Sino Wealth Electronic · 中颖电子股份有限公司"
-subtitle: "State-Backed Design House"
-description: "Bellwether of China's most commoditized MCU market: FY2025 revenue ¥12.84亿 (-4.4%) in a price war, H1 2026 ¥7.22亿 (+10.8%, net ¥71m +72.9% incl."
+subtitle: "Fabless"
+description: "A bellwether of China's most commoditised MCU segment."
 date: last-modified
 format:
   html:
@@ -16,44 +16,52 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Bellwether of China's most commoditized MCU market: FY2025 revenue ¥12.84亿 (-4.4%) in a price war, H1 2026 ¥7.22亿 (+10.8%, net ¥71m +72.9% incl. ¥23.8m partnership fair-value gains) recovering — with the control transfer, the pending ≤¥1bn placement (fully subscribed by controlling shareholder 致能工电 in cash; the company now discloses 无实际控制人 status) a deliberate consolidation play toward automotive/robotics as appliance MCU demand saturates. Roadmap disclosed in August: robot-joint control MCU in design with engineering samples targeted H2 2026, a 26-cell EV BMS AFE and first laptop fuel-gauge IC next year, 55nm MCU volume 2027, and a third car-grade MCU (after two shipping since Q3 2025 AEC-Q100 qualification) due within 2026.
+A bellwether of China's most commoditised MCU segment. FY2025 revenue fell 4.41% to ¥12.84亿 in a price war and net profit fell 55.14% to ¥60.2 million. Recovery came in 2026. H1 revenue was ¥7.22亿 (+10.76%) and net profit ¥71 million (+73%), the latter helped by ¥23.8 million of fair-value gains on partnership holdings. By 9M revenue reached ¥11.08亿 (+14.60%) and net profit ¥96.9 million (+69.90%). Control passed in 2025 from founder 傅启明 to 致能工电, a platform backed by Shanghai and Xuzhou government funds and 武岳峰 that has no actual controller itself. On 9 October 2026 致能工电 bought ¥9.91亿 of new shares at ¥20.05 each, lifting its voting stake to 33.08%. The money is meant to move Sinowealth toward automotive and robotics as demand for appliance MCUs saturates. Roadmap from the H1 report: robot-joint control MCUs are in design, with engineering wafers due in H2 2026. A new laptop fuel-gauge IC and a 26-cell EV/energy-storage BMS AFE are due in 2027, alongside volume 55nm MCUs.
 :::
 
 ## What does this firm design?
 
-Appliance/industrial MCUs, BMICs for tools/batteries, AMOLED DDICs, early automotive MCUs.
+Appliance and industrial MCUs, BMICs and fuel gauges for batteries and tools, AMOLED DDICs, early automotive MCUs.
 
 ## Key Facts
 
 | | |
 |---|---|
-| **Category** | State-Backed Design House |
+| **Category** | Fabless |
 | **Founded** | 1994 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | Home-appliance/industrial MCUs (~60% of revenue, domestic leader), battery-management ICs (~30%), AMOLED display drivers |
+| **Product Focus** | Industrial-grade MCUs for home appliances and industrial control (near 60% of revenue), lithium-battery management ICs (around 30%), AMOLED display drivers, early automotive MCUs |
 | **Node Sophistication** | Mature MCU nodes; no advanced-node exposure |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 03 Apr 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Appliance/industrial MCUs and battery-management ICs on mature nodes; 55nm MCUs only reaching volume in 2027.
+- **IP ownership 4/5:** Thirty years of in-house MCU, BMIC and DDIC design; CPU core sourcing not confirmed in the filings opened.
+- **Design completeness 4/5:** Full MCU, BMIC and DDIC families taped out and in volume, though on mature nodes.
+- **Market readiness 4/5:** Domestic leader in appliance MCUs with ¥12.84亿 FY2025 revenue, 96% sold through distributors.
 
 ## Sources
 
-- [傅启明套现12.45亿：威朗国际转让中颖电子控制权 (虎嗅)](https://m.huxiu.com/article/4495169.html) (22 Jun 2025)
-- [中颖电子定增不超10亿元：致能工电全额认购 (证券时报)](https://www.stcn.com/article/detail/3727506.html) (03 Apr 2026)
+- [中颖电子2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053286.PDF) (31 Mar 2026)
+- [中颖电子2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-26/1225504063.PDF) (26 Aug 2026)
+- [中颖电子2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-23/1225616617.PDF) (23 Oct 2026)
+- [中颖电子向特定对象发行股票并在创业板上市发行情况报告书 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-14/1225604364.PDF) (14 Oct 2026)
+- [中颖电子控制权变更：致能工电入主，公司将无实际控制人 (界面新闻)](https://www.jiemian.com/article/12896832.html) (12 Jun 2025)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for Sino Wealth Electronic**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Sino%20Wealth%20Electronic&firm-name=Sino%20Wealth%20Electronic%20%E4%B8%AD%E9%A2%96%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=State-Backed%20Design%20House&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for Sino Wealth Electronic**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Sino%20Wealth%20Electronic&firm-name=Sino%20Wealth%20Electronic%20%E4%B8%AD%E9%A2%96%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

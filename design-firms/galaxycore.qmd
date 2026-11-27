@@ -1,7 +1,7 @@
 ---
 title: "GalaxyCore Inc. · 格科微有限公司"
 subtitle: "Fabless"
-description: "The volume counterweight to OmniVision/SmartSens in domestic CIS — top-4 by unit shipments globally, 1.45 billion CIS units in 2025 — and a live experiment…"
+description: "STAR-listed (688728), Cayman-incorporated CIS and display-driver designer headquartered in Shanghai."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The volume counterweight to OmniVision/SmartSens in domestic CIS — top-4 by unit shipments globally, 1.45 billion CIS units in 2025 — and a live experiment in whether a Chinese design house can run its own 12-inch specialty fab: FY2025 revenue ¥77.82亿 (+21.9%) but net profit collapsed to ¥0.51亿 as the Lingang line absorbed depreciation; a ≤¥42亿 placement for 12-inch CIS capacity expansion was pre-announced 18 September 2026 (exchange acceptance/CSRC registration still pending as of 11 October). H1 2026: revenue ¥41.53亿 (+14.2%), net ¥7.3 million (扣非 -¥31 million), with the Lingang fab running at full capacity and fully converted to the 50MP platform — cumulative 50MP shipments passed 100 million units — and the first domestically-made 12-inch LOFIC automotive sensor (3MP GC3903, 140dB) fabbed in-house in June.
+STAR-listed (688728), Cayman-incorporated CIS and display-driver designer headquartered in Shanghai. It is a live test of whether a Chinese design house can run its own 12-inch specialty fab. Its filings now describe the business model as Fab-Lite rather than Fabless, and the Lingang 12-inch fab runs at full load, switched mainly to 50MP sensors. It shipped more than 1.1 billion smartphone CIS in 2025 (company figure). FY2025 revenue was ¥77.82亿 (+21.9%), but net profit fell 73.0% to ¥0.51亿 as fab costs rose. For January–September 2026, revenue was ¥66.94亿 (+17.0%) and net profit ¥1.17亿 (+133.4%), with ¥1.10亿 in Q3 alone. Cumulative 50MP shipments passed 100 million units by mid-2026. In H1 2026 it launched its first automotive-grade 3MP sensor using LOFIC HDR (up to 140dB) made on its own 12-inch line; customers are sampling it. On 19 September 2026 it announced a placement of up to ¥42亿, chiefly for 12-inch CIS specialty-process capacity expansion; no exchange acceptance notice had been published by 26 November.
 :::
 
 ## What does this firm design?
 
-Smartphone/IoT automotive CIS and LCD/OLED display driver ICs, increasingly on its own 300mm line.
+Smartphone, PC, IoT and automotive CMOS image sensors (up to 50MP in volume, 200MP in development) and LCD TDDI/AMOLED display driver ICs, increasingly on its own 300mm line.
 
 ## Key Facts
 
@@ -31,9 +31,9 @@ Smartphone/IoT automotive CIS and LCD/OLED display driver ICs, increasingly on i
 | **Founded** | 2003 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | High-volume CMOS image sensors (VGA–50MP) and display driver ICs |
-| **Node Sophistication** | GalaxyCell 2.0 BSI platform (0.61–1.0µm pixels); world-first single-chip 0.61µm 50MP CIS; first domestic 12-inch LOFIC sensor (140dB, automotive) |
+| **Node Sophistication** | GalaxyCell 2.0 BSI platform with 0.61–1.0µm pixels; the company describes its single-chip 0.61µm 50MP sensor as a world first; 12-inch in-house fab producing LOFIC HDR sensors (up to 140dB), which the company calls the first domestic 12-inch fab to apply LOFIC HDR |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 29 Sep 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
@@ -42,11 +42,19 @@ Smartphone/IoT automotive CIS and LCD/OLED display driver ICs, increasingly on i
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 3, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** High-volume CIS and display drivers are mixed-signal/sensor products (rubric tier 3), though small-pixel 50MP and LOFIC automotive sensors push the upper end.
+- **IP ownership 5/5:** Pixel architecture (GalaxyCell, FPPI) and the 12-inch BSI/LOFIC process are developed in-house, so it owns both design and process IP.
+- **Design completeness 4/5:** Full CIS and DDIC families taped out and shipping, now with its own fab and Jiashan packaging/test, though parts of production remain outsourced.
+- **Market readiness 4/5:** Volume leader (over 1.1 billion smartphone CIS in 2025, ¥77.82亿 revenue) but margins remain thin as the fab ramps.
 
 ## Sources
 
+- [格科微2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225648308.PDF) (31 Oct 2026)
 - [格科微2026年半年度报告（经营模式由Fabless转变为Fab-Lite） (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-28/1225521830.PDF) (28 Aug 2026)
+- [格科微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-28/1225210044.PDF) (28 Apr 2026)
+- [格科微2026年度向特定对象发行A股股票预案 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-19/1225573118.PDF) (19 Sep 2026)
 - [格科微拟定增募资约42亿元扩产 (新华财经)](https://www.cnfin.com/gs-lb/detail/20260929/4475920_1.html) (29 Sep 2026)
 
 ---

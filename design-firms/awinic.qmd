@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Awinic Technology · 上海艾为电子技术股份有限公司"
 subtitle: "Fabless"
-description: "The archetypal volume-first Chinese consumer-analog house — where import substitution is done and the fight is now price: FY2025 revenue ¥28.54亿 (-2.7%) wi…"
+description: "A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The archetypal volume-first Chinese consumer-analog house — where import substitution is done and the fight is now price: FY2025 revenue ¥28.54亿 (-2.7%) with profit +24% on mix, then H1 2026 归母 net profit -39.4% (ex-items -91.4%) as memory-driven smartphone cost inflation hit customers. Its ¥1.90 billion convertible (issued 22 January 2026) is earmarked for the auto/industrial escape, which is showing in the design wins — robot customers 拓竹/宇树/智元/优必选 disclosed in the H1 report, plus first car-grade LIN ambient-light SoCs in volume — but capital-markets pressure persists: in August the downward-revision clause on the convertible triggered and the board declined to reprice, leaving the bond deeply out-of-the-money.
+A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price. FY2025 revenue was ¥28.54亿 (-2.7%), but attributable net profit rose 24.4% as gross margin improved about 5 points on mix. 2026 has been harder: H1 profit fell sharply as memory-driven smartphone cost inflation hit customers, and for January–September revenue was ¥21.17亿 with attributable net profit ¥1.07亿 (Q3: revenue ¥7.66亿, net profit ¥1,243万). The ¥19.01亿 convertible bond issued on 22 January 2026 funds the move into automotive and industrial parts; in August the board declined to reset the conversion price after the downward-revision clause triggered. On 9 November 2026 the company announced it is planning to buy a controlling stake in power-management IC maker 钰泰半导体 through new shares plus cash, with matching fund-raising, and suspended its shares and bonds from 10 November; no restructuring plan had been seen as of 26 November.
 :::
 
 ## What does this firm design?
 
-Audio/haptic/PMIC/RF analog for smartphones, wearables, robotics and increasingly automotive.
+Audio amplifiers, haptic drivers, power management, signal-chain and RF front-end analog for smartphones, AI glasses and wearables, with growing automotive (ambient-light LIN SoC, UWB switch) and industrial lines.
 
 ## Key Facts
 
@@ -33,21 +33,27 @@ Audio/haptic/PMIC/RF analog for smartphones, wearables, robotics and increasingl
 | **Product Focus** | Smartphone/IOE analog portfolio — audio amps, haptics, PMIC (charge pump/backlight/AMOLED), RF switches/LNA, LED/motor drivers |
 | **Node Sophistication** | Mature BCD/analog nodes; no advanced-node dependency |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 20 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 2, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Consumer analog and power ICs on mature BCD processes: mixed-signal work in the rubric's band 3, simpler than precision or high-speed analog.
+- **IP ownership 4/5:** Own analog and mixed-signal designs across 1,700+ models; no licensed compute cores central to the product line.
+- **Design completeness 4/5:** Full product families taped out and sold in volume (close to 5.7 billion units in 2025), all on mature nodes.
+- **Market readiness 4/5:** Volume production with material revenue (¥28.54亿 FY2025), though 2026 profit has fallen sharply.
 
 ## Sources
 
 - [艾为电子2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-10/1225090195.PDF) (10 Apr 2026)
-- [艾为电子2026年半年度报告公告 (新浪财经)](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12506287&stockid=688798) (20 Aug 2026)
+- [艾为电子前三季度实现营业收入21.17亿元 归母净利润1.07亿元 (中国证券报 via 同花顺)](https://stock.10jqka.com.cn/20261027/c681156154.shtml) (27 Oct 2026)
+- [明日停牌！688798公告：拟重大资产重组 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-11-09/4643060.html) (09 Nov 2026)
 
 ---
 

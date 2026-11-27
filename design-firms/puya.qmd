@@ -1,7 +1,7 @@
 ---
 title: "Puya Semiconductor (Shanghai) · 普冉半导体（上海）股份有限公司"
 subtitle: "Fabless"
-description: "The textbook double-case of 2025-26 fabless China: buying a distressed global asset to jump product tiers (SHM = ex-SK Hynix 2D NAND carve-out, world #4 SL…"
+description: "A clear 2025-26 example of a Chinese fabless firm buying a foreign asset to move up the product ladder: SHM (the former SK hynix 2D NAND carve-out, world #…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The textbook double-case of 2025-26 fabless China: buying a distressed global asset to jump product tiers (SHM = ex-SK Hynix 2D NAND carve-out, world #4 SLC NAND — the 51% cash purchase closed November 2025 and the ¥23.46亿 H1 consolidated contribution proves the thesis), then riding the AI memory supercycle — H1 2026 revenue ¥39.59亿 (+336.7%) and net ¥8.27亿 (+1930%), versus FY2025 ¥23.20亿/+28.6% with profit down. The remaining 49% (¥2.47bn in shares+convertibles+cash) goes to the SSE's M&A restructuring committee on 14 October 2026, the clearest near-term test of how domestic consolidation deals clear review. Its MCP modules already ship into HP/Motorola/Cisco/Bosch chains.
+A clear 2025-26 example of a Chinese fabless firm buying a foreign asset to move up the product ladder: SHM (the former SK hynix 2D NAND carve-out, world #4 SLC NAND supplier in 2024 per TrendForce) was consolidated after the 51% cash purchase in November 2025, contributing about ¥23.46亿 of H1 2026 revenue. Combined with memory price rises, Puya's revenue rose 389% to ¥70.10亿 in 9M 2026, with net profit ¥15.55亿, against FY2025 revenue of ¥23.20亿 (+28.62%) and net profit of ¥2.08亿 (-29.03%). The remaining 49% (¥2.47亿) cleared the SSE M&A review committee on 14 October 2026, received CSRC registration on 4 November and was transferred on 17 November, making SHM wholly owned. On 11 November the company announced it is planning an H-share listing in Hong Kong.
 :::
 
 ## What does this firm design?
 
-NOR/EEPROM/SLC-NAND/eMMC/MCP memory and general/motor MCUs, camera VCM/OIS drivers.
+NOR Flash, EEPROM, SLC NAND, eMMC and MCP memory; general-purpose and motor-control MCUs; camera VCM/OIS driver chips.
 
 ## Key Facts
 
@@ -30,10 +30,10 @@ NOR/EEPROM/SLC-NAND/eMMC/MCP memory and general/motor MCUs, camera VCM/OIS drive
 | **Category** | Fabless |
 | **Founded** | 2016 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | NOR flash (global #5, 550M+ units 2025), EEPROM (leader in phone-camera VCM), MCUs, VCM/OIS drivers; SLC NAND/eMMC/MCP via the SHM acquisition |
-| **Node Sophistication** | 40nm/4x-nm specialty NOR+MCU (2nd-gen SONOS, 3rd-gen '40E' in production); mature-node capacity scarcity (SMIC/Hua Hong) is its stated pricing driver |
+| **Product Focus** | NOR Flash (global #5 by 2024 sales per Web-Feet Research; cumulative shipments over 5.5bn units), EEPROM (global #6; major camera-module supplier), MCUs, VCM/OIS drivers; SLC NAND/eMMC/MCP via SkyHigh Memory (SHM) |
+| **Node Sophistication** | 40nm SONOS NOR in full volume (4Mbit to 128Mbit), third-generation '40E' platform shipping; 55nm EEPROM; SHM eMMC on 16nm |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 18 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,12 +42,21 @@ NOR/EEPROM/SLC-NAND/eMMC/MCP memory and general/motor MCUs, camera VCM/OIS drive
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 3, IP ownership 3 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Specialty non-volatile memory and MCUs on 40-55nm; SLC NAND/eMMC adds complexity but stays mature-node.
+- **IP ownership 3/5:** Own memory and MCU designs, but its core SONOS NOR process is licensed from Infineon until 2038.
+- **Design completeness 4/5:** Full memory and MCU families taped out and in volume, from 512Kbit to 128Mbit NOR plus SHM NAND products.
+- **Market readiness 5/5:** Global #5 NOR and #6 EEPROM vendor by 2024 sales (Web-Feet Research); 9M 2026 revenue ¥70.10亿.
 
 ## Sources
 
 - [普冉股份2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-21/1225023836.PDF) (21 Mar 2026)
-- [普冉半年报营收增336%：并购SHM+存储涨价双击 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-08-18/4545641.html) (18 Aug 2026)
+- [普冉股份2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-19/1225480536.PDF) (19 Aug 2026)
+- [普冉股份2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-30/1225644653.PDF) (30 Oct 2026)
+- [普冉股份发行股份、可转换公司债券及支付现金购买资产并募集配套资金报告书（摘要） (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-11-05/1225657913.PDF) (05 Nov 2026)
+- [普冉股份关于标的资产过户完成的公告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-11-18/1225676491.PDF) (18 Nov 2026)
+- [普冉股份关于筹划发行H股股票并在香港联交所上市的提示性公告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-11-11/1225666154.PDF) (11 Nov 2026)
 
 ---
 

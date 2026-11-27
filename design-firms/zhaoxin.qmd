@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Zhaoxin Semiconductor · 上海兆芯集成电路股份有限公司"
 subtitle: "State-Backed Design House"
-description: "The state-backed (Shanghai United Investment 50.07%) second x86 path — the only domestic vendor natively running standard Windows+Linux binaries on desktop…"
+description: "The state-backed second x86 path in China (Shanghai SASAC vehicles with 联和投资 hold 50.07%), selling mostly desktop CPUs into 信创 procurement."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The state-backed (Shanghai United Investment 50.07%) second x86 path — the only domestic vendor natively running standard Windows+Linux binaries on desktops; a July 2026 central-government (央采) laptop procurement put Zhaoxin-based machines at ~50% of domestic portable PC awards (联想开天 N80z on KX-7000/ZX86). STAR IPO accepted June 2025 (¥41.69亿 planned raise); inquiry responses (May 2026 round two) showed FY2025 revenue ¥11.11亿 (+54.8%) against a ¥10.28亿 loss — and the review is currently paused: the SSE marked Zhaoxin's application '中止（财报更新）' on 30 September 2026 when the financials lapsed, a routine suspension expected to lift once H1 2026 audited numbers are re-filed; no listing-committee meeting (上会) has yet been held. Its KH-50000 server CPU (up to 96 cores) notched only ¥9.91 million of 2025 revenue in 500-chip volumes but is in validation at Lenovo Kaitian and China Mobile's DICT supplier library; the KX-8000 desktop chip (4GHz-class, iGPU, PCIe 5.0/DDR5) is promised but unlaunched as of October 2026.
+The state-backed second x86 path in China (Shanghai SASAC vehicles with 联和投资 hold 50.07%), selling mostly desktop CPUs into 信创 procurement. In a July 2026 central-government (中央国家机关) laptop procurement, Zhaoxin-based machines, all Lenovo Kaitian models, took close to 50% of awards, the first time the Zhaoxin route led that category. Its STAR IPO (¥41.69亿 planned raise, 国泰海通 sponsor) was accepted on 17 June 2025. The second-round inquiry reply (May 2026) shows FY2025 revenue of ¥11.11亿 (+54.8%) against an attributable net loss of ¥10.28亿. The SSE marked the application suspended (中止, financial data update) on 30 September 2026 and it was still suspended on 26 November; no listing-committee meeting has been held. The KH-50000 server CPU, launched in Q3 2025, earned only ¥991万 in 2025 on 500 chips but is in validation at Lenovo Kaitian and other OEMs and has entered China Mobile's cloud DICT partner integration library.
 :::
 
 ## What does this firm design?
 
-x86-compatible desktop/server/embedded CPUs, chipsets, instruction-set extensions; GPU affiliate.
+x86-compatible desktop, server and embedded CPUs, chipsets and ZX86 instruction-set extensions; GPU work sits in affiliate 格兰菲 (Glenfly).
 
 ## Key Facts
 
@@ -30,25 +30,31 @@ x86-compatible desktop/server/embedded CPUs, chipsets, instruction-set extension
 | **Category** | State-Backed Design House |
 | **Founded** | 2013 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | x86-compatible CPUs: 开先 KX desktop/embedded (KX-7000, 8-core/3.7GHz, chiplet), 开胜 KH servers (KH-50000 up to 192 cores dual-socket) |
+| **Product Focus** | x86-compatible CPUs: 开先 KX desktop/embedded (KX-7000, up to 8 cores/3.7GHz, chiplet), 开胜 KH servers (KH-50000, up to 96 cores per chip, 384 cores in four-socket systems, 12-channel DDR5) |
 | **Node Sophistication** | KX-6000 16nm; KX-7000/KH-50000 on more advanced undisclosed node (~N7-class presumed — not verified); domestic-fab pivot underway |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 11 Oct 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 5, IP ownership 3 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** High-performance x86 desktop and server CPUs with multi-socket interconnect and DDR5: top of the difficulty scale.
+- **IP ownership 3/5:** Own microarchitecture built on x86 technology rights VIA provided in June 2013 (inquiry reply), so licensed base plus own iteration (3).
+- **Design completeness 4/5:** Repeated full CPU tape-outs (KX-6000, KX-7000, KH-40000, KH-50000) with a shared CPU die across desktop and server.
+- **Market readiness 4/5:** Volume production with material revenue (¥11.11亿 FY2025, mostly desktop CPUs), though deeply loss-making and with server sales still small.
 
 ## Sources
 
-- [兆芯第二轮审核问询函回复（2025年营收11.11亿） (巨潮资讯)](http://dataclouds.cninfo.com.cn/sjother2/documents/2026/20260506/b643291faa98423784e45df45dc6e74c.pdf) (06 May 2026)
+- [兆芯集成第二轮审核问询函回复 (巨潮资讯)](http://dataclouds.cninfo.com.cn/sjother2/documents/2026/20260506/b643291faa98423784e45df45dc6e74c.pdf) (06 May 2026)
+- [上海兆芯集成电路股份有限公司 科创板项目动态 (上交所科创板)](https://kcb.sse.com.cn/renewal/xmxq/index.shtml?auditId=2046) (30 Sep 2026)
 - [兆芯科创板IPO获受理：上海国资控股的x86之路 (36氪)](https://www.36kr.com/p/3343081803589128) (19 Jun 2025)
-- [兆芯集成科创板IPO项目动态：中止（财报更新），2026-09-30披露 (证券时报IPO库)](https://stcn.com/ipo/detail/3362.html) (11 Oct 2026)
+- [7月央采结果出炉：兆芯拿下笔记本采购量榜首 (观察者网)](https://www.guancha.cn/GongSi/2026_07_14_823683.shtml) (14 Jul 2026)
 
 ---
 

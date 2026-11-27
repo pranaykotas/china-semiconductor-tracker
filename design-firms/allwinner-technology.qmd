@@ -1,7 +1,7 @@
 ---
-title: "Allwinner Technology · 珠海市全志科技股份有限公司"
+title: "Allwinner Technology · 珠海全志科技股份有限公司"
 subtitle: "Fabless"
-description: "Founded 2007 in Zhuhai, Guangdong; alongside Rockchip, one of the two dominant Chinese SoC vendors in the budget tablet and embedded/IoT hardware segment."
+description: "Founded in September 2007 in Zhuhai (as 全志有限) and listed on Shenzhen's ChiNext board in May 2015 (300458)."
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-allwinner-technology.png"
 ---
 
-**Chinese name:** 珠海市全志科技股份有限公司 (Zhūhǎi Shì Quánzhì Kējì Gǔfèn Yǒuxiàn Gōngsī)
+**Chinese name:** 珠海全志科技股份有限公司 (Zhūhǎi Quánzhì Kējì Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded 2007 in Zhuhai, Guangdong; alongside Rockchip, one of the two dominant Chinese SoC vendors in the budget tablet and embedded/IoT hardware segment. H1 2026 (interim filed 26 August) revenue reached ¥1.888 billion (+41.2% YoY) with net profit of ¥490 million (+204.2% YoY) and gross margin up 5.3 points to 43.1% — driven by new-product volume ramp plus price hikes passing through storage/packaging cost inflation. No Q3 pre-announcement was on file as of 11 October (ChiNext deadline 15 October; last year's came 10 October).
+Founded in September 2007 in Zhuhai (as 全志有限) and listed on Shenzhen's ChiNext board in May 2015 (300458). Like Rockchip, it is a long-standing supplier of SoCs for budget tablets and consumer IoT, now pushing into automotive, industrial and robotics chips. FY2025 revenue was ¥2.84 billion (+24.0%) and net profit ¥262 million (+57.2%). H1 2026 revenue rose 41.2% to ¥1.888 billion and net profit 204.2% to ¥490 million. For January–September 2026 revenue was ¥2.80 billion (+29.5%) and net profit ¥659 million (+136.8%); Q3 growth slowed, with revenue up 10.4% to ¥909 million and net profit up 44.1% to ¥169 million.
 :::
 
 ## What does this firm design?
 
-Application processor SoCs for tablets, streaming devices, and consumer IoT hardware.
+Application processors built on licensed Arm cores (octa-core A55, A73+A53 and A76+A55 configurations), some with RISC-V co-processors: the A-series for tablets and laptops (A523, A733), T-series for automotive and industrial (T527, T536), MR-series for robots (MR536), V-series vision chips (V821 for smart glasses and cameras) and H-series media processors, plus AXP power-management ICs (some automotive-grade) and wireless chips.
 
 ## Key Facts
 
@@ -30,30 +30,36 @@ Application processor SoCs for tablets, streaming devices, and consumer IoT hard
 | **Category** | Fabless |
 | **Founded** | 2007 |
 | **Location** | Zhuhai, Guangdong |
-| **Product Focus** | Application processor SoCs for tablets, IoT, and consumer electronics |
+| **Product Focus** | Smart application processor SoCs, high-performance analog (power management) and wireless connectivity chips for AIoT, automotive, industrial and tablet devices |
 | **Node Sophistication** | Mature nodes typical of consumer/IoT application processors |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 26 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 2, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Domain difficulty 2, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 2/5:** Consumer and IoT application processors on mature nodes with modest NPU compute are at the commodity end of SoC design.
+- **IP ownership 3/5:** CPU cores are licensed Arm (and RISC-V) designs integrated with in-house video, display and analog IP.
+- **Design completeness 4/5:** Many full SoC families taped out and in volume, but on mature rather than leading nodes.
+- **Market readiness 4/5:** Volume production with ¥2.84 billion FY2025 revenue; no third-party ranking found supporting market leadership.
 
 ## Sources
 
-- [Allwinner Technology Co (China Daily)](https://govt.chinadaily.com.cn/s/201902/19/WS5c6b7c1d498e27e338038901/allwinner-technology-co.html) (19 Feb 2019)
-- [全志科技2026年半年报：新产品量产放量，净利翻倍增长 (21世纪经济报道)](https://www.21jingji.com/article/20260826/herald/368f127ce51aa3c399b7b894a52ca7bf.html) (26 Aug 2026)
+- [全志科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF) (27 Mar 2026)
+- [全志科技2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-26/1225504258.PDF) (26 Aug 2026)
+- [全志科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-27/1225625341.PDF) (27 Oct 2026)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for Allwinner Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Allwinner%20Technology&firm-name=Allwinner%20Technology%20%E7%8F%A0%E6%B5%B7%E5%B8%82%E5%85%A8%E5%BF%97%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for Allwinner Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Allwinner%20Technology&firm-name=Allwinner%20Technology%20%E7%8F%A0%E6%B5%B7%E5%85%A8%E5%BF%97%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

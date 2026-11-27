@@ -1,7 +1,7 @@
 ---
 title: "Horizon Robotics · 北京地平线机器人技术研发有限公司"
 subtitle: "Fabless"
-description: "Founded July 2015; listed on the Hong Kong Stock Exchange (9660.HK, entered the Hang Seng Tech Index March 2025 and the blue-chip Hang Seng Index itself at…"
+description: "Its listed parent, Horizon Robotics, was incorporated in the Cayman Islands on 21 July 2015 and has run its main business in China through 北京地平线机器人技术研发有限公司…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded July 2015; listed on the Hong Kong Stock Exchange (9660.HK, entered the Hang Seng Tech Index March 2025 and the blue-chip Hang Seng Index itself at ~0.5% weight by the August 2026 review), one of the clearer success cases of a Chinese fabless firm reaching volume automotive design wins without an Entity List designation. Full-year 2025 revenue reached ¥3.758 billion (+57.7% YoY), while R&D spending grew even faster, up 63.3% to ¥5.154 billion — deliberately outspending revenue growth. H1 2026 (HKEX interim, 31 August) revenue was ¥2.055 billion (+32.9% YoY) with ¥1.356 billion gross profit (66% margin), licensing/services ¥1.129 billion (+52.7%) and chip shipments 2.218 million sets; the cumulative Journey milestone passed 15 million chips in September 2026, ~500 lifetime vehicle design wins, and city-NOA installed share rose to 22.8% (No. 2 behind Nvidia). VW/CARIAD converted early to become a ~9.9% strategic shareholder (closed 3 August 2026), with the Carizon joint venture's full-scenario AD (Journey 6 + HSD) entering mass production across seven new VW-group EV models; HSD V2.0's active-use ratio exceeds 88% of equipped vehicles, the cockpit-driving fusion '星空' SoC targets Q4 2026 production, and Journey 7 tape-out is expected around Q2 2027.
+Its listed parent, Horizon Robotics, was incorporated in the Cayman Islands on 21 July 2015 and has run its main business in China through 北京地平线机器人技术研发有限公司. It listed on the HKEX Main Board (9660) on 24 October 2024 at HK$3.99, raising HK$6.22 billion including the over-allotment. It is the clearest success in this tracker of a Chinese fabless firm reaching volume automotive design wins without an Entity List designation. FY2025 revenue was ¥3.758 billion (+57.7%), while R&D grew faster, up 63.3% to ¥5.15 billion (137% of revenue). In H1 2026 continuing-operations revenue was ¥2.055 billion (+32.9%) with a 66.0% gross margin; licensing and services brought in ¥1.129 billion (+52.7%) and Journey shipments were 2.218 million sets (+12.1%). D-Robotics was deconsolidated from 31 March 2026. Horizon reports nearly 500 cumulative vehicle-model design wins. By third-party data cited in its interim report, its share of city-NOA computing platforms in Chinese-brand cars rose to 22.8% in H1 2026, second only to a US firm. CARIAD (Volkswagen) converted early to a 9.9% strategic stake on 3 August 2026, and the Carizon joint venture's Journey 6-based solution is in mass production for seven new VW-group EV models in China. Journey 7 tape-out is expected in early Q2 2027.
 :::
 
 ## What does this firm design?
 
-Automotive-grade processors and the accompanying software platform for intelligent/autonomous driving systems.
+Automotive-grade AI SoCs (the Journey series, with its own BPU neural-processing architecture) and the accompanying driving software, including the HSD full-scenario urban driving system and a cockpit-driving fusion solution. Business is split between product solutions and licensing of its chip and software IP to joint ventures and OEMs.
 
 ## Key Facts
 
@@ -33,7 +33,7 @@ Automotive-grade processors and the accompanying software platform for intellige
 | **Product Focus** | Automotive-grade AI processors for intelligent driving and ADAS |
 | **Node Sophistication** | Not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 02 Sep 2026 (5 sources) |
+| **Last Verified** | 26 Nov 2026 (3 sources) |
 
 ### Design Scores
 
@@ -42,15 +42,18 @@ Automotive-grade processors and the accompanying software platform for intellige
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 4, IP ownership 5 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-performance automotive AI SoCs with functional-safety requirements sit at 4; they are less demanding than data-centre training GPUs.
+- **IP ownership 5/5:** Own BPU accelerator architecture and full driving software stack, licensed out to Carizon and others; CPU cores in Journey SoCs are Arm-licensed (not verified in a filing here).
+- **Design completeness 4/5:** Multiple Journey generations taped out and in volume (Journey 6 family shipping; Journey 7 tape-out due early Q2 2027).
+- **Market readiness 5/5:** 2.2 million chip sets shipped in H1 2026, close to 500 model design wins and No. 2 city-NOA platform share among Chinese brands.
 
 ## Sources
 
-- [赋能高质量发展 中信建投助力地平线港股上市 (中国证券报)](https://cs.com.cn/qs/202410/t20241025_6448740.html) (25 Oct 2024)
+- [地平線截至2026年6月30日止六個月的中期業績公告 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101010_c.pdf) (31 Aug 2026)
 - [地平线的2025年：收入和亏损都扩大了 (第一财经)](https://www.yicai.com/news/103096908.html) (20 Mar 2026)
-- [地平线半年业绩预告：营收高增、账面“浮盈” 经营亏损小幅扩大 (财联社)](https://www.cls.cn/detail/2432692) (21 Jul 2026)
-- [地平线机器人2026半年报：营收、毛利双增 (经济参考网 via 同花顺)](https://stock.10jqka.com.cn/20260902/c679536300.shtml) (02 Sep 2026)
-- [地平线机器人2026中期业绩公告 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101010_c.pdf) (31 Aug 2026)
+- [赋能高质量发展 中信建投助力地平线港股上市 (中国证券报)](https://cs.com.cn/qs/202410/t20241025_6448740.html) (25 Oct 2024)
 
 ---
 

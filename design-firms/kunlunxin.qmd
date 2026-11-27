@@ -1,7 +1,7 @@
 ---
 title: "Kunlunxin (Beijing) Technology · 昆仑芯（北京）科技股份有限公司"
 subtitle: "Fabless"
-description: "The only internet-giant spin-off in the domestic AI-chip first tier — ~116,000 cards shipped in 2025, tied 3rd with Cambricon among domestic vendors (IDC: …"
+description: "The only internet-giant AI-chip spin-off in the domestic first tier."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The only internet-giant spin-off in the domestic AI-chip first tier — ~116,000 cards shipped in 2025, tied 3rd with Cambricon among domestic vendors (IDC: Huawei 81.2万, Alibaba's T-Head/平头哥 26.5万 led), trained ERNIE 5.1 on an all-domestic cluster. In 2026 it launched a dual listing path: an HKEX A1 filed confidentially 1 January 2026 (confirmed by Baidu 2 January; HKEX has cleared the spin-off) and STAR tutoring filed with the Beijing CSRC bureau 29 April (disclosed 7 May, CICC sponsor). Reporting in late June put the target HK valuation near US$50 billion — above Baidu's own ~US$35.5bn market cap — with cornerstone allocations reportedly tied to chip-purchase commitments of 3–7× subscription value; broker ranges span US$16bn (Jefferies) to US$57bn (CCB International). No public hearing (聆讯) as of 11 October. Parent Baidu was added to DoD's 1260H list (26 June 2026) — political, not export, exposure.
+The only internet-giant AI-chip spin-off in the domestic first tier. IDC data reported in April 2026 put its 2025 shipments at about 116,000 cards, tied third among domestic vendors with Cambricon, behind Huawei (812,000) and Alibaba's T-Head (265,000). It is pursuing a dual listing: a confidential HKEX A1 filing in January 2026 and STAR Market tutoring filed with the CSRC Beijing bureau on 29 April (CICC as tutor, disclosed 7 May). Reporting put the target Hong Kong valuation near US$50 billion; as of mid-November there was no public hearing, and Baidu denied early-November reports of a delay to 2027. At Baidu World on 12 November 2026 Baidu said the M100 inference chip had launched on schedule and that the M300 and a 1,024-card supernode would follow in 2027; it said more than 30 Kunlunxin clusters had been sold. Parent Baidu was added to the DoD 1260H list in a notice published on 10 June 2026; Kunlunxin itself is not named, and the listing is a procurement and reputational exposure rather than an export control.
 :::
 
 ## What does this firm design?
 
-Cloud AI training/inference XPU chips, cluster systems and software for search, ads, recommendation and reasoning workloads. P800 (FP16 345 TFLOPS, 96GB HBM, Samsung 7nm per Lianhe Zaobao) is the volume part; the M100 — a fourth-generation inference chip on a fully domestic supply chain positioned against Nvidia's H20 — made its first public appearance at WAIC in July 2026; 'Tianchi' 256/512-card supernodes are due in 2026, with the 512 claimed to support trillion-parameter training on a single node.
+Cloud AI training/inference XPU chips, cluster and supernode systems, and software for search, ads, recommendation and large-model workloads. P800 is the current volume part; M100 targets cost-efficient inference; M300 is the next-generation train-and-infer flagship.
 
 ## Key Facts
 
@@ -30,10 +30,10 @@ Cloud AI training/inference XPU chips, cluster systems and software for search, 
 | **Category** | Fabless |
 | **Founded** | 2011 |
 | **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | AI accelerators: Kunlun 1/2 (2018/2021), P800 third-gen general AI chip (2024 mass production, FP16 345 TFLOPS) |
-| **Node Sophistication** | P800 on Samsung 7nm (per Lianhe Zaobao); next-gen node not verified |
+| **Product Focus** | AI accelerators: Kunlun 1/2 (2018/2021), P800 third-gen general AI chip (FP16 345 TFLOPS), M100 inference chip (launched 2026), M300 train-and-infer chip due 2027 |
+| **Node Sophistication** | Process node not officially disclosed (Samsung 7nm for P800 is widely reported but not verified); TechInsights' May 2026 teardown found P800 packaged two ways, on Samsung I-CubeS4 and on a Chinese-made silicon interposer |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 29 Jun 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,12 +42,21 @@ Cloud AI training/inference XPU chips, cluster systems and software for search, 
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Data-centre AI training/inference accelerators with HBM and large-cluster interconnect: top of the difficulty scale.
+- **IP ownership 4/5:** Own XPU architecture developed inside Baidu since 2011 and carried into the 2021 spin-off; no licensed accelerator cores reported.
+- **Design completeness 4/5:** Three generations taped out and shipped (Kunlun 1, 2, P800) with M100 now launched; node unconfirmed.
+- **Market readiness 4/5:** About 116,000 cards shipped in 2025 (IDC via Reuters) and 30+ clusters sold, with external customers; revenue undisclosed pending IPO.
 
 ## Sources
 
-- [昆仑芯P800：2.3倍H20性能，多家大客户落地 (新浪科技转联合早报)](https://finance.sina.com.cn/tech/roll/2026-06-29/doc-iniezxcc0358752.shtml) (29 Jun 2026)
-- [昆仑芯启动科创板上市辅导，中金保荐 (证券时报)](https://stcn.com/article/detail/3899769.html) (08 May 2026)
+- [百度旗下昆仑芯启动科创板上市辅导，港股IPO进程仍正常推进 (界面新闻)](https://m.jiemian.com/article/14397232.html) (08 May 2026)
+- [昆仑芯启动科创板辅导 港股IPO仍正常推进 (21世纪经济报道 via 东方财富)](https://finance.eastmoney.com/a/202605123733534114.html) (12 May 2026)
+- [2025年国内AI加速卡市场：英伟达市占率跌至55% (观察者网, citing Reuters/IDC)](https://www.guancha.cn/economy/2026_04_02_812392.shtml) (02 Apr 2026)
+- [百度明年上市1024卡超节点，称支持五万亿参数模型训练 (南方都市报 via 同花顺)](https://stock.10jqka.com.cn/20261112/c681749226.shtml) (12 Nov 2026)
+- [Notice of Availability of Designation of Chinese Military Companies, FR Doc. 2026-11571 (Federal Register)](https://public-inspection.federalregister.gov/2026-11571.pdf) (10 Jun 2026)
+- [Baidu Kunlunxin P800 AI Accelerator Interconnect and Packaging Analysis (TechInsights)](https://techinsights.com/blog/baidu-kunlunxin-p800-ai-accelerator-interconnect-and-packaging-analysis) (07 May 2026)
 
 ---
 

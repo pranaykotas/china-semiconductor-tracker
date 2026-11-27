@@ -1,7 +1,7 @@
 ---
 title: "Unigroup Guoxin Microelectronics · 紫光国芯微电子股份有限公司"
 subtitle: "State-Backed Design House"
-description: "China's specialty-IC national champion — the chip backbone of defense/avionics — and the profitable exception among design houses: FY2025 revenue ¥61.46亿 (…"
+description: "China's specialty-IC champion for defence and aerospace, and among the profitable design houses: FY2025 revenue ¥61.46亿 (+11.5%), net profit ¥14.37亿 (+21.9…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's specialty-IC national champion — the chip backbone of defense/avionics — and the profitable exception among design houses: FY2025 revenue ¥61.46亿 (+11.5%), net ¥14.37亿 at 55.6% gross margin; H1 2026 revenue ¥34.43亿 (+13.0%), net ¥7.98亿 (+15.3%). January 2026: agreed to buy power-semi maker 瑞能半导体 (NXP/WeEn lineage) for ¥1.9 billion (¥1.52bn in shares at ¥61.45 + ¥380m cash), extending the portfolio into power discretes and, since 瑞能 owns wafer fabs, from pure fabless toward 'fabless+IDM' — the deal was accepted by the SZSE on 15 June 2026 and a revised draft (audit base rolled to 30 June) was disclosed 12 September, still short of a clearance vote as of 11 October. August 2026: its 紫光同芯 unit launched a next-gen 'satellite-terrestrial converged' AI eSIM with China Unicom.
+China's specialty-IC champion for defence and aerospace, and among the profitable design houses: FY2025 revenue ¥61.46亿 (+11.5%), net profit ¥14.37亿 (+21.9%), with IC gross margin 58.1% and specialty ICs alone ¥32.12亿 at 70.3% margin. H1 2026 revenue rose 13.0% to ¥34.43亿, but Q3 2026 revenue fell 23.9% to ¥14.14亿 and net profit 56.6% to ¥2.48亿 against a high base, leaving 9M revenue ¥48.58亿 (-1.0%) and net profit ¥10.45亿 (-17.2%). It agreed in 2026 to buy power-semiconductor maker 瑞能半导体 (NXP/WeEn lineage, with its own wafer fabs) for ¥19亿 in shares and cash, a step from pure fabless towards owning fabs. The SZSE accepted the application on 16 June 2026, issued an inquiry letter on 30 June, and a revised reply with audit data rolled to 30 June was disclosed on 12 September; SZSE approval and CSRC registration were still pending. Its 紫光同芯 unit is among the first suppliers in China Unicom's eSIM procurement programme.
 :::
 
 ## What does this firm design?
 
-Radiation/aerospace-tolerant CPUs/FPGA/memory/analog, eSIM and secure-element chips, quartz timing devices.
+Radiation-tolerant and specialty processors, FPGAs, memory and analogue; SIM/eSIM, bank-card and automotive secure-element chips and MCUs; quartz timing devices.
 
 ## Key Facts
 
@@ -29,11 +29,11 @@ Radiation/aerospace-tolerant CPUs/FPGA/memory/analog, eSIM and secure-element ch
 |---|---|
 | **Category** | State-Backed Design House |
 | **Founded** | 2001 |
-| **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | Specialty (mil/aerospace-grade) ICs — >60% domestic share in special FPGA, 800+ part numbers; smart- security chips (eSIM/SIM global leader, car security); quartz devices |
-| **Node Sophistication** | Aerospace-grade qualification over geometry; 宇航用FPGA family + specialty HBM in customer test (2025); AI video chip completed |
+| **Location** | Tangshan, Hebei |
+| **Product Focus** | Specialty (military/aerospace-grade) ICs: 800+ shelf parts across processors, programmable devices, memory, interfaces, analogue and AI vision, including aerospace FPGAs; smart-security chips (SIM/eSIM, bank-card, automotive security, MCUs); quartz frequency devices |
+| **Node Sophistication** | Aerospace-grade qualification matters more than geometry; aerospace FPGAs, DDR/MRAM memory and power chips have completed in-orbit verification; edge AI video chip expected in small batches from late 2026 into 2027 |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 12 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,13 +42,21 @@ Radiation/aerospace-tolerant CPUs/FPGA/memory/analog, eSIM and secure-element ch
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 4, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Radiation-hardened FPGAs, memory and RF analogue for aerospace use are demanding, though most parts are not at leading-edge performance.
+- **IP ownership 4/5:** Large self-developed specialty portfolio and in-house secure-element designs; extent of licensed CPU cores not disclosed.
+- **Design completeness 4/5:** 800+ shelf specialty parts and full SIM/eSIM families in volume production.
+- **Market readiness 5/5:** Profitable at scale (FY2025 revenue ¥61.46亿, net ¥14.37亿) and leading global SIM-chip supplier per its own annual report.
 
 ## Sources
 
+- [紫光国芯微电子股份有限公司2025年年度报告 (深交所)](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-21/4f2f2ee1-d0a8-4539-b324-4191f3bd9f5d.PDF) (21 Apr 2026)
 - [紫光国微2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-15/1225474653.PDF) (15 Aug 2026)
-- [西安紫光国芯启动A股IPO辅导：DRAM/CXL/堆叠存储 (财联社)](https://www.cls.cn/detail/2249957) (07 Jan 2026)
-- [紫光国微关于发行股份及支付现金购买瑞能半导体资产审核问询函回复更新（修订稿）的提示性公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-12/1225561834.PDF) (12 Sep 2026)
+- [紫光国微2026年三季报点评：三季度业绩阶段性承压 (东吴证券, via 东方财富)](https://data.eastmoney.com/report/info/AP202611011831298873.html)
+- [紫光国微：拟并购瑞能半导 完善半导体全产业链布局 (中国证券报)](https://www.cs.com.cn/ssgs/01/2026/07/13/detail_2026071310024091.html) (13 Jul 2026)
+- [紫光国微关于发行股份及支付现金购买资产审核问询函回复更新的提示性公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-12/1225561834.PDF) (12 Sep 2026)
+- [西安紫光国芯启动A股IPO辅导 (财联社)](https://www.cls.cn/detail/2249957) (07 Jan 2026)
 
 ---
 

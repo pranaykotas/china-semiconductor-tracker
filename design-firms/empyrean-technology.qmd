@@ -1,7 +1,7 @@
 ---
 title: "Empyrean Technology · 北京华大九天科技股份有限公司"
 subtitle: "EDA & IP Provider"
-description: "Founded May 2009; China's largest domestic EDA software vendor, positioned to benefit directly as US export controls restrict Chinese chip designers' acces…"
+description: "ChiNext-listed (301269) Beijing EDA vendor and the largest listed Chinese EDA company by revenue (FY2025 ¥13.25亿, against ¥4.84亿 for Primarius)."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded May 2009; China's largest domestic EDA software vendor, positioned to benefit directly as US export controls restrict Chinese chip designers' access to foreign EDA tools (Synopsys, Cadence, Siemens EDA). H1 2026 revenue reached ¥566 million (+13.0% YoY) but the company posted a net loss of ¥45.06 million for the half; analyst forecasts cited in domestic coverage project a return to profitability by full-year 2026 (roughly ¥40 million net profit), rising toward ¥180 million by 2028 as revenue growth continues at a projected ~20%/year. Its M&A is now the strategic story: on 8 October 2026 Empyrean announced ¥149 million for a 6.90% stake in digital place-and-route specialist 芯行纪 (X-Linkage) — after similar fund-routed buys — having already taken equity in 亿方联创, and seeded two more EDA-industry funds (¥91m and ¥90m, Aug–Sep 2026), assembling a domestic toolchain by balance sheet rather than organic build. Product-wise it shipped a full 3DIC/advanced-packaging verification suite (Argus 3DIC, Storm, ALPS 3D cross-node simulation) in mid-2026 — directly aimed at the heterogeneous-stacking designs that leading-edge-node denial makes China's fallback path (the 'τ-scaling/logic folding' wave it was reported to be riding when its stock re-rated in June 2026).
+ChiNext-listed (301269) Beijing EDA vendor and the largest listed Chinese EDA company by revenue (FY2025 ¥13.25亿, against ¥4.84亿 for Primarius). US export controls on Synopsys, Cadence and Siemens EDA tools give a domestic full-flow supplier more room, but its growth has been modest. FY2025 revenue was ¥13.25亿 (+8.4%) and net profit ¥0.61亿 (-44.3%). For January–September 2026, revenue was ¥9.60亿 (+19.3%) and net profit ¥0.27亿, after a first-half loss of ¥0.45亿. It is buying its way into the parts of the digital flow it lacks. On 30 September 2026 it agreed to pay ¥1.49亿 for 6.90% of place-and-route developer 芯行纪. On 30 October its board approved up to ¥2.2亿 for up to 51% of logic-optimisation EDA developer 奇捷科技 (Easy-Logic), which would raise its holding to about 73.9% and make Easy-Logic a subsidiary. Its FY2025 report calls it the only domestic supplier of a full 3DIC design-and-verification flow and records the launch of the Argus 3DIC physical-verification platform in 2025 (company claims). The registered address is moving within Chaoyang district, Beijing (board approval 12 October 2026).
 :::
 
 ## What does this firm design?
 
-EDA software tools used by chip designers for layout, verification, and simulation — the software layer that every other fabless firm in this tracker depends on.
+EDA software for analog/mixed-signal, memory, flat-panel display, RF, digital and 3DIC/advanced-packaging design, plus foundry PDKs. Rival chip designers in this tracker use these tools for layout, simulation and verification.
 
 ## Key Facts
 
@@ -33,7 +33,7 @@ EDA software tools used by chip designers for layout, verification, and simulati
 | **Product Focus** | Electronic design automation (EDA) software |
 | **Node Sophistication** | Not applicable — an EDA software vendor |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 08 Oct 2026 (4 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,14 +42,21 @@ EDA software tools used by chip designers for layout, verification, and simulati
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Covers full analog, memory and FPD flows and claims the only domestic 3DIC design-verification flow; leading-edge digital implementation is the hard frontier it is still filling.
+- **IP ownership 4/5:** Core simulators and verification tools (Empyrean ALPS, Argus) are developed in-house; recent gaps such as place-and-route and logic optimisation are being filled by equity stakes in 芯行纪 and 奇捷科技.
+- **Design completeness 4/5:** Full analog/custom and FPD flows are in production use (FY2025 report: tools used by over 90% of domestic flat-panel makers), but the digital full flow still depends on acquired pieces.
+- **Market readiness 3/5:** Domestic leader with ¥13.25亿 FY2025 revenue, but thin profits and a small share of China's EDA market next to the US big three.
 
 ## Sources
 
-- [Empyrean Technology (Wikipedia)](https://en.wikipedia.org/wiki/Empyrean_Technology) (28 Sep 2026)
-- [China's top player Empyrean eyes opportunities from US chip curbs on design software](https://www.scmp.com/tech/article/3315237/chinas-top-player-empyrean-eyes-opportunities-us-chip-curbs-design-software) (28 Sep 2026)
-- [华大九天（301269）投资价值分析报告：国产EDA龙头迈入攻坚期，全流程突破在即 (东方财富)](https://caifuhao.eastmoney.com/news/20260317220822529826630) (17 Mar 2026)
-- [华大九天拟1.49亿元收购芯行纪6.90%股份 补齐数字后端布局 (央广网)](https://finance.cnr.cn/ycbd/20261008/t20261008_527836587.shtml) (08 Oct 2026)
+- [华大九天2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF) (30 Oct 2026)
+- [华大九天2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF) (29 Aug 2026)
+- [华大九天2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-28/1225217315.PDF) (28 Apr 2026)
+- [华大九天关于对外投资暨参股芯行纪科技股份有限公司的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-08/1225597712.PDF) (08 Oct 2026)
+- [华大九天关于对外投资暨收购奇捷科技（深圳）有限公司控制权的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF) (02 Nov 2026)
+- [华大九天关于变更注册资本、注册地址及修订《公司章程》的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-13/1225602075.PDF) (13 Oct 2026)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Goodix Technology · 深圳市汇顶科技股份有限公司"
 subtitle: "Fabless"
-description: "Founded 2002 in Shenzhen; once called China's 'fingerprint chip king,' a major global supplier of fingerprint and touch sensor ICs to smartphone makers."
+description: "Founded in May 2002 in Shenzhen as 深圳市汇顶科技有限公司, converted to a joint-stock company in 2012 and listed in Shanghai in 2016 (603160)."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded 2002 in Shenzhen; once called China's 'fingerprint chip king,' a major global supplier of fingerprint and touch sensor ICs to smartphone makers. FY2025 revenue was ¥4.74 billion (+8.2%) and net profit ¥837 million (+38.7%), helped by ultrasonic fingerprint sensors in commercial use since Q4 2024. H1 2026 reversed: revenue ¥2.06 billion (−8.4%) and net profit ¥252 million (−41.6%). The September 2026 CSRC penalty decision (〔2026〕36号) against former president Liu Yuping for insider trading (≈¥98,400 gains confiscated, ¥1.5m total fines) closed a governance overhang that had shadowed the stock — market cap ~¥24 billion in early September vs a ~¥170 billion peak. Design-win momentum persisted: the Nubia NaviX Ultra (16 September) pairs Goodix ultrasonic + side-capacitive fingerprint sensors, the car-grade BLE GR5410 (Bluetooth 6.1 Channel Sounding) won multiple OEM/Tier-1 projects with trial production in H1, and management targets ~20% ultrasonic penetration of Android flagships in 2026 (from ~10% in 2025). Its 'fingerprint chip king' standing dates from its 2017 market lead.
+Founded in May 2002 in Shenzhen as 深圳市汇顶科技有限公司, converted to a joint-stock company in 2012 and listed in Shanghai in 2016 (603160). It made its name with in-display optical fingerprint sensors for smartphones. FY2025 revenue was ¥4.74 billion (+8.2%) and net profit ¥837 million (+38.7%), helped by ultrasonic fingerprint sensors. 2026 has reversed that: H1 revenue fell 8.4% to ¥2.06 billion and net profit 41.6% to ¥252 million, and for January–September revenue was ¥3.11 billion (−11.6%) and net profit ¥357 million (−47.3%), with Q3 revenue down 17.4%. The company blamed weaker end demand, price pressure and product mix. In 2026 the CSRC fined former president Liu Yuping (柳玉平) and Wang Yelan ¥1.5 million in total and confiscated ¥98,396 in gains for insider trading ahead of Goodix's November 2024 suspension to plan its purchase of display-driver maker 云英谷 (penalty decision 〔2026〕36号); Goodix had terminated that deal on 3 March 2025.
 :::
 
 ## What does this firm design?
 
-Fingerprint sensors (ultrasonic, optical in-display, and capacitive) and touch/display-integrated sensor ICs.
+Fingerprint sensors (in-house ultrasonic sensors on a CMOS sensor architecture with wafer-level acoustic layers, optical in-display and capacitive side/front sensors, including automotive-grade parts), touch controllers and touch-display driver integration, audio chips, security chips, and Bluetooth LE connectivity chips (the automotive-grade GR5410 was launched at the end of 2025).
 
 ## Key Facts
 
@@ -30,26 +30,31 @@ Fingerprint sensors (ultrasonic, optical in-display, and capacitive) and touch/d
 | **Category** | Fabless |
 | **Founded** | 2002 |
 | **Location** | Shenzhen, Guangdong |
-| **Product Focus** | Fingerprint and touch sensor ICs, biometric and display-integrated sensors |
+| **Product Focus** | Fingerprint (ultrasonic, optical in-display, capacitive), touch and display-driver, audio, security and Bluetooth LE chips |
 | **Node Sophistication** | Not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 16 Sep 2026 (4 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 5, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Fingerprint, touch and audio sensor ICs are mixed-signal and sensor design, the middle of the difficulty range.
+- **IP ownership 4/5:** Ultrasonic and optical in-display fingerprint sensing are in-house technologies, with the company holding its own IP for the ultrasonic sensor.
+- **Design completeness 5/5:** Full product families across fingerprint, touch, audio and BLE taped out and shipped repeatedly.
+- **Market readiness 4/5:** Volume supplier with ¥4.74 billion FY2025 revenue, but revenue is now shrinking and no current third-party ranking found for 'market leader'.
 
 ## Sources
 
-- [每经专访汇顶科技董事长张帆 (每日经济新闻)](https://www.nbd.com.cn/articles/2017-10-16/1154201.html) (16 Oct 2017)
-- [汇顶科技 2025 年净利润 8.37 亿同比增长 38.7% (IT之家)](https://www.ithome.com/0/933/393.htm) (27 Mar 2026)
-- [炸了！“指纹芯片一哥”原总裁，栽在9.8万上 (钛媒体, via 深蓝财经)](https://www.tmtpost.com/8125384.html) (02 Sep 2026)
-- [努比亚NaviX Ultra发布：汇顶超声波指纹+侧边电容方案 (证券时报)](https://www.stcn.com/article/detail/4187671.html) (16 Sep 2026)
+- [汇顶科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-27/1225035507.PDF) (27 Mar 2026)
+- [汇顶科技2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-21/1225484735.PDF) (21 Aug 2026)
+- [汇顶科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-23/1225615269.PDF) (23 Oct 2026)
+- [中国证监会行政处罚决定书〔2026〕36号（柳玉平、王叶兰） (CSRC)](https://www.csrc.gov.cn/csrc/c101928/c7655161/content.shtml)
 
 ---
 

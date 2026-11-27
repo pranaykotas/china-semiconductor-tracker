@@ -1,7 +1,7 @@
 ---
 title: "Hygon Information Technology · 海光信息技术股份有限公司"
 subtitle: "State-Backed Design House"
-description: "China's only scaled x86 CPU + GPGPU dual-track design house and the anchor of 信创 server supply: FY2025 revenue ¥143.77亿 (+56.9%, net ¥25.45亿); the formal H…"
+description: "China's main scaled x86 CPU plus GPGPU design house and an anchor of 信创 server supply."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's only scaled x86 CPU + GPGPU dual-track design house and the anchor of 信创 server supply: FY2025 revenue ¥143.77亿 (+56.9%, net ¥25.45亿); the formal H1 2026 report (13 August) showed revenue ¥90.99亿 (+66.5%) and net profit ¥17.98亿 (+49.7%) — though operating cash flow swung to -¥4.28亿 (from +¥21.8亿) on the inventory build telegraphing an AI-demand run, and gross margin slipped 4.9 points to 55.2% on HBM/substrate cost inflation. Next-generation 深算四号 DCU is confirmed still in development (board secretary, 29 September: 'progressing smoothly', not yet shipping), with 深算三号 BW1000 the current volume part; the DCU stack claims adaptation to 400+ mainstream LLMs. Its planned ¥-with-中科曙光 absorption merger (announced May 2025) was terminated 9 December 2025, keeping chip and system layers separate — no revival as of October 2026.
+China's main scaled x86 CPU plus GPGPU design house and an anchor of 信创 server supply. FY2025 revenue was ¥143.77亿 (+56.9%) with net profit ¥25.45亿. H1 2026 revenue was ¥90.99亿 (+66.5%), though operating cash flow turned negative as the company built inventory and prepaid for supply. Q3 2026 revenue was ¥58.56亿 (+45.5%) and net profit ¥10.48亿 (+37.9%), taking January–September revenue to ¥149.55亿 (+57.6%) and net profit to ¥28.47亿 (+45.1%). Growth slowed in Q3 because HBM and advanced-node foundry capacity limit DCU output; receivables rose 49% and prepayments roughly doubled in the year to September. The 深算三号 BW1000 is the current DCU; the board secretary said on 29 September that 深算四号 development was 'progressing smoothly', with no launch announced by late November. The planned absorption of 中科曙光 (announced May 2025) was terminated on 9 December 2025.
 :::
 
 ## What does this firm design?
 
-Server/desktop CPUs, AI accelerator DCUs, HSL interconnect bus, and the DTK CUDA-benchmarked software stack.
+Server, desktop and new edge-side (海光1000 series) x86 CPUs, DCU AI accelerators, interconnect, and the DTK CUDA-like software stack, which the H1 2026 report says is adapted to 400+ mainstream large models.
 
 ## Key Facts
 
@@ -33,7 +33,7 @@ Server/desktop CPUs, AI accelerator DCUs, HSL interconnect bus, and the DTK CUDA
 | **Product Focus** | x86-licensed server/desktop CPUs (C86 3000/5000/7000) + DCU GPGPUs (8000 series, DeepSeek-compatible DTK stack) |
 | **Node Sophistication** | GF 14nm-class licensed lineage; 深算三号 DCU entering domestic first tier ('Hopper-class' claim not officially made — not verified) |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Newest source dated 14 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,11 +42,20 @@ Server/desktop CPUs, AI accelerator DCUs, HSL interconnect bus, and the DTK CUDA
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 5, IP ownership 3 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** High-performance x86 server CPUs and HBM-equipped GPGPU accelerators sit at the top of the difficulty scale.
+- **IP ownership 3/5:** CPU line descends from a licensed AMD Zen-1 base frozen in 2019 and self-iterated since; DCU line is a GPGPU design of its own, so a mix (3).
+- **Design completeness 5/5:** Repeated full-chip tape-outs across CPU (C86 3000/5000/7000) and DCU (8000 series, 深算三号) families at the most advanced nodes available to it.
+- **Market readiness 5/5:** Market leader at scale in domestic x86 servers: ¥143.77亿 FY2025 revenue and ¥149.55亿 in the first nine months of 2026.
 
 ## Sources
 
+- [Addition of Entities to the Entity List, 84 FR 29371 (Federal Register via GovInfo)](https://www.govinfo.gov/content/pkg/FR-2019-06-24/html/2019-13245.htm) (24 Jun 2019)
+- [海光信息2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-08/1225083088.PDF) (08 Apr 2026)
 - [海光信息2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-14/1225472510.PDF) (14 Aug 2026)
+- [海光信息：前三季度净利润同比增长45.12% (财联社)](https://m.cls.cn/detail/2508785) (19 Oct 2026)
+- [海光信息(688041)：收入延续高增 新一代CPU和DCU正式进入商业化落地阶段 (中信建投研报 via 格隆汇)](https://m.gelonghui.com/news/5346743) (06 Nov 2026)
 - [海光信息终止吸收合并中科曙光 (财新)](https://companies.caixin.com/2025-12-09/102391672.html) (09 Dec 2025)
 
 ---

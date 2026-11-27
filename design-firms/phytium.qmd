@@ -1,7 +1,7 @@
 ---
 title: "Phytium Technology · 飞腾信息技术有限公司"
 subtitle: "State-Backed Design House"
-description: "Jointly established in 2014 by China Electronics Corporation (a central state-owned enterprise), the Tianjin Binhai New Area government, and the Tianjin Ad…"
+description: "Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tian…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Jointly established in 2014 by China Electronics Corporation (a central state-owned enterprise), the Tianjin Binhai New Area government, and the Tianjin Advanced Technology Research Institute — one of the most directly state-backed design houses in this tracker. Added to the Entity List in April 2021 over supercomputing ties to Chinese military modernization; TSMC subsequently stopped supplying it. Remains privately held (not publicly listed), so financial disclosure is limited, but reported a notable deployment milestone in February 2026: its chips went into production for the first time at a major international hub airport (Ürümqi Tianshan International, 10M+ annual passenger throughput) in civil aviation systems.
+Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tianjin Binhai New Area government and the Tianjin Advanced Technology Research Institute; headquartered in the Binhai High-tech Zone. BIS added 'Tianjin Phytium Information Technology' to the Entity List effective 8 April 2021 (86 FR 18437, published 9 April 2021) for procuring US-origin items for activities contrary to US national security interests, alongside Sunway and four national supercomputing centres. The company had started moving its designs to domestic fabrication in 2018. It is unlisted and does not publish revenue; at its 12th-anniversary briefing (21 August 2026) it reported cumulative R&D spending above ¥6 billion, more than 20 chips in volume production and cumulative CPU sales above 15 million units (10 million took ten years, the next 5 million eighteen months). CNR reports a plan to list on the STAR Market, but no CSRC tutoring filing or exchange application was found.
 :::
 
 ## What does this firm design?
 
-ARM-based CPUs across server, desktop, and embedded product lines, used primarily in government and state-sector systems. Verified 2026 milestones: the Tengyun S5000C-E paired with China Telecom Cloud scored #1 worldwide on SPEC Cloud IaaS 2018 (168.2, May 2026); both S5000C and S5000C-E entered China Mobile's 2026–2027 PC/server procurement (late September 2026); the desktop D3000 took a 130,000-unit win at a major state-owned bank and the D3000M won 100% of a provincial government unified tender (~60,000 units, September 2026). At its August 2026 12th-anniversary briefing Phytium disclosed its first AI accelerator, the 飞腾A1000, now in mass production, a 'CPU+XPU dual-drive' roadmap, and cumulative R&D spend over ¥6 billion; a June 2026 CCB-Tianjin retrospective said an IPO is imminent ('上市在即') — no CSRC/exchange filing visible as of October 2026.
+ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses Phytium's FTC862 cores) for servers, desktops/laptops and embedded systems, sold mainly into government and state-sector systems. A China Telecom Cloud platform on the S5000C-E scored 168.2 on SPEC Cloud IaaS 2018 (Q2 2026 results, May 2026), reported by 经济参考报 as first in the world. The D3000M laptop CPU (first silicon November 2024, peak clock above 2.9GHz, integrated GPU/NPU/VPU) was named one of ten central-SOE digital technology achievements in 2026. Phytium chips also run departure-control and security systems at Ürümqi Tianshan International Airport (30 million+ passengers a year, launched February 2026). The first AI chip, the A1000, was unveiled in August 2026: 经济参考报 says it is in volume production, CNR says volume production is imminent.
 
 ## Key Facts
 
@@ -30,26 +30,33 @@ ARM-based CPUs across server, desktop, and embedded product lines, used primaril
 | **Category** | State-Backed Design House |
 | **Founded** | 2014 |
 | **Location** | Tianjin, Tianjin Municipality |
-| **Product Focus** | Server, desktop, and embedded CPUs (ARM-based) |
-| **Node Sophistication** | Not disclosed; cumulative CPU sales passed 15 million units by August 2026 (from 10M in early 2025), primarily for government and state-enterprise use |
+| **Product Focus** | Server, desktop and embedded CPUs (ARM-compatible, in-house cores), plus a new XPU/AI accelerator line |
+| **Node Sophistication** | Not disclosed; since 2018 Phytium has designed for domestic (境内) processes: the D2000 desktop CPU (volume from end-2020) and the S5000C server CPU (July 2023) are described as fully domestically manufactured |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Newest source dated 28 Sep 2026 (4 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 5, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-performance server and desktop CPUs (80-core S5000C-E, PCIe 5.0, DDR5) are at the hard end of digital design.
+- **IP ownership 4/5:** Uses the ARM instruction set under licence but designs its own FTC-series cores and SoCs, not licensed Arm cores.
+- **Design completeness 4/5:** More than 20 chips in volume production across three CPU lines, but on domestic processes since 2020 rather than leading-edge nodes.
+- **Market readiness 4/5:** 15 million+ cumulative CPUs sold and repeated large state-sector deployments show volume production, though revenue is undisclosed.
 
 ## Sources
 
-- [FeiTeng (Wikipedia)](https://en.wikipedia.org/wiki/FeiTeng) (28 Sep 2026)
-- [Commerce Adds Seven Chinese Supercomputing Entities to Entity List](https://www.commerce.gov/news/press-releases/2021/04/commerce-adds-seven-chinese-supercomputing-entities-entity-list-their) (08 Apr 2021)
-- [筑牢智慧民航数字底座，飞腾芯护航春运'大考' (Phytium official site)](https://www.phytium.com.cn/homepage/news/940/) (28 Sep 2026)
-- [飞腾公司成立12周年：累计销量超1500万片、首款AI芯片A1000量产 (经济参考报)](https://www.jjckb.cn/20260827/fbcc3bc3b4354491b038fbdda8f88aaa/c.html) (27 Aug 2026)
+- [Addition of Entities to the Entity List, 86 FR 18437 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2021-04-09/pdf/2021-07400.pdf) (09 Apr 2021)
+- [公司简介 (Phytium official site)](https://www.phytium.com.cn/homepage/about_us/)
+- [飞腾信息：'中国芯'筑牢信息安全底座 (经济参考报)](https://www.jjckb.cn/20260827/fbcc3bc3b4354491b038fbdda8f88aaa/c.html) (27 Aug 2026)
+- [十二载'芯长征'突围：飞腾跑出国产算力市场加速度 (央广财经, via 东方财富)](https://finance.eastmoney.com/a/202608223850208834.html) (22 Aug 2026)
+- [国产芯片由'可用'迈向'好用' 飞腾腾锐D3000M走进千行百业 (科技日报)](https://www.stdaily.com/web/gdxw/2026-10/12/content_594301.html) (12 Oct 2026)
+- [Second Quarter 2026 SPEC Cloud IaaS 2018 Results (SPEC)](https://ftp.spec.org/cloud_iaas2018/results/res2026q2)
 
 ---
 

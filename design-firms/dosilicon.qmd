@@ -1,7 +1,7 @@
 ---
 title: "Dosilicon Co., Ltd. · 东芯半导体股份有限公司"
 subtitle: "Fabless"
-description: "A two-story firm: a niche-memory designer riding the 2025-26 shortage to 67.7% gross margin and H1 2026 net profit ¥6.59亿 (vs FY2025 loss) — with an interi…"
+description: "A niche-memory designer riding the 2025-26 shortage, and also a listed proxy for a Chinese consumer GPU."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A two-story firm: a niche-memory designer riding the 2025-26 shortage to 67.7% gross margin and H1 2026 net profit ¥6.59亿 (vs FY2025 loss) — with an interim dividend of ¥6/10 shares plus a bonus issue — and a listed proxy for Lisuan's consumer GPU incubation (¥0.42亿 equity-method loss H1, ~65% of RTX-3060 gaming performance per independent tests). The 7G100 sold through its ¥2,688 JD retail launch from 16 July and became the first Chinese GPU maker to exhibit standalone at ChinaJoy (July–August); Lisuan's next-gen architecture is in design with no tape-out date given, and Dosilicon says it holds no current integration of its own memory on Lisuan's GPUs. If the 7G100 scales, the off-balance-sheet GPU template becomes the model for design houses nurturing advanced logic.
+A niche-memory designer riding the 2025-26 shortage, and also a listed proxy for a Chinese consumer GPU. H1 2026 revenue rose 336.44% to ¥14.97亿 at a 67.66% gross margin, with net profit of ¥6.59亿 against a FY2025 loss of ¥1.95亿. Q3 alone added revenue of ¥17.95亿 (+682%) and net profit of ¥8.30亿. The board proposed an interim cash dividend of ¥6 per 10 shares plus a 4.9-for-10 capitalisation issue. Dosilicon's roughly 35.87% stake in Lisuan cost it a ¥0.42亿 equity-method loss in H1. Lisuan's G100 GPU received Microsoft WHQL certification and went on retail sale through JD on 17 July 2026. Its next-generation GPU is at the architecture design and verification stage. If the G100 sells in volume, a memory company holding a GPU stake off its balance sheet becomes a model for other Chinese design houses backing advanced logic.
 :::
 
 ## What does this firm design?
 
-SLC/MLC NAND, NOR, niche DRAM and MCP/eMMC combos; affiliate's 6nm graphics GPUs.
+SLC NAND, NOR Flash, niche DRAM and MCP combos; Wi-Fi 7 connectivity chips in development; affiliate Lisuan designs 6nm graphics GPUs.
 
 ## Key Facts
 
@@ -31,23 +31,31 @@ SLC/MLC NAND, NOR, niche DRAM and MCP/eMMC combos; affiliate's 6nm graphics GPUs
 | **Founded** | 2014 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Niche small-capacity memory — SLC NAND (domestic leader), NOR, DDR3/LPDDR4x DRAM, MCP combos for phone/module platforms |
-| **Node Sophistication** | 1x-nm-class SLC NAND in volume; affiliate Lisuan's 7G100 GPU on 6nm (taped out early 2025, retail launch ¥2,688 on JD 16 July 2026; 4th globally WHQL-certified Windows GPU vendor) |
+| **Node Sophistication** | 1xnm SLC NAND and 48nm NOR in volume; affiliate Lisuan's G100 GPU (LX 7G100 card) on 6nm, first taped out in 2025, consumer retail card launched on JD at ¥2,688 on 17 July 2026 |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 21 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 3, market readiness 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Domain difficulty 3, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Dosilicon's own products are small-capacity SLC NAND, NOR and niche DRAM; the 6nm GPU belongs to an equity-accounted affiliate, not to Dosilicon.
+- **IP ownership 3/5:** Own memory array and controller designs via Fidelix/Nemostech lineage; no own CPU/GPU IP inside the consolidated group.
+- **Design completeness 4/5:** Repeated full-chip tape-outs across SLC NAND (512Mb to 32Gb, down to 1xnm), NOR and DRAM families.
+- **Market readiness 4/5:** Volume shipments with 9M 2026 revenue of ¥32.92亿 (+475%) and net profit ¥14.89亿.
 
 ## Sources
 
 - [东芯股份2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-23/1225153903.PDF) (23 Apr 2026)
-- [东芯股份半年报：扭亏为盈，毛利率67.66% (财联社)](https://www.cls.cn/detail/2461083) (21 Aug 2026)
+- [东芯股份2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-22/1225493179.PDF) (22 Aug 2026)
+- [东芯股份2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-27/1225626412.PDF) (27 Oct 2026)
+- [东芯股份拟投近7亿元布局存算联融合芯片 上半年营收增逾3倍扭亏为盈 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-08-21/4550888.html) (21 Aug 2026)
+- [砺算LX 7G100消费级显卡零售版今日开售，定价2688元 (IT之家)](https://www.ithome.com/0/978/229.htm) (17 Jul 2026)
 
 ---
 

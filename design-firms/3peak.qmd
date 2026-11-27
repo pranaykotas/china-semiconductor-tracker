@@ -1,7 +1,7 @@
 ---
 title: "3PEAK Inc. · 思瑞浦微电子科技（苏州）股份有限公司"
 subtitle: "Fabless"
-description: "Standard-bearer for high-end analog indigenization — real share in telecom base-station signal chains and now AI-server/optical-module AFEs, the categories…"
+description: "A standard-bearer for high-end analog substitution, with real share in telecom signal chains and a fast-growing position in AI-server and optical-module an…"
 date: last-modified
 format:
   html:
@@ -16,38 +16,43 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Standard-bearer for high-end analog indigenization — real share in telecom base-station signal chains and now AI-server/optical-module AFEs, the categories ADI/TI margin most jealously guard. FY2025 revenue ¥21.42亿 (+75.7%, turnaround to profit) and H1 2026 ¥16.06亿 (+69.2%, net ¥3.08亿 +368.5%) after nine straight quarters of sequential growth. The optical-module line now spans 400G/800G/1.6T AFEs at head module vendors with a second top customer starting to ship and 3.2T/NPO/CPO parts in R&D — on 9 October management judged a rumored FCC rule requiring ≥65% US-origin content for 3.2T modules to have no near-term impact, since those parts aren't shipping yet; the 创芯微 power-management acquisition has effectively completed (its ¥383m consideration convertible bonds redeemed to a ¥100 residual by 8 October).
+A standard-bearer for high-end analog substitution, with real share in telecom signal chains and a fast-growing position in AI-server and optical-module analog front ends. FY2025 revenue was ¥21.42亿 (+75.65%) and the company returned to profit (attributable net ¥1.73亿), helped by the 创芯微 power-management acquisition. 2026 has been stronger: Q3 revenue ¥10.86亿 (+86.8%) and net profit ¥3.03亿 (+401.5%), both company records, taking January–September revenue to ¥26.92亿 (+75.9%) and net profit to ¥6.10亿 (+384.3%). Management attributes the growth to optical modules, automotive and industrial demand.
 :::
 
 ## What does this firm design?
 
-Precision and high-speed analog/mixed-signal ICs for telecom, industrial instrumentation, optical modules, servers and automotive.
+Precision and high-speed analog/mixed-signal ICs (op-amps, ADC/DAC, interface, AFEs) and power management for telecom, optical modules, servers, industrial instrumentation and automotive.
 
 ## Key Facts
 
 | | |
 |---|---|
 | **Category** | Fabless |
-| **Founded** | 2008 |
+| **Founded** | 2012 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | High-performance analog: precision/high-speed signal chain, ADC/DAC, RF PA-control and optical-module/server-power AFEs + power management (via 创芯微 acquisition) |
 | **Node Sophistication** | Nodes undisclosed; headline capabilities: 8GHz-bandwidth op-amps, 250MSPS 8/10-bit ADCs, 64-channel base-station AFE in volume, 1.6T optical-module SiPho AFE sampling, 120V ASIL-D BMS AFE |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 20 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (2 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
-| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** High-speed and precision signal-chain analog plus optical-module AFEs: harder than consumer analog, but below leading-edge CPU/GPU, so 4 rather than 5.
+- **IP ownership 4/5:** Own analog circuit IP built since 2012; core team from ADI-class analog backgrounds; no licensed compute cores.
+- **Design completeness 4/5:** Broad signal-chain and power families taped out and shipping, on mature analog nodes.
+- **Market readiness 4/5:** Volume production with material revenue: ¥21.42亿 FY2025 and ¥26.92亿 in the first nine months of 2026.
 
 ## Sources
 
 - [思瑞浦2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225060234.PDF) (31 Mar 2026)
-- [思瑞浦2026年半年度报告 (上交所披露)](http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-8/2026-08-20/12505957.PDF) (20 Aug 2026)
+- [思瑞浦：Q3净利润同比增长402%环比增长49% 光模块等领域订单与交货规模稳步提升 (财联社)](https://m.cls.cn/detail/2516818) (27 Oct 2026)
 
 ---
 

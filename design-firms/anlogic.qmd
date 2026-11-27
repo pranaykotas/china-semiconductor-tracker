@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Anlogic Infotech · 上海安路信息科技股份有限公司"
 subtitle: "State-Backed Design House"
-description: "The most explicit domestic attempt to reach Xilinx/Altera-scale FPGA density (4M+ LUT chiplet program) — while still small and loss-making (FY2025 revenue …"
+description: "The most explicit domestic attempt to scale FPGA density towards Xilinx/Altera territory, still small and loss-making: FY2025 revenue ¥5.20亿 (-20.2%) and n…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The most explicit domestic attempt to reach Xilinx/Altera-scale FPGA density (4M+ LUT chiplet program) — while still small and loss-making (FY2025 revenue ¥5.20亿, net -¥2.72亿). The turnaround signal is H1 2026: revenue ¥4.32亿 (+93.3%) with the net loss narrowed 47.7% to ¥74.5 million (Q2 alone +104.7% YoY, a fifth straight quarter of sequential growth), on 'multi-fold' data-center sales as FPGAs ride the AI-emulation wave; the ¥12.6亿 placement closed at the full cap in September 2026 to fund exactly that chiplet program.
+The most explicit domestic attempt to scale FPGA density towards Xilinx/Altera territory, still small and loss-making: FY2025 revenue ¥5.20亿 (-20.2%) and net loss ¥2.72亿. The turnaround is now clear. H1 2026 revenue was ¥4.32亿 with a net loss of ¥0.74亿, and Q3 2026 revenue hit a record ¥3.05亿 (+110.5%), taking 9M revenue to ¥7.37亿 (+100.1%), already above all of 2025, with the 9M net loss narrowed 41% to ¥1.12亿. Growth is driven by new-product ramp and data-centre server FPGAs. The ¥12.62亿 private placement, listed in September 2026, funds a 'super-large-scale FPGA on an advanced process platform' project and a planar-process upgrade project, and has roughly doubled net assets to ¥20.86亿.
 :::
 
 ## What does this firm design?
 
-Reconfigurable logic (FPGA/FPSoC) for telecom, industrial, automotive (cockpit/LiDAR) and compute; FPGA design software.
+Reconfigurable logic (FPGA/FPSoC) for telecom, industrial, data-centre, automotive (cockpit, LiDAR, ADAS) and robotics, plus FPGA design software.
 
 ## Key Facts
 
@@ -31,24 +31,30 @@ Reconfigurable logic (FPGA/FPSoC) for telecom, industrial, automotive (cockpit/L
 | **Founded** | 2011 |
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | FPGA/FPSoC (ELF, Eagle, Phoenix/Fenghuang lines) + in-house FPGA EDA toolchain |
-| **Node Sophistication** | 55nm→domestic-28nm FPGA in volume→first advanced-node (FinFET) high-performance FPGA deliveries 2025; ¥1.262bn placement completed September 2026 (at the full cap, ¥25.49/share, 22 investors) funding a >4KK-LUT chiplet FPGA (2.5D multi-die) whose project kicked off June 2026, sampling 2026, volume 2027–28 |
+| **Node Sophistication** | Domestic 28nm FPGAs and 'advanced-process' high-performance FPGAs both in volume delivery in 2025 (2025 annual report); the ¥12.62亿 placement completed in September 2026 (¥25.49/share, 22 placees) funds a 先进工艺平台超大规模FPGA project with a three-year build period |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 11 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** High-density FPGAs on advanced processes with chiplet packaging are among the hardest digital designs.
+- **IP ownership 4/5:** Own FPGA architecture and self-developed full-flow FPGA EDA toolchain; hard processor cores in FPSoCs not disclosed as in-house.
+- **Design completeness 3/5:** Full FPGA families taped out at 55nm and domestic 28nm, plus first advanced-process high-performance parts in volume in 2025; the largest-scale advanced device is still in development.
+- **Market readiness 3/5:** Raised from 2 to 3: volume production with revenue doubling to ¥7.37亿 in 9M 2026, but still loss-making and a small share of the FPGA market.
 
 ## Sources
 
-- [安路科技2025年年度报告 (东方财富转巨潮)](https://pdf.dfcfw.com/pdf/H2_AN202603301820869925_1.pdf) (30 Mar 2026)
-- [安路科技半年报营收翻倍：数据中心FPGA放量 (证券日报)](http://www.zqrb.cn/gscy/gongsi/2026-08-29/A1787924786304.html) (29 Aug 2026)
-- [安路科技2026年度向特定对象发行股票发行情况报告书（募资12.62亿元） (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-09-11/1225558042.PDF) (11 Sep 2026)
+- [安路科技2025年年度报告 (东方财富, mirror of 巨潮资讯 filing)](https://pdf.dfcfw.com/pdf/H2_AN202603301820869925_1.pdf) (30 Mar 2026)
+- [安路科技2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-30/1225645334.PDF) (30 Oct 2026)
+- [安路科技2026年度向特定对象发行A股股票上市公告书 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-09-11/1225558042.PDF) (11 Sep 2026)
+- [立信会计师事务所关于安路科技向特定对象发行股票审核问询函的回复 (上交所)](https://static.sse.com.cn/stock/disclosure/announcement/c/202605/688107_20260526_BO3G.pdf) (26 May 2026)
 
 ---
 

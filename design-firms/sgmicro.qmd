@@ -1,7 +1,7 @@
 ---
 title: "SGMICRO Corp. · 圣邦微电子（北京）股份有限公司"
 subtitle: "Fabless"
-description: "China's closest analogue to TI's broadline model and — by 2025 revenue — the #1 domestic analog supplier and #8 worldwide (1.8% share, Frost & Sullivan): F…"
+description: "Broadline analog designer listed on ChiNext (300661) and, since 26 June 2026, in Hong Kong (3661.HK, offer price HK$85.20)."
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's closest analogue to TI's broadline model and — by 2025 revenue — the #1 domestic analog supplier and #8 worldwide (1.8% share, Frost & Sullivan): FY2025 revenue ¥38.98亿 (+16.5%), H1 2026 ¥25.95亿 (+42.7%) on optical-module/AI-server demand, with net profit ¥4.20亿 (+109.3%) and Q2 revenue ¥14.97亿 a record. The A+H listing (26 June 2026, 3661.HK at HK$85.20; greenshoe fully exercised 23 July, ~HK$5.3bn combined) makes it the consolidation vehicle for Chinese analog — tuck-ins so far are 感睿智能 (magnetic sensing, 67%) and 亿存芯 (EEPROM, 77.5%), with no new deal announced by October; ADI/TI price hikes landing September 2026 give the domestic analog complex pricing cover.
+Broadline analog designer listed on ChiNext (300661) and, since 26 June 2026, in Hong Kong (3661.HK, offer price HK$85.20). It is the closest Chinese counterpart to TI's broadline model, with 7,200+ saleable parts in 38 categories. Frost & Sullivan, cited in its H1 2026 report, ranks it first among domestic Chinese analog IC companies by 2025 revenue. FY2025 revenue was ¥38.98亿 (+16.5%) and net profit ¥5.47亿 (+9.4%). Growth then accelerated sharply: for January–September 2026, revenue was ¥43.04亿 (+53.7%) and net profit ¥7.39亿 (+115.3%), with Q3 revenue of ¥17.09亿 (+74.1%). It is using its larger balance sheet to consolidate the sector. It bought 67.0% of 感睿智能 (March 2025) and 77.5% of 亿存芯 (September 2025). On 26 October 2026 it agreed to pay ¥8.33亿 in cash for 58.29% of 上海申矽凌, which designs temperature/humidity sensors and interface chips. On 23 November it signed a conditional agreement to sell its 25.02% stake in 钰泰半导体 to Awinic for shares and/or cash; the price is not yet set.
 :::
 
 ## What does this firm design?
 
-General-purpose and application-specific analog/mixed-signal ICs across consumer, industrial, automotive and now datacenter power/optical markets.
+General-purpose and application-specific analog/mixed-signal ICs for industrial and energy, automotive, networking and computing, and consumer markets.
 
 ## Key Facts
 
@@ -30,10 +30,10 @@ General-purpose and application-specific analog/mixed-signal ICs across consumer
 | **Category** | Fabless |
 | **Founded** | 2007 |
 | **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | Broadline analog: signal chain (amps, ADC/DAC, interface) + power management (LDO, DC-DC, AMOLED, battery) — 7,200+ SKUs across 38 categories |
-| **Node Sophistication** | Mature specialty analog nodes; high-end parts include 140dB log amps, 24-bit ADCs, 120V monitoring AFE, GaN drivers, automotive 100V buck controllers |
+| **Product Focus** | Broadline analog: signal chain (amplifiers, comparators, ADC/DAC, interface), power management (LDO, DC-DC, AMOLED power, battery management), sensors and EEPROM; 7,200+ saleable parts in 38 categories, including 600+ automotive-grade parts |
+| **Node Sophistication** | Mature specialty analog and mixed-signal processes; nm not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 29 Aug 2026 (2 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
@@ -42,12 +42,20 @@ General-purpose and application-specific analog/mixed-signal ICs across consumer
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 3/5:** Broadline analog on mature nodes is mixed-signal tier work; breadth rather than leading-edge difficulty is its strength.
+- **IP ownership 4/5:** All 7,200+ saleable parts are self-developed per the H1 2026 report; no licensed product cores.
+- **Design completeness 5/5:** Thousands of parts across 38 categories in volume, the broadest catalogue among Chinese analog firms.
+- **Market readiness 5/5:** First among domestic analog firms by 2025 revenue (Frost & Sullivan), with ¥43.04亿 revenue in the first nine months of 2026.
 
 ## Sources
 
-- [圣邦股份2026年半年度报告 (深交所)](https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/ebe4a5fa-a58d-4b69-8d4f-f4b531a51e55.PDF) (29 Aug 2026)
-- [圣邦股份H股港交所上市，市值一度超845亿港元 (腾讯新闻)](https://news.qq.com/rain/a/20260626A088UL00) (26 Jun 2026)
+- [圣邦股份2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225644336.PDF) (30 Oct 2026)
+- [圣邦股份2026年半年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-29/1225531990.PDF) (29 Aug 2026)
+- [圣邦股份2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-28/1225045012.PDF) (28 Mar 2026)
+- [圣邦股份关于现金收购上海申矽凌微电子科技股份有限公司股份的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-26/1225626182.PDF) (26 Oct 2026)
+- [圣邦股份关于签署附条件生效的《发行股份及支付现金购买资产协议》的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-23/1225684628.PDF) (23 Nov 2026)
 
 ---
 

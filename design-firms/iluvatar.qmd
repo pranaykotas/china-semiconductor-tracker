@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Iluvatar CoreX Semiconductor · 上海天数智芯半导体股份有限公司"
 subtitle: "Fabless"
-description: "China's first company to mass-produce a general-purpose training GPU (天垓100, 2021)."
+description: "Among the earliest Chinese firms to mass-produce a general-purpose training GPU (天垓100, 2021), now listed in Hong Kong (9903.HK, IPO 8 January 2026 at HK$1…"
 date: last-modified
 format:
   html:
@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's first company to mass-produce a general-purpose training GPU (天垓100, 2021). It posted a headline H1 2026 profit of ¥1.06亿 on revenue of ¥9.46亿 (+191.6%), but the profit came from about ¥7.56亿 of unrealised fair-value gains on its stake in 盛合晶微 (SJ Semiconductor); excluding that gain the core business lost roughly ¥6.5亿. A margin warning sits inside the growth: blended gross margin collapsed from 50.1% to 17.2% (GPGPU-only margin 43.9%) as low-margin 智铠 inference and a new negative-margin component-resale line mixed in — inference revenue ¥6.54亿 (+651.8%) vs training ¥2.62亿 (+38%). FY2025 revenue ¥10.34亿 (+91.6%). Its 天垓300 (4th-gen architecture, SIMT, >90% attention efficiency claimed) was released at WAIC in July 2026 with a 144-card supernode solution.
+Among the earliest Chinese firms to mass-produce a general-purpose training GPU (天垓100, 2021), now listed in Hong Kong (9903.HK, IPO 8 January 2026 at HK$144.60). FY2025 revenue was ¥10.34亿 (+91.6%). The H1 2026 interim results (28 August) showed revenue of ¥9.457亿 (+191.6%) and a reported profit of ¥1.063亿, but the profit rests on about ¥7.56亿 of unrealised fair-value gains on its 0.27% stake in 盛合晶微 (SJ Semiconductor); without that gain the period would have shown a loss of roughly ¥6.5亿. Gross margin fell from 50.1% to 17.2% as lower-margin 智铠 inference cards (¥6.54亿, +651.8%) overtook 天垓 training (¥2.62亿, +38.0%) and a small component-resale line ran at a gross loss. A July 2026 H-share placing raised about HK$7.07 billion gross. The 天垓300 launched at WAIC in July 2026, with company-claimed efficiency about 10% above Hopper-based systems on long-context and MoE inference (company data, not independently tested).
 :::
 
 ## What does this firm design?
@@ -30,10 +30,10 @@ Cloud training/inference GPGPU chips and cards, edge AI products, AI servers/clu
 | **Category** | Fabless |
 | **Founded** | 2015 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | General GPGPUs: 天垓 training series (100/150, 天垓300 flagship of the new 4th-gen architecture launched at WAIC 19 July 2026), 智铠 inference series, 彤央 edge modules |
-| **Node Sophistication** | Gen2-class ~7/12nm-equivalent (undisclosed); HBM-equipped; domestic-node transition implied by 60%-of-placement supply-chain mandate — specifics not verified |
+| **Product Focus** | General GPGPUs: 天垓 training series (天垓100/150, and 天垓300 new-architecture flagship launched at WAIC on 19 July 2026), 智铠 inference series, 彤央 edge products, AI computing solutions |
+| **Node Sophistication** | Process nodes undisclosed in filings; HBM-equipped training parts; any shift to domestic foundry nodes not verified |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 31 Aug 2026 (4 sources) |
+| **Last Verified** | 26 Nov 2026 (4 sources) |
 
 ### Design Scores
 
@@ -42,14 +42,19 @@ Cloud training/inference GPGPU chips and cards, edge AI products, AI servers/clu
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** General-purpose training and inference GPGPUs with HBM: top of the difficulty scale.
+- **IP ownership 4/5:** Self-developed GPGPU architecture (SIMT) and software stack; no licensed GPU cores reported.
+- **Design completeness 4/5:** Multiple GPGPU generations taped out and shipped (天垓100/150, 智铠), with the new-architecture 天垓300 launched in 2026.
+- **Market readiness 4/5:** Volume production with material revenue (¥9.46亿 in H1 2026) and 380+ customers, but the core business is still loss-making.
 
 ## Sources
 
-- [天数智芯港交所上市 (证券时报)](https://www.stcn.com/article/detail/3578078.html) (08 Jan 2026)
+- [Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802626.pdf) (28 Aug 2026)
 - [天数智芯 2025业绩报告深度解读：推理增长 238.2% (投中网)](https://m.chinaventure.com.cn/news/108-20260331-390736.html) (31 Mar 2026)
-- [企业密集上市，AI迈入“技术+资本”驱动成长期 (科技日报)](https://www.stdaily.com/web/gdxw/2026-01/24/content_465708.html) (24 Jan 2026)
 - [天数智芯扭亏背后：营收增191% 超7亿股权投资浮盈托底利润 (时代财经 via 东方财富)](https://finance.eastmoney.com/a/202608313859600545.html) (31 Aug 2026)
+- [天数智芯发布新一代通用GPU旗舰产品天垓300 (界面新闻)](https://m.jiemian.com/article/14790930.html) (19 Jul 2026)
 
 ---
 

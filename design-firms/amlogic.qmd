@@ -1,7 +1,7 @@
 ---
 title: "Amlogic (Shanghai) Co., Ltd. · 晶晨半导体（上海）股份有限公司"
 subtitle: "Fabless"
-description: "China's most globally embedded video SoC designer — its chips run operator boxes worldwide (Netflix/Google-certified) and, from Q4 2026 batch mass producti…"
+description: "China's most globally embedded video-SoC designer: its chips run operator boxes across China, North America, Europe, Latin America, Asia-Pacific and Africa…"
 date: last-modified
 format:
   html:
@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's most globally embedded video SoC designer — its chips run operator boxes worldwide (Netflix/Google-certified) and, from Q4 2026 batch mass production, Samsung TVs enter volume on its silicon; management says its smart-TV SoC shipments could reach roughly one-third of the global market in FY2026 (vs ~16.8% in 2025). FY2025: ¥67.93亿 revenue (+14.6%), record 174M chips; H1 2026 ¥43.91亿 (+31.9%) with net profit ¥6.11亿 (+23.0%), Q2 a record quarter (¥24.96亿 / ¥4.38亿). The Q3 2026 pre-announcement (8 October) is the sweep's standout datapoint: 9M revenue ¥70.8–71.8亿 (+39.6–41.6%), Q3 revenue ¥26.9–27.9亿 (+54.5–60.2%), Q3 net profit ¥6.49–6.99亿 (+223–248%) — and management's operational estimate that FY2026 revenue will top ¥100亿. An A+H listing is in motion: HKEX A1 refiled 12 April 2026 and CSRC overseas-listing备案 (国合函〔2026〕2027号) received 24 August.
+China's most globally embedded video-SoC designer: its chips run operator boxes across China, North America, Europe, Latin America, Asia-Pacific and Africa, and its TV SoCs are scheduled to enter mass supply for Samsung in Q4 2026. Management expects its smart-TV SoC shipments to reach about one-third of the global market. FY2025 revenue ¥67.93亿 (+14.6%), net profit ¥8.73亿, record 174M chips. H1 2026 revenue ¥43.91亿 (+31.9%), net ¥6.11亿 (+23.0%). Q3 2026 set new records: revenue ¥27.44亿 (+57.6%) and net profit ¥6.83亿 (+239%), giving 9M revenue ¥71.35亿 (+40.7%) and net ¥12.94亿 (+85.4%); management's operational estimate is FY2026 revenue above ¥100亿, though inventory doubled to ¥50.53亿 and 9M operating cash flow was -¥7.71亿. A+H listing: HKEX application refiled 12 April 2026, CSRC filing notice (国合函〔2026〕2027号, dated 24 August) for up to 53.8M H shares, and the HKEX Listing Committee had reviewed the application by 29 October 2026; no listing date found as of 26 November.
 :::
 
 ## What does this firm design?
@@ -30,10 +30,10 @@ China's most globally embedded video SoC designer — its chips run operator box
 | **Category** | Fabless |
 | **Founded** | 2003 |
 | **Location** | Shanghai, Shanghai Municipality |
-| **Product Focus** | Smart set-top-box/TV SoCs (S/T lines), AIoT, smart-vision (C line), Wi-Fi 6 (W line); ~270 global operator customers |
-| **Node Sophistication** | 6nm in mass production — first ARMv9-based 6nm STB SoC (~9M units 2025, 30M targeted 2026); the most advanced consumer-SoC node among the listed design houses |
+| **Product Focus** | Smart set-top-box and smart-TV SoCs (S/T lines), AIoT, smart-vision (C line) and Wi-Fi/Bluetooth (W line); partnerships with nearly 270 operators worldwide |
+| **Node Sophistication** | 6nm in mass production (nearly 9M 6nm chips shipped in 2025; company expects over 30M in 2026); company says it was first to launch a 6nm STB SoC on Armv9 (2024) |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 08 Oct 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (6 sources) |
 
 ### Design Scores
 
@@ -42,13 +42,21 @@ China's most globally embedded video SoC designer — its chips run operator box
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
 | **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
 
+**Why these scores**
 
+- **Domain difficulty 4/5:** Complex multimedia SoCs with video codecs, NPUs and integrated Wi-Fi at 6nm are high-difficulty consumer designs.
+- **IP ownership 4/5:** Over 70% of functional modules self-developed per the annual report, but CPU cores are licensed from Arm.
+- **Design completeness 5/5:** Multiple product families taped out repeatedly, including 6nm parts in volume.
+- **Market readiness 5/5:** 174M chips shipped in 2025 and record quarterly revenue in 2026; global STB SoC leader per company and moving into Samsung TVs.
 
 ## Sources
 
-- [晶晨股份2025年度业绩快报：营收67.93亿 (上海证券报)](https://paper.cnstock.com/html/2026-02/12/content_2180614.htm) (12 Feb 2026)
-- [晶晨2026半年报点评：进入三星电视供应链 (证券之星)](https://wap.stockstar.com/detail/RB2026081900043670) (19 Aug 2026)
+- [晶晨股份2025年年度报告 (东方财富, mirror of 巨潮资讯 filing)](https://pdf.dfcfw.com/pdf/H2_AN202603301820869677_1.pdf) (30 Mar 2026)
+- [晶晨股份2026半年报经营分析：进入三星电视供应链 (证券之星)](https://wap.stockstar.com/detail/RB2026081900043670) (19 Aug 2026)
 - [晶晨股份三季报预告：Q3营收同比增逾54%，全年剑指百亿 (财联社)](https://m.cls.cn/detail/2499667) (08 Oct 2026)
+- [晶晨股份(688099)：电视SoC量价齐升 单季营收与利润再创新高 (光大证券, via 格隆汇)](https://m.gelonghui.com/news/5351831) (12 Nov 2026)
+- [晶晨股份获证监会境外发行上市备案通知书 (凤凰网财经)](https://finance.ifeng.com/c/8x08IixSRUj) (30 Sep 2026)
+- [Amlogic passes HKEX listing hearing (36Kr)](https://eu.36kr.com/en/p/4046378729919368) (29 Oct 2026)
 
 ---
 

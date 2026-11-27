@@ -1,7 +1,7 @@
 ---
-title: "SemiDrive Technology · 南京芯驰半导体科技有限公司"
+title: "SemiDrive Technology · 北京芯驰半导体科技股份有限公司"
 subtitle: "Fabless"
-description: "China's most credible NXP/Renesas challenger — the only domestic firm with cockpit+gateway+ADAS SoC+ASIL-D MCU all in production — now #1 domestic cockpit-…"
+description: "Probably China's most credible domestic challenger to NXP and Renesas in automotive compute."
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/design-semidrive.png"
 ---
 
-**Chinese name:** 南京芯驰半导体科技有限公司 (Xīnchí Kējì)
+**Chinese name:** 北京芯驰半导体科技股份有限公司 (Xīnchí Kējì)
 
 ::: {.callout-tip}
 ## Why This Matters
-China's most credible NXP/Renesas challenger — the only domestic firm with cockpit+gateway+ADAS SoC+ASIL-D MCU all in production — now #1 domestic cockpit-SoC vendor (5th overall, 3.77%, ahead of HiSilicon per GGII 2025), with 12–14M+ units shipped and 2026 'Strategy 2.0' extending automotive safety silicon to robots: at the September 2026 服贸会 forum it detailed the full stack — R1 'cerebrum' SoC (ARMv9.2 + new NPU for on-device MLLM/VLA), D9-Max 'cerebellum' (EtherCAT ±5μs, dev kit shipping) and E3-R joint-control MCUs — claiming to be the only domestic vendor covering brain + small-brain + all motor-control MCU.
+Probably China's most credible domestic challenger to NXP and Renesas in automotive compute. SemiDrive sells cockpit, gateway and ASIL-D control MCU silicon in volume, and its official site says it reaches all of China's top ten OEM groups and seven of the global top ten. Cumulative shipments passed 12 million at the April 2026 Beijing auto show and 14 million by September. At that show it presented a robotics stack, the 'Strategy 2.0' extension of its car-grade safety silicon: an R1 compute 'brain', a D9-Max 'cerebellum' supporting EtherCAT motion control, and E3-R joint-control MCUs. Galbot (银河通用) announced a strategic partnership. The company moved its global headquarters to Beijing E-Town in July 2024 alongside a ¥1bn investment from Beijing municipal and district authorities. It raised about ¥1bn in its 2026 C-series rounds, from Suzhou, Shaanxi and Beijing state funds plus Walden International (华登), but has made no IPO filing.
 :::
 
 ## What does this firm design?
 
-Cockpit/gateway/ADAS automotive SoCs (X9/G9/V9, X10 AI-cockpit at 80 TOPS with BAIC leading adoption), ASIL-D safety MCUs, robotics compute and motion-control chips.
+Cockpit and gateway automotive SoCs (X9/X10/G9), ASIL-D safety MCUs (E3), robotics compute and motion-control chips (R1, D9, E3-R).
 
 ## Key Facts
 
@@ -29,32 +29,39 @@ Cockpit/gateway/ADAS automotive SoCs (X9/G9/V9, X10 AI-cockpit at 80 TOPS with B
 |---|---|
 | **Category** | Fabless |
 | **Founded** | 2018 |
-| **Location** | Nanjing, Jiangsu |
-| **Product Focus** | Automotive compute across the E/E architecture: X9/X10 smart-cockpit SoCs, G9 central gateway (first ChinaSecurity-certified), V9 ADAS SoCs, E3-series ASIL-D MCUs (E3650 on 22nm) |
-| **Node Sophistication** | First 16nm automotive SoC in China; E3650 22nm in volume; X10 AI-cockpit node undisclosed |
+| **Location** | Beijing, Beijing Municipality |
+| **Product Focus** | Automotive compute: X9 smart-cockpit SoCs and X10 AI cockpit (80 TOPS), G9 central gateway, E3-series ASIL-D MCUs (E3650, E3620); robotics R1 'brain' SoC, D9-Max motion controller and E3-R MCUs |
+| **Node Sophistication** | 16nm-class cockpit SoCs; E3650 on 22nm; X10 node undisclosed |
 | **Entity List** | No |
-| **Last Verified** | Newest source dated 21 Sep 2026 (3 sources) |
+| **Last Verified** | 26 Nov 2026 (5 sources) |
 
 ### Design Scores
 
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 5, market readiness 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
 
+**Why these scores**
 
+- **Domain difficulty 5/5:** Automotive SoCs with NPU and ASIL-D lockstep MCUs combine high-performance compute with functional-safety requirements.
+- **IP ownership 4/5:** Claims 400+ self-owned IP items and in-house core IP; CPU cores are Arm-licensed.
+- **Design completeness 4/5:** Multiple full product families (X9, G9, E3) taped out and in volume, but on 16-22nm rather than leading nodes.
+- **Market readiness 4/5:** Over 14 million chips shipped cumulatively and products in volume vehicles at Chinese and foreign OEMs; still private and unprofitable status undisclosed.
 
 ## Sources
 
+- [关于我们 (芯驰科技官网)](https://www.semidrive.com/aboutus)
+- [芯驰科技全球总部落户北京经开区 获10亿元战略投资 (财联社)](https://www.cls.cn/detail/1733196) (14 Jul 2024)
 - [芯驰科技完成约1亿美元C轮融资 (投资界)](https://news.pedaily.cn/202605/563806.shtml) (13 May 2026)
-- [芯驰：智驾座舱舱泊一体出货超1400万片，切入具身智能 (中国经营报)](https://finance.sina.com.cn/jjxw/2026-05-14/doc-inhxvyep3941616.shtml) (14 May 2026)
-- [芯驰科技完成C+、C++轮融资 合计约3亿元 (科创板日报 via 腾讯)](https://news.qq.com/rain/a/20260921A0C7JU00) (21 Sep 2026)
+- [覆盖汽车与具身智能双赛道 多款国产车芯新品亮相北京车展 (中国日报网)](https://cn.chinadaily.com.cn/a/202604/24/WS69eb5de5a310942cc49a95c6.html) (24 Apr 2026)
+- [芯驰科技完成C+和C++轮融资，2026年C轮合计约10亿元 (车东西)](https://chejiahao.m.autohome.com.cn/info/26504636) (21 Sep 2026)
 
 ---
 
 ::: {.callout-note}
 ## Have an update about this firm?
-Spotted something wrong or out of date? [**Suggest a correction for SemiDrive Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20SemiDrive%20Technology&firm-name=SemiDrive%20Technology%20%E5%8D%97%E4%BA%AC%E8%8A%AF%E9%A9%B0%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+Spotted something wrong or out of date? [**Suggest a correction for SemiDrive Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20SemiDrive%20Technology&firm-name=SemiDrive%20Technology%20%E5%8C%97%E4%BA%AC%E8%8A%AF%E9%A9%B0%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
 :::
 
 <a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>
