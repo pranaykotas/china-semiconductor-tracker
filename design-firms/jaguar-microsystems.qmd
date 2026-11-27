@@ -1,0 +1,67 @@
+---
+title: "Jaguar Microsystems (Yunbao Intelligence) · 深圳云豹智能股份有限公司"
+subtitle: "Fabless"
+description: "The leading Chinese merchant DPU maker, and largely a Tencent supply arrangement."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-jaguar-microsystems.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-jaguar-microsystems.png"
+---
+
+**Chinese name:** 深圳云豹智能股份有限公司 (Shēnzhèn Yúnbào Zhìnéng Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+The leading Chinese merchant DPU maker, and largely a Tencent supply arrangement. Co-founder and CEO Xiao Qiyang, a Stanford EE PhD who co-founded RMI and ran Broadcom's Greater China business until 2015, set it up in Shenzhen in August 2020; he and Zhang Xueli are the actual controllers. Tencent is the largest shareholder at about 19.78% (投资界). Other investors include Sequoia China, Shenzhen Capital Group, 五源资本, Temasek, NIO Capital and 中芯聚源; the Shenzhen municipal and Bao'an district guidance funds joined its B round and three Hangzhou state investors (杭州产投, 杭实资管, 萧山资本) came in during 2025. A late-2025 round valued it at over ¥14 billion. It filed for tutoring with the CSRC Shenzhen bureau at the start of 2026, and the SZSE accepted its ChiNext application on 30 June 2026 under the fourth listing standard, seeking ¥3.035 billion; it had completed two rounds of inquiry by late October 2026. Prospectus figures: revenue ¥0.17 million (2023), ¥36.36 million (2024), ¥369.89 million (2025) and ¥939.89 million (H1 2026); net losses of ¥667 million, ¥610 million, ¥1.189 billion and ¥235 million. Tencent took 95.22% of 2025 revenue and 97.86% in H1 2026.
+:::
+
+## What does this firm design?
+
+DPUs: network-attached SoCs that sit in cloud servers and take over networking, storage, virtualisation, security and low-latency RDMA so that CPUs and GPUs do useful work. Yunxiao 1.0 (400Gbps, full-function) is in mass production and Fengchi 2.0 (400Gbps AI DPU) is ramping; Yunxiao 2.0 (800Gbps), Fengchi 2.5 (800Gbps) and Fengchi 3.0 (1.6Tbps) are in development.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2020 |
+| **Location** | Shenzhen, Guangdong |
+| **Product Focus** | Data processing units (DPUs) for cloud data centres: Yunxiao full-function DPU and Fengchi AI DPU series offloading networking, storage, virtualisation, security and RDMA from server CPUs |
+| **Node Sophistication** | 6nm SoC in mass production per 投资界; foundry not disclosed in the sources opened |
+| **Listing Stage** | Application filed |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (4 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** A 400Gbps programmable DPU SoC on 6nm with hardware RDMA, storage and security offload is high-performance networking silicon.
+- **IP ownership 3/5:** Packet-processing and offload engines are its own design, but DPUs of this class typically license CPU cores and high-speed SerDes, and the press reports opened do not say otherwise.
+- **Design completeness 4/5:** Two 400Gbps DPU SoCs (Yunxiao 1.0 and Fengchi 2.0) taped out on 6nm and in or entering mass production, with 800Gbps parts in development.
+- **Market readiness 4/5:** H1 2026 revenue of ¥940 million and more than 130,000 DPU SoCs shipped by end-August 2026 show volume, but 97.86% of H1 revenue came from Tencent and losses continue.
+
+## Sources
+
+- [云豹智能创业板IPO完成两轮问询，募资近六成用于补流和薪资 (凤凰网财经)](https://finance.ifeng.com/c/8xc3kV82e8U) (29 Oct 2026)
+- [腾讯重仓，云豹智能要去IPO了 (投资界)](https://news.pedaily.cn/202607/566155.shtml) (12 Jul 2026)
+- [云豹智能正式启动A股IPO进程，冲刺'国产DPU第一股' (华尔街见闻)](https://wallstreetcn.com/articles/3763615) (19 Jan 2026)
+- [云豹智能冲刺IPO：两年半收入增长超5000倍，腾讯撑起近98%收入 (界面新闻)](https://m.jiemian.com/article/15139426.html)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Jaguar Microsystems (Yunbao Intelligence)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Jaguar%20Microsystems%20%28Yunbao%20Intelligence%29&firm-name=Jaguar%20Microsystems%20%28Yunbao%20Intelligence%29%20%E6%B7%B1%E5%9C%B3%E4%BA%91%E8%B1%B9%E6%99%BA%E8%83%BD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

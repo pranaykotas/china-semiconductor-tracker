@@ -1,0 +1,68 @@
+---
+title: "Nuclei System Technology · 芯来智融半导体科技（上海）股份有限公司"
+subtitle: "EDA & IP Provider"
+description: "China's main independent RISC-V CPU IP vendor, founded in 2018 by Hu Zhenbo (胡振波), formerly of Marvell and Synopsys, who controls about 42.5% of votes as o…"
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-nuclei-system-technology.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-nuclei-system-technology.png"
+---
+
+**Chinese name:** 芯来智融半导体科技（上海）股份有限公司 (Xīnlái Zhìróng Bàndǎotǐ Kējì (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+China's main independent RISC-V CPU IP vendor, founded in 2018 by Hu Zhenbo (胡振波), formerly of Marvell and Synopsys, who controls about 42.5% of votes as of 30 June 2026. Investors include Xiaomi's Changjiang Industry Fund (lead of a 2020 strategic round, 6.12%), Legend Capital (lead of a 2022 round of several hundred million yuan, 5.26%), Lanchi Ventures, the Zhongguancun IC fund, CETC Investment and the Shanghai Sci-Tech Fund, with VeriSilicon and Amlogic also holding stakes. VeriSilicon agreed in August 2025 to buy 97% of it, but the deal was terminated in December 2025. It listed on the NEEQ innovation tier (875127) in August 2026, raising about ¥42 million, and the Shanghai CSRC bureau recorded its tutoring filing (sponsor China Merchants Securities, target Beijing Stock Exchange) on 11 September 2026. Revenue was ¥7,400万 (2024), ¥8,294万 (2025) and ¥3,687万 in H1 2026 (+41.1%), with net losses of ¥7,436万, ¥8,460万 and ¥5,730万; R&D exceeds revenue. Named licensees include GigaDevice, VeriSilicon, Bestechnic, Amlogic and Motorcomm.
+:::
+
+## What does this firm design?
+
+RISC-V processor cores licensed as IP: N/U and NX/UX general-purpose lines, NA cores for automotive safety, NS and NI lines for security and AI, SoC subsystems and development tools. The 1000 series targets the RVA23 profile; a server-class 2000 series and chiplet products are in development with no revenue yet.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | EDA & IP Provider |
+| **Founded** | 2018 |
+| **Location** | Shanghai, Shanghai Municipality |
+| **Product Focus** | Licensable RISC-V CPU IP, from tiny MCU cores (100–300 series) to application-class cores (600/900/1000 series), automotive-safety cores (NA series) and SoC subsystems |
+| **Node Sophistication** | Not applicable as an IP vendor; its cores are taped out by licensees at their chosen nodes, which the company does not disclose |
+| **Listing Stage** | Tutoring filed |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (5 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 3/5:** Most licensed volume is in MCU-class cores; application-class 1000-series cores with RVA23 support and a server 2000 series are newer or still in R&D.
+- **IP ownership 4/5:** Designs its own microarchitectures on the open RISC-V ISA and earns over 92% of revenue from licensing them, so 4; the ISA itself is not its own.
+- **Design completeness 4/5:** A full range of cores from MCU to application class is licensed to listed chipmakers such as GigaDevice and Amlogic, and the NA900 core holds an ISO 26262 ASIL D product certificate (2023).
+- **Market readiness 3/5:** Over 300 licensed customers and projects, but revenue was only ¥8,294万 in 2025 with a net loss of ¥8,460万.
+
+## Sources
+
+- [芯来科技启动北交所上市辅导 (投中网)](https://m.chinaventure.com.cn/news/114-20260915-393257.html) (15 Sep 2026)
+- [半导体设计企业芯来科技启动IPO辅导，九成营收来自RISC-V IP授权 (凤凰网财经)](https://finance.ifeng.com/c/8wN56tbGY9H) (12 Sep 2026)
+- [芯来科技新三板挂牌一个月即启动北交所辅导 (凤凰网财经)](https://finance.ifeng.com/c/8wSvC3rMb2W) (15 Sep 2026)
+- [About Nuclei (company site)](https://www.nucleisys.com/about.php)
+- [Nuclei NA900 ISO 26262 ASIL D product certificate (RISC-V International, company announcement)](https://riscv.org/ecosystem-news/2023/08/nuclei-the-worlds-first-risc-v-cpu-ip-vendor-to-accomplish-iso-26262-asil-d-product-certificate) (28 Aug 2023)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Nuclei System Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Nuclei%20System%20Technology&firm-name=Nuclei%20System%20Technology%20%E8%8A%AF%E6%9D%A5%E6%99%BA%E8%9E%8D%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%A7%91%E6%8A%80%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=EDA%20%26%20IP%20Provider&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

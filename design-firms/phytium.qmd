@@ -32,6 +32,7 @@ ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses P
 | **Location** | Tianjin, Tianjin Municipality |
 | **Product Focus** | Server, desktop and embedded CPUs (ARM-compatible, in-house cores), plus a new XPU/AI accelerator line |
 | **Node Sophistication** | Not disclosed; since 2018 Phytium has designed for domestic (境内) processes: the D2000 desktop CPU (volume from end-2020) and the S5000C server CPU (July 2023) are described as fully domestically manufactured |
+| **Listing Stage** | Unlisted |
 | **Entity List** | Yes — US Commerce BIS |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

@@ -1,0 +1,68 @@
+---
+title: "Sunrise (曦望) · 浙江曦望智能科技股份有限公司"
+subtitle: "Fabless"
+description: "SenseTime's former large-chip unit, set up in 2020 as 上海阵量智能 and spun out at the end of 2024 under SenseTime's '1+X' restructuring; SenseTime remains its l…"
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-sunrise-gpu.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-sunrise-gpu.png"
+---
+
+**Chinese name:** 浙江曦望智能科技股份有限公司 (Zhèjiāng Xīwàng Zhìnéng Kējì Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+SenseTime's former large-chip unit, set up in 2020 as 上海阵量智能 and spun out at the end of 2024 under SenseTime's '1+X' restructuring; SenseTime remains its largest shareholder at 12.43% (Tianyancha, via 21世纪经济报道). Chairman Xu Bing (徐冰), a SenseTime co-founder, left SenseTime's board in 2025; co-CEOs are Wang Yong (王勇, ex-AMD GPU chief architect and Kunlunxin) and Wang Zhan (王湛, ex-Baidu senior vice-president). Funding has been unusually fast: close to ¥3 billion in its first year of independence, from SANY's 华胥基金, 4Paradigm, IDG and CICC Capital, among others, with state-owned 诚通混改基金, 杭州金投 and 杭州高新金投 (投资界, 23 January 2026); over ¥1 billion in April 2026 led by Hangzhou Capital (杭州资本) at a valuation above ¥10 billion (中国证券报); and about ¥2 billion in late August 2026 at a post-money valuation of about ¥20 billion, with PICC Equity, CCB Equity and CP Group (科创板日报). Cumulative funding is close to ¥6 billion. Its 2024 predecessor lost ¥190 million. It has about 400 staff and no disclosed revenue or IPO filing. Its former parent SenseTime is on the US Entity List; Sunrise itself is not named in any Federal Register notice.
+:::
+
+## What does this firm design?
+
+GPUs built only for AI inference. S1 targets computer-vision workloads; S2 serves large-model inference in volume. S3 uses LPDDR6 instead of HBM, supports FP4, PCIe Gen6 and clusters of up to 256 chips, and claims about 5x S2's inference performance. S4 and S5 are on the roadmap.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2020 |
+| **Location** | Hangzhou, Zhejiang |
+| **Product Focus** | Inference-only GPGPUs for AI: 启望 S1 (vision inference), S2 (large-model inference) and S3 (LPDDR6-based large-model inference, launched January 2026), plus accelerator cards and servers |
+| **Node Sophistication** | Process nodes and foundry not disclosed by the company; media reports of 7nm for S2 could not be confirmed in a strong source |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (5 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Data-centre AI inference GPUs are top-tier work, but S3 deliberately drops training features and HBM for LPDDR6.
+- **IP ownership 4/5:** Developed in-house since 2020 by a team led by an ex-AMD GPU chief architect; third-party IP content is undisclosed.
+- **Design completeness 4/5:** Three chip generations taped out (S1, S2, S3), with S1 and S2 in volume; S3 volume delivery was the stated use of 2026 funding.
+- **Market readiness 3/5:** Over 10,000 inference chips delivered in 2025 (company figure) to finance and industrial customers, but revenue is undisclosed and the firm is loss-making.
+
+## Sources
+
+- [商汤分拆的GPU公司曦望再融20亿元 四个月估值接近翻倍至200亿元 (科创板日报, via 东方财富)](https://finance.eastmoney.com/a/202608283858780525.html) (28 Aug 2026)
+- [杭州芯片黑马 飙上200亿 (21世纪经济报道, via 东方财富)](https://finance.eastmoney.com/a/202609043864678894.html) (04 Sep 2026)
+- [曦望完成超10亿元新一轮融资 (中国证券报)](https://www.cs.com.cn/ssgs/07/2026/04/21/detail_2026042110005458.html) (21 Apr 2026)
+- [曦望一年内完成近30亿元战略融资 (投资界)](https://news.pedaily.cn/202601/560331.shtml) (23 Jan 2026)
+- [曦望发布推理GPU启望S3 (量子位)](https://www.qbitai.com/2026/01/373113.html) (27 Jan 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Sunrise (曦望)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Sunrise%20%28%E6%9B%A6%E6%9C%9B%29&firm-name=Sunrise%20%28%E6%9B%A6%E6%9C%9B%29%20%E6%B5%99%E6%B1%9F%E6%9B%A6%E6%9C%9B%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

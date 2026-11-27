@@ -9,6 +9,7 @@ design_firms:
     name_zh: "海思技术有限公司"
     name_pinyin: "Hǎisī Jìshù Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Unlisted"
     founded: 2004
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.543, lon: 114.058}
     product_focus: "Smartphone SoCs (Kirin), server/PC CPUs (Kunpeng), AI accelerators (Ascend), modem/baseband (Balong)"
@@ -54,6 +55,7 @@ design_firms:
     name_zh: "紫光展锐（上海）科技股份有限公司"
     name_pinyin: "Zǐguāng Zhǎnruì (Shànghǎi) Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Tutoring filed"
     founded: 2001
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.2304, lon: 121.4737}
     product_focus: "Mobile communication chipsets (mid-range and entry-level), IoT chipsets, automotive chipsets"
@@ -96,6 +98,7 @@ design_firms:
     name_zh: "龙芯中科技术股份有限公司"
     name_pinyin: "Lóngxīn Zhōngkē Jìshù Gǔfèn Yǒuxiàn Gōngsī"
     category: "State-Backed Design House"
+    listing_stage: "Listed"
     founded: 2008
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.984, lon: 116.317}
     product_focus: "General-purpose CPUs for government, industrial, and (increasingly) consumer use"
@@ -140,6 +143,7 @@ design_firms:
     name_zh: "中科寒武纪科技股份有限公司"
     name_pinyin: "Zhōngkē Hánwǔjì Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2016
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
     product_focus: "AI accelerator chips for cloud training/inference and edge devices"
@@ -181,6 +185,7 @@ design_firms:
     name_zh: "上海壁仞科技股份有限公司"
     name_pinyin: "Shànghǎi Bìrèn Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2019
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.03, lon: 121.38}
     product_focus: "General-purpose GPUs for AI training and inference (BR100 series)"
@@ -222,6 +227,7 @@ design_firms:
     name_zh: "摩尔线程智能科技（北京）股份有限公司"
     name_pinyin: "Mó'ěr Xiànchéng Zhìnéng Kējì (Běijīng) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2020
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.92, lon: 116.46}
     product_focus: "Consumer and data-center GPUs"
@@ -263,6 +269,7 @@ design_firms:
     name_zh: "上海燧原科技股份有限公司"
     name_pinyin: "Shànghǎi Suìyuán Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2018
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.18, lon: 121.56}
     product_focus: "AI training and inference accelerators (GCU — general-purpose compute units)"
@@ -298,6 +305,7 @@ design_firms:
     name_zh: "北京地平线机器人技术研发有限公司"
     name_pinyin: "Běijīng Dìpíngxiàn Jīqìrén Jìshù Yánfā Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2015
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.95, lon: 116.35}
     product_focus: "Automotive-grade AI processors for intelligent driving and ADAS"
@@ -333,6 +341,7 @@ design_firms:
     name_zh: "黑芝麻智能国际控股有限公司"
     name_pinyin: "Hēizhīma Zhìnéng Kējì Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2016
     location: {city: "Wuhan", province: "Hubei", lat: 30.58, lon: 114.35}
     product_focus: "Automotive AI computing chips for self-driving and ADAS"
@@ -374,6 +383,7 @@ design_firms:
     name_zh: "飞腾信息技术有限公司"
     name_pinyin: "Fēiténg Xìnxī Jìshù Yǒuxiàn Gōngsī"
     category: "State-Backed Design House"
+    listing_stage: "Unlisted"
     founded: 2014
     location: {city: "Tianjin", province: "Tianjin Municipality", lat: 39.10, lon: 117.15}
     product_focus: "Server, desktop and embedded CPUs (ARM-compatible, in-house cores), plus a new XPU/AI accelerator line"
@@ -416,6 +426,7 @@ design_firms:
     name_zh: "兆易创新科技集团股份有限公司"
     name_pinyin: "Zhàoyì Chuàngxīn Kējì Jítuán Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2005
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.07, lon: 116.23}
     product_focus: "NOR and SLC NAND flash, niche DRAM, microcontrollers (MCUs), sensors and analog chips"
@@ -460,6 +471,7 @@ design_firms:
     name_zh: "瑞芯微电子股份有限公司"
     name_pinyin: "Ruìxīnwēi Diànzǐ Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2001
     location: {city: "Fuzhou", province: "Fujian", lat: 26.11, lon: 119.27}
     product_focus: "AIoT application processor SoCs and AI co-processors for tablets, set-top boxes, vision, automotive, industrial and robotics devices"
@@ -501,6 +513,7 @@ design_firms:
     name_zh: "珠海全志科技股份有限公司"
     name_pinyin: "Zhūhǎi Quánzhì Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2007
     location: {city: "Zhuhai", province: "Guangdong", lat: 22.37, lon: 113.58}
     product_focus: "Smart application processor SoCs, high-performance analog (power management) and wireless connectivity chips for AIoT, automotive, industrial and tablet devices"
@@ -536,6 +549,7 @@ design_firms:
     name_zh: "澜起科技股份有限公司"
     name_pinyin: "Lánqǐ Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2004
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.17, lon: 121.44}
     product_focus: "Memory interface chips (DDR5 RCD/DB, MRCD/MDB, CKD), PCIe/CXL retimers, CXL memory expansion controllers (MXC), clock chips and Jintide server CPUs"
@@ -577,6 +591,7 @@ design_firms:
     name_zh: "豪威集成电路（集团）股份有限公司"
     name_pinyin: "Háowēi Jíchéng Diànlù (Jítuán) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2007
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.18, lon: 121.60}
     product_focus: "CMOS image sensors, analog and display solutions"
@@ -615,6 +630,7 @@ design_firms:
     name_zh: "深圳市汇顶科技股份有限公司"
     name_pinyin: "Shēnzhèn Shì Huìdǐng Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2002
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.57, lon: 114.04}
     product_focus: "Fingerprint (ultrasonic, optical in-display, capacitive), touch and display-driver, audio, security and Bluetooth LE chips"
@@ -652,6 +668,7 @@ design_firms:
     name_zh: "芯原微电子（上海）股份有限公司"
     name_pinyin: "Xīnyuán Wēidiànzǐ (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī"
     category: "EDA & IP Provider"
+    listing_stage: "Listed"
     founded: 2001
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.58}
     product_focus: "Semiconductor IP licensing and one-stop chip customization (ASIC/SoC design services)"
@@ -690,6 +707,7 @@ design_firms:
     name_zh: "北京华大九天科技股份有限公司"
     name_pinyin: "Běijīng Huádà Jiǔtiān Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "EDA & IP Provider"
+    listing_stage: "Listed"
     founded: 2009
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.995, lon: 116.48}
     product_focus: "Electronic design automation (EDA) software"
@@ -734,6 +752,7 @@ design_firms:
     name_zh: "上海概伦电子股份有限公司"
     name_pinyin: "Gàilún Diànzǐ"
     category: "EDA & IP Provider"
+    listing_stage: "Listed"
     founded: 2010
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.185, lon: 121.615}
     product_focus: "EDA for device-level design and characterization (SPICE modeling, TCAD, memory/compound-semiconductor flows) plus test/verification systems; since 2026, a large semiconductor-IP portfolio via the 锐成芯微 acquisition"
@@ -775,6 +794,7 @@ design_firms:
     name_zh: "思特威（上海）电子科技股份有限公司"
     name_pinyin: "Sītèwēi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2017
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.16, lon: 121.40}
     product_focus: "CMOS image sensors for security/AIoT, smartphone, automotive and machine vision"
@@ -813,6 +833,7 @@ design_firms:
     name_zh: "格科微有限公司"
     name_pinyin: "Gékēwēi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2003
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.60}
     product_focus: "High-volume CMOS image sensors (VGA–50MP) and display driver ICs"
@@ -854,6 +875,7 @@ design_firms:
     name_zh: "江苏卓胜微电子股份有限公司"
     name_pinyin: "Zhuóshèngwēi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2012
     location: {city: "Wuxi", province: "Jiangsu", lat: 31.52, lon: 120.18}
     product_focus: "Smartphone RF front-end: switches, LNAs, DiFEM/L-DiFEM modules, SAW/MAX-SAW filters, L-PAMiD, WiFi/BLE, satellite NTN front-ends"
@@ -895,6 +917,7 @@ design_firms:
     name_zh: "圣邦微电子（北京）股份有限公司"
     name_pinyin: "Shèngbāng"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2007
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.93, lon: 116.32}
     product_focus: "Broadline analog: signal chain (amplifiers, comparators, ADC/DAC, interface), power management (LDO, DC-DC, AMOLED power, battery management), sensors and EEPROM; 7,200+ saleable parts in 38 categories, including 600+ automotive-grade parts"
@@ -936,6 +959,7 @@ design_firms:
     name_zh: "上海南芯半导体科技股份有限公司"
     name_pinyin: "Nánxīn"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2015
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
     product_focus: "Wired/wireless charging and power management: charge pumps, switch charging, AC-DC adapters, BMS, automotive PMIC, power MCUs"
@@ -971,6 +995,7 @@ design_firms:
     name_zh: "苏州纳芯微电子股份有限公司"
     name_pinyin: "Nàxīnwēi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2013
     location: {city: "Suzhou", province: "Jiangsu", lat: 31.31, lon: 120.68}
     product_focus: "Automotive and industrial analog: sensor signal-chain ASICs, magnetic/pressure sensors, digital isolators, gate drivers, LED/motor drivers"
@@ -1009,6 +1034,7 @@ design_firms:
     name_zh: "上海艾为电子技术股份有限公司"
     name_pinyin: "Àiwéi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2008
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.15, lon: 121.38}
     product_focus: "Smartphone/IOE analog portfolio — audio amps, haptics, PMIC (charge pump/backlight/AMOLED), RF switches/LNA, LED/motor drivers"
@@ -1044,6 +1070,7 @@ design_firms:
     name_zh: "思瑞浦微电子科技（苏州）股份有限公司"
     name_pinyin: "Sīruìpǔ"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2012
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.60}
     product_focus: "High-performance analog: precision/high-speed signal chain, ADC/DAC, RF PA-control and optical-module/server-power AFEs + power management (via 创芯微 acquisition)"
@@ -1076,6 +1103,7 @@ design_firms:
     name_zh: "海光信息技术股份有限公司"
     name_pinyin: "Hǎiguāng Xìnxī"
     category: "State-Backed Design House"
+    listing_stage: "Listed"
     founded: 2014
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.05, lon: 116.29}
     product_focus: "x86-licensed server/desktop CPUs (C86 3000/5000/7000) + DCU GPGPUs (8000 series, DeepSeek-compatible DTK stack)"
@@ -1120,6 +1148,7 @@ design_firms:
     name_zh: "沐曦集成电路（上海）股份有限公司"
     name_pinyin: "Mùxī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2020
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.59}
     product_focus: "Full-stack GPGPU: 曦云C training/inference (C500/C600, C700 in dev), 曦思N inference, 曦索X scientific compute, 曦彩G graphics"
@@ -1161,6 +1190,7 @@ design_firms:
     name_zh: "上海天数智芯半导体股份有限公司"
     name_pinyin: "Tiānshù Zhìxīn"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2015
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.50}
     product_focus: "General GPGPUs: 天垓 training series (天垓100/150, and 天垓300 new-architecture flagship launched at WAIC on 19 July 2026), 智铠 inference series, 彤央 edge products, AI computing solutions"
@@ -1199,6 +1229,7 @@ design_firms:
     name_zh: "昆仑芯（北京）科技股份有限公司"
     name_pinyin: "Kūnlún Xīn"
     category: "Fabless"
+    listing_stage: "Application filed"
     founded: 2011
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
     product_focus: "AI accelerators: Kunlun 1/2 (2018/2021), P800 third-gen general AI chip (FP16 345 TFLOPS), M100 inference chip (launched 2026), M300 train-and-infer chip due 2027"
@@ -1243,6 +1274,7 @@ design_firms:
     name_zh: "上海兆芯集成电路股份有限公司"
     name_pinyin: "Zhàoxīn"
     category: "State-Backed Design House"
+    listing_stage: "Application filed"
     founded: 2013
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.11, lon: 121.59}
     product_focus: "x86-compatible CPUs: 开先 KX desktop/embedded (KX-7000, up to 8 cores/3.7GHz, chiplet), 开胜 KH servers (KH-50000, up to 96 cores per chip, 384 cores in four-socket systems, 12-channel DDR5)"
@@ -1281,6 +1313,7 @@ design_firms:
     name_zh: "长沙景嘉微电子股份有限公司"
     name_pinyin: "Jǐngjiāwēi"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2006
     location: {city: "Changsha", province: "Hunan", lat: 28.20, lon: 112.98}
     product_focus: "Military/avionics graphics processors (JM5400, JM7, JM9), JM11 GPUs for cloud desktop and GIS, 景宏 AI modules/servers; CH37 edge-AI SoC (64 TOPS INT8) via controlled subsidiary 无锡诚恒微电子"
@@ -1319,6 +1352,7 @@ design_firms:
     name_zh: "芯动科技"
     name_pinyin: "Xīndòng Kējì"
     category: "Fabless"
+    listing_stage: "Unlisted"
     founded: 2006
     location: {city: "Wuhan", province: "Hubei", lat: 30.51, lon: 114.42}
     product_focus: "High-speed interface IP (PCIe 3/4/5/6+CXL3.0, GDDR7, HBM3E/4 PHY, LPDDR6, 224G SerDes, UCIe, full UALink suite), 风华 Fenghua GPUs, custom ASIC/chiplet services"
@@ -1356,6 +1390,7 @@ design_firms:
     name_zh: "上海复旦微电子集团股份有限公司"
     name_pinyin: "Fùdàn Wēidiàn"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 1998
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.50}
     product_focus: "FPGA family (million-gate 28nm mainstream, billion-gate FinFET, RF-FPGA, PSoC, FPAI), security/ID chips, EEPROM/NOR/SLC NAND, metering MCUs; test via 华岭股份"
@@ -1394,6 +1429,7 @@ design_firms:
     name_zh: "上海安路信息科技股份有限公司"
     name_pinyin: "Ānlù Kējì"
     category: "State-Backed Design House"
+    listing_stage: "Listed"
     founded: 2011
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.40}
     product_focus: "FPGA/FPSoC (ELF, Eagle, Phoenix/Fenghuang lines) + in-house FPGA EDA toolchain"
@@ -1432,6 +1468,7 @@ design_firms:
     name_zh: "深圳市紫光同创电子股份有限公司"
     name_pinyin: "Zǐguāng Tóngchuàng"
     category: "Fabless"
+    listing_stage: "Tutoring filed"
     founded: 2013
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.54, lon: 113.95}
     product_focus: "FPGA and SoPC: Logos/Titan/Kosmo lines, the FinFET Titan-3 (PG3T1300/PG3T1500) high-end family launched July 2026, PG2K100 heterogeneous SoPC, plus in-house EDA; telecom, industrial, data-centre acceleration"
@@ -1467,6 +1504,7 @@ design_firms:
     name_zh: "紫光国芯微电子股份有限公司"
     name_pinyin: "Zǐguāng Guówēi"
     category: "State-Backed Design House"
+    listing_stage: "Listed"
     founded: 2001
     location: {city: "Tangshan", province: "Hebei", lat: 39.887, lon: 117.738}
     product_focus: "Specialty (military/aerospace-grade) ICs: 800+ shelf parts across processors, programmable devices, memory, interfaces, analogue and AI vision, including aerospace FPGAs; smart-security chips (SIM/eSIM, bank-card, automotive security, MCUs); quartz frequency devices"
@@ -1510,6 +1548,7 @@ design_firms:
     name_zh: "乐鑫信息科技（上海）股份有限公司"
     name_pinyin: "Yuèxīn Kējì"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2008
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.23, lon: 121.47}
     product_focus: "Wi-Fi/Bluetooth/802.15.4 connectivity SoCs: ESP32 C, H, S, P and E series, from entry RISC-V MCUs to dual-band Wi-Fi 6 (ESP32-C5), tri-band Wi-Fi 6E co-processor (ESP32-E22) and the dual-core RISC-V ESP32-S31"
@@ -1550,6 +1589,7 @@ design_firms:
     name_zh: "晶晨半导体（上海）股份有限公司"
     name_pinyin: "Jīngchén Bàndǎotǐ"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2003
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.53}
     product_focus: "Smart set-top-box and smart-TV SoCs (S/T lines), AIoT, smart-vision (C line) and Wi-Fi/Bluetooth (W line); partnerships with nearly 270 operators worldwide"
@@ -1594,6 +1634,7 @@ design_firms:
     name_zh: "北京君正集成电路股份有限公司"
     name_pinyin: "Běijīng Jūnzhèng"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2005
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.05, lon: 116.30}
     product_focus: "Automotive/industrial memory via ISSI (storage line ¥29.11亿, 61.4% of 2025 revenue: SRAM, niche DRAM, NOR Flash), MIPS/RISC-V AIoT and video SoCs (compute ¥12.93亿), analog and interconnect chips (LED drivers, LIN/CAN; ¥5.06亿)"
@@ -1632,6 +1673,7 @@ design_firms:
     name_zh: "普冉半导体（上海）股份有限公司"
     name_pinyin: "Pǔrǎn"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2016
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.199, lon: 121.604}
     product_focus: "NOR Flash (global #5 by 2024 sales per Web-Feet Research; cumulative shipments over 5.5bn units), EEPROM (global #6; major camera-module supplier), MCUs, VCM/OIS drivers; SLC NAND/eMMC/MCP via SkyHigh Memory (SHM)"
@@ -1676,6 +1718,7 @@ design_firms:
     name_zh: "东芯半导体股份有限公司"
     name_pinyin: "Dōngxīn Gǔfèn"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2014
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.16, lon: 121.32}
     product_focus: "Niche small-capacity memory — SLC NAND (domestic leader), NOR, DDR3/LPDDR4x DRAM, MCP combos for phone/module platforms"
@@ -1717,6 +1760,7 @@ design_firms:
     name_zh: "北京芯驰半导体科技股份有限公司"
     name_pinyin: "Xīnchí Kējì"
     category: "Fabless"
+    listing_stage: "Unlisted"
     founded: 2018
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.795, lon: 116.506}
     product_focus: "Automotive compute: X9 smart-cockpit SoCs and X10 AI cockpit (80 TOPS), G9 central gateway, E3-series ASIL-D MCUs (E3650, E3620); robotics R1 'brain' SoC, D9-Max motion controller and E3-R MCUs"
@@ -1757,6 +1801,7 @@ design_firms:
     name_zh: "国民技术股份有限公司"
     name_pinyin: "Guómín Jìshù"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2000
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.57, lon: 113.95}
     product_focus: "General-purpose and secure MCUs (N32 line, Arm Cortex-M4/M7 based), trusted-computing and security chips, BMS chips, RF chips; graphite anode materials arm"
@@ -1792,6 +1837,7 @@ design_firms:
     name_zh: "芯海科技（深圳）股份有限公司"
     name_pinyin: "Xīnhǎi Kējī"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 2003
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.52, lon: 113.94}
     product_focus: "Precision ADC/AFE + MCU platform: health-sensing SoCs (BIA/PPG), force-touch HMI SoCs, PC embedded controllers (EC/SuperIO/PD, Thunderbolt), BMS, HarmonyOS ecosystem chips"
@@ -1827,6 +1873,7 @@ design_firms:
     name_zh: "小华半导体有限公司"
     name_pinyin: "Xiǎohuá Bàndǎotǐ"
     category: "State-Backed Design House"
+    listing_stage: "Unlisted"
     founded: 2021
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
     product_focus: "HC32-family 32-bit MCUs across four lines: general control, motor control, automotive electronics, ultra-low-power; XC-series automotive MCUs"
@@ -1861,6 +1908,7 @@ design_firms:
     name_zh: "中颖电子股份有限公司"
     name_pinyin: "Zhōngyǐng Diànzǐ"
     category: "Fabless"
+    listing_stage: "Listed"
     founded: 1994
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.222, lon: 121.362}
     product_focus: "Industrial-grade MCUs for home appliances and industrial control (near 60% of revenue), lithium-battery management ICs (around 30%), AMOLED display drivers, early automotive MCUs"
@@ -1896,3 +1944,592 @@ design_firms:
       - url: "https://www.jiemian.com/article/12896832.html"
         title: "中颖电子控制权变更：致能工电入主，公司将无实际控制人 (界面新闻)"
         date: "2025-06-12"
+
+  - id: starfive
+    name_en: "StarFive Technology"
+    name_zh: "上海赛昉科技有限公司"
+    name_pinyin: "Shànghǎi Sàifǎng Kējì Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2018
+    location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
+    product_focus: "RISC-V CPU IP (Dubhe series) and RISC-V SoCs: the JH7110 multimedia processor, the JH-B100 server baseboard management controller (BMC), the Lion Rock (狮子山芯) data-centre management chip and smart-meter chips"
+    design_scope: "Own RISC-V CPU cores (Dubhe) and on-chip interconnect licensed as IP and used in its own SoCs; its best-known shipping SoC, the JH7110, uses licensed SiFive U74 cores and an Imagination GPU"
+    node_sophistication: "JH7110 on TSMC 28nm; the JH8100 PC-class chip was announced in 2022 for 12nm with tape-out planned for Q2 2023, and no volume shipment has been reported; nodes for JH-B100 and Lion Rock not disclosed"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 3, design_completeness: 3, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Application-class RISC-V CPU cores and server management SoCs are demanding CPU work, though BMCs and meter chips are not leading-edge compute."
+      ip_ownership: "Owns its Dubhe RISC-V cores and JH-B100 uses a self-developed core, but the JH7110 that built its developer base runs licensed SiFive U74 cores and an Imagination GPU."
+      design_completeness: "Several full-chip tape-outs (JH7100, JH7110 at 28nm, JH-B100, Lion Rock), but the 12nm PC-class JH8100 has not been shown in volume."
+      market_readiness: "JH7110 boards sell to developers, its meter chip has shipped over 6 million units (界面) and JH-B100 entered mass production in November 2026, but revenue is undisclosed."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "Incorporated in the Shanghai free-trade zone on 24 August 2018 and majority-owned through StarFive (Hong Kong) Limited, StarFive began as the China arm of US RISC-V firm SiFive before taking its own brand. Disclosed rounds, all of undisclosed size, are: an A round in October 2019 (MiraclePlus, 成为资本); an A+ in August 2021 that included 国科投资, the state-backed China Internet Investment Fund (中国互联网投资基金), China Mobile, CICC Capital and Shunde 科创集团; a strategic investment from Baidu in March 2023; and a February–March 2025 investment from the government-owned Hong Kong Investment Corporation (港投公司), per 36氪. Cumulative funding was reported at over ¥1 billion. It has since shifted weight to Hong Kong: in November 2025 it launched the Lion Rock data-centre management chip, backed by HKIC and Peter Lee Ka-kit's family office, with server maker xFusion (超聚变) as first customer, and CEO Xu Tao (徐滔) said it was in pilot production. On 17 November 2026 it said the JH-B100 RISC-V BMC was in mass production and delivered to customers after qualification at several server makers and internet firms (人民财讯). No revenue figures are public."
+      what_it_designs: "Licensable RISC-V CPU cores (Dubhe-70/80/90 and a server-class Dubhe-100), plus its own SoCs: the quad-core JH7110 for single-board computers and embedded Linux, the JH-B100 server BMC with national-cryptography (SM2/3/4) support and OpenBMC software, the Lion Rock data-centre management chip and chips for Hong Kong smart gas meters."
+    sources:
+      - url: "https://pitchhub.36kr.com/project/1679760891663113"
+        title: "赛昉科技 company profile: registration, shareholders and financing rounds (36氪)"
+      - url: "https://m.jiemian.com/article/13678715.html"
+        title: "赛昉科技在港发布狮子山芯 (界面新闻)"
+        date: "2025-11-25"
+      - url: "https://wap.stockstar.com/detail/KX2026111700017824"
+        title: "赛昉科技：昉·惊鸿-B100已实现量产并交付客户 (人民财讯 via 证券之星)"
+        date: "2026-11-17"
+      - url: "https://www.ithome.com/0/960/923.htm"
+        title: "赛昉科技在COMPUTEX 2026展出RISC-V服务器BMC芯片JH-B100 (IT之家)"
+        date: "2026-06-06"
+      - url: "https://riscv.org/blog/starfive-announced-2-high-performance-risc-v-products-jh7110-soc-and-visionfive-2-sbc-starfive/"
+        title: "StarFive Announced 2 High-Performance RISC-V Products: JH7110 SoC and VisionFive 2 SBC (RISC-V International, company announcement)"
+        date: "2022-08-29"
+      - url: "https://i.ifeng.com/c/8LMbHEgyVVQ"
+        title: "赛昉科技发布惊鸿8100 (芯智讯, reprinted on 凤凰网)"
+        date: "2022-11-30"
+      - url: "https://www.cnx-software.com/2022/08/29/starfive-jh7110-risc-v-processor-specifications/"
+        title: "StarFive JH7110 RISC-V processor specifications released (CNX Software)"
+        date: "2022-08-29"
+
+  - id: spacemit
+    name_en: "SpacemiT"
+    name_zh: "进迭时空（杭州）科技有限公司"
+    name_pinyin: "Jìndié Shíkōng (Hángzhōu) Kējì Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2021
+    location: {city: "Hangzhou", province: "Zhejiang", lat: 30.29, lon: 120.01}
+    product_focus: "RISC-V 'AI CPU' SoCs for edge devices, AI PCs and robots (K1, K3), with cloud inference and server CPUs in development"
+    design_scope: "Self-developed RISC-V CPU cores (X60, X100), a RISC-V-based AI core (A100), NoC interconnect, full SoCs and system software"
+    node_sophistication: "Process nodes for K1 and K3 not disclosed by the company; press coverage puts the X100 core and the planned V100 server CPU on a 12nm-class process; foundry undisclosed"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Out-of-order application-class RISC-V cores and SoCs with integrated AI compute are high-performance CPU work, though not yet at server scale."
+      ip_ownership: "Claims in-house CPU cores across three generations, its own AI core and NoC; the provenance of third-party blocks (GPU, interfaces) is not disclosed."
+      design_completeness: "Two full SoC generations taped out and shipping (K1, then K3 in 2026); the cloud and server chips are still on the roadmap."
+      market_readiness: "K1 has shipped about 150,000 units and K3 began volume delivery on 30 April 2026, but revenue was only about ¥20–30 million in its third year (36氪)."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "One of the better-funded Chinese RISC-V start-ups aiming above microcontrollers. It was incorporated in Yuhang, Hangzhou on 3 November 2021 by 陈志坚 (a Zhejiang University PhD working on domestic processors since 2006) and 孙彦邦, with core staff from Alibaba's T-Head, Huawei HiSilicon and Allwinner; headcount was over 280 in January 2026. Rounds: Pre-A and Pre-A+ in September and October 2022; an A round of several hundred million yuan in August 2023 led by Lenovo Capital and Legend Capital, with Beijing's state-owned 国管顺禧 fund; an A+ in December 2024 with Yuhang district funds; and a B round announced on 15 January 2026, reported as several hundred million yuan by 36氪 and over ¥600 million in 36氪's financing database, with the state-backed China Internet Investment Fund, ABC's AIC unit and the Beijing AI Industry Investment Fund. The K1 has shipped about 150,000 units. The K3 launched in January 2026 and began volume delivery on 30 April 2026. Revenue was roughly ¥20–30 million in its third year."
+      what_it_designs: "Octa-core RISC-V SoCs that pair general CPU cores with AI cores. The K1 uses eight X60 cores; the K3 uses eight X100 cores plus eight A100 AI cores, claims 60 TOPS and conformance with the RVA23 profile that newer Linux distributions require. A cloud inference chip and a server CPU are planned."
+    sources:
+      - url: "https://pitchhub.36kr.com/project/1964022106723330"
+        title: "进迭时空 company profile: registration, shareholders and financing rounds (36氪)"
+      - url: "https://www.36kr.com/p/3639229542780294"
+        title: "RISC-V架构AI芯片公司进迭时空再获数亿元融资，新一代RISC-V AI芯片即将发布 (36氪)"
+        date: "2026-01-15"
+      - url: "https://news.pedaily.cn/202601/560019.shtml"
+        title: "RISC-V架构AI芯片公司「进迭时空」完成数亿元B轮融资 (投资界)"
+        date: "2026-01-16"
+      - url: "https://tech.chinadaily.com.cn/a/202604/30/WS69f305caa310942cc49aa5d2.html"
+        title: "进迭时空新一代 RISC-V AI CPU 芯片 K3 实现规模量产交付 (中国日报网)"
+        date: "2026-04-30"
+      - url: "https://www.cnx-software.com/2026/01/23/spacemit-k3-16-core-risc-v-soc-system-information-and-early-benchmarks/"
+        title: "SpacemiT K3 RISC-V SoC system information and early benchmarks (CNX Software)"
+        date: "2026-01-23"
+
+  - id: eswin-computing
+    name_en: "ESWIN Computing"
+    name_zh: "北京奕斯伟计算技术股份有限公司"
+    name_pinyin: "Běijīng Yìsīwěi Jìsuàn Jìshù Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Listed"
+    founded: 2019
+    location: {city: "Beijing", province: "Beijing Municipality", lat: 39.79, lon: 116.51}
+    product_focus: "Display driver and touch (human-machine interaction) chips for smartphones and panels, plus RISC-V SoCs for multimedia, interconnect, automotive MCUs and edge AI computing (EIC77 series)"
+    design_scope: "Own RISC-V CPU cores (over 20 series) and a library of more than 620 IP modules, full SoC and mixed-signal driver design, boards and software"
+    node_sophistication: "Fabbed mainly at SMIC (its core foundry, per prospectus coverage); specific nodes not disclosed in sources opened"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 4, domain_difficulty: 3, market_readiness: 4}
+    score_notes:
+      domain_difficulty: "Revenue rests on AMOLED display-driver and OLED touch chips (mixed-signal, 3); its RISC-V AI SoCs are a newer and smaller line."
+      ip_ownership: "Claims over 20 series of self-developed RISC-V cores and 620+ IP modules (company figures to 31 March 2026), so 4; third-party IP content is not broken out."
+      design_completeness: "More than 150 hardware-software products shipped across display, multimedia, automotive MCU and computing lines, though not at leading-edge nodes."
+      market_readiness: "¥24.31亿 revenue in 2025 and an HKEX listing, but heavily dependent on BOE (76.8% of 2024 revenue) and still losing about ¥15亿 a year."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "Founded in Beijing in September 2019 by Wang Dongsheng (王东升), who led BOE's founding in 1993 and is the actual controller (indirectly about 31.55%). It raised about ¥9 billion over four private rounds, including a ¥3 billion round in June 2023, from investors including IDG, Legend Capital and the state Big Fund Phase II; BOE holds 5.78% indirectly through 北京芯动能. It listed on the HKEX Main Board (01256) on 9 October 2026 at HK$1.55 a share, raising about HK$2.4 billion, after two earlier applications (May 2025, January 2026) lapsed; cornerstones included 合肥建投 and a Tongfu Microelectronics subsidiary. Revenue was ¥17.52亿 (2023), ¥20.25亿 (2024) and ¥24.31亿 (2025), with net losses of ¥18.37亿, ¥15.47亿 and ¥15.16亿. Q1 2026 revenue was ¥4.94亿 (+18.4%) with a loss of ¥3.75亿. BOE took 76.8% of 2024 revenue, falling to 67% in the first nine months of 2025. Computing-chip revenue rose to ¥3.20亿 in 2025 from almost nothing in 2023. Frost & Sullivan, cited in its filing, ranks it China's largest domestic supplier of human-machine interaction chips by 2025 revenue (5.7% share)."
+      what_it_designs: "AMOLED display-driver chips (EPD8828, used in Honor phones) and OLED touch controllers (EPH8621); RISC-V multimedia and interconnect chips; the EAM2011 automotive MCU and R520A safety-certified RISC-V core; and EIC77-series RISC-V AI SoCs sold as modules, boards and accelerator cards under its RISAA (RISC-V + AI) platform."
+    sources:
+      - url: "https://www.ncsti.gov.cn/kjdt/scyq/bjjjjskfq/jkdt/202610/t20261010_257989.html"
+        title: "北京奕斯伟计算技术股份有限公司在港交所主板挂牌上市 (北京经开区 via 国家科技创新中心网)"
+        date: "2026-10-10"
+      - url: "https://www.21jingji.com/article/20260930/366e8fe3ad11fa90431d50eb8daace2f.html"
+        title: "奕斯伟计算启动港股招股，“京东方之父”再创业准备敲钟 (21世纪经济报道)"
+        date: "2026-09-30"
+      - url: "https://kr-asia.com/risc-v-chipmaker-eswin-clears-hong-kong-listing-hearing"
+        title: "RISC-V chipmaker Eswin clears Hong Kong listing hearing (KrASIA)"
+      - url: "https://www.itiger.com/news/1144923351"
+        title: "ESWIN Computing's IPO: Pursuing Listing Despite Massive Losses, High-Stakes Bet on RISC-V Sector (Deep News via Tiger Brokers)"
+        date: "2026-03-18"
+      - url: "https://wap.stockstar.com/detail/IG2026100900008609"
+        title: "奕斯伟计算港交所主板上市 (乐居财经 via 证券之星)"
+        date: "2026-10-09"
+
+  - id: nuclei-system-technology
+    name_en: "Nuclei System Technology"
+    name_zh: "芯来智融半导体科技（上海）股份有限公司"
+    name_pinyin: "Xīnlái Zhìróng Bàndǎotǐ Kējì (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī"
+    category: "EDA & IP Provider"
+    listing_stage: "Tutoring filed"
+    founded: 2018
+    location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
+    product_focus: "Licensable RISC-V CPU IP, from tiny MCU cores (100–300 series) to application-class cores (600/900/1000 series), automotive-safety cores (NA series) and SoC subsystems"
+    design_scope: "Own RISC-V CPU microarchitectures, subsystems and toolchains licensed to chip designers; custom-chip design services are a small side line"
+    node_sophistication: "Not applicable as an IP vendor; its cores are taped out by licensees at their chosen nodes, which the company does not disclose"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 4, domain_difficulty: 3, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Most licensed volume is in MCU-class cores; application-class 1000-series cores with RVA23 support and a server 2000 series are newer or still in R&D."
+      ip_ownership: "Designs its own microarchitectures on the open RISC-V ISA and earns over 92% of revenue from licensing them, so 4; the ISA itself is not its own."
+      design_completeness: "A full range of cores from MCU to application class is licensed to listed chipmakers such as GigaDevice and Amlogic, and the NA900 core holds an ISO 26262 ASIL D product certificate (2023)."
+      market_readiness: "Over 300 licensed customers and projects, but revenue was only ¥8,294万 in 2025 with a net loss of ¥8,460万."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "China's main independent RISC-V CPU IP vendor, founded in 2018 by Hu Zhenbo (胡振波), formerly of Marvell and Synopsys, who controls about 42.5% of votes as of 30 June 2026. Investors include Xiaomi's Changjiang Industry Fund (lead of a 2020 strategic round, 6.12%), Legend Capital (lead of a 2022 round of several hundred million yuan, 5.26%), Lanchi Ventures, the Zhongguancun IC fund, CETC Investment and the Shanghai Sci-Tech Fund, with VeriSilicon and Amlogic also holding stakes. VeriSilicon agreed in August 2025 to buy 97% of it, but the deal was terminated in December 2025. It listed on the NEEQ innovation tier (875127) in August 2026, raising about ¥42 million, and the Shanghai CSRC bureau recorded its tutoring filing (sponsor China Merchants Securities, target Beijing Stock Exchange) on 11 September 2026. Revenue was ¥7,400万 (2024), ¥8,294万 (2025) and ¥3,687万 in H1 2026 (+41.1%), with net losses of ¥7,436万, ¥8,460万 and ¥5,730万; R&D exceeds revenue. Named licensees include GigaDevice, VeriSilicon, Bestechnic, Amlogic and Motorcomm."
+      what_it_designs: "RISC-V processor cores licensed as IP: N/U and NX/UX general-purpose lines, NA cores for automotive safety, NS and NI lines for security and AI, SoC subsystems and development tools. The 1000 series targets the RVA23 profile; a server-class 2000 series and chiplet products are in development with no revenue yet."
+    sources:
+      - url: "https://m.chinaventure.com.cn/news/114-20260915-393257.html"
+        title: "芯来科技启动北交所上市辅导 (投中网)"
+        date: "2026-09-15"
+      - url: "https://finance.ifeng.com/c/8wN56tbGY9H"
+        title: "半导体设计企业芯来科技启动IPO辅导，九成营收来自RISC-V IP授权 (凤凰网财经)"
+        date: "2026-09-12"
+      - url: "https://finance.ifeng.com/c/8wSvC3rMb2W"
+        title: "芯来科技新三板挂牌一个月即启动北交所辅导 (凤凰网财经)"
+        date: "2026-09-15"
+      - url: "https://www.nucleisys.com/about.php"
+        title: "About Nuclei (company site)"
+      - url: "https://riscv.org/ecosystem-news/2023/08/nuclei-the-worlds-first-risc-v-cpu-ip-vendor-to-accomplish-iso-26262-asil-d-product-certificate"
+        title: "Nuclei NA900 ISO 26262 ASIL D product certificate (RISC-V International, company announcement)"
+        date: "2023-08-28"
+
+  - id: xiangdixian
+    name_en: "Xiangdixian Computing Technology"
+    name_zh: "象帝先计算技术（重庆）有限公司"
+    name_pinyin: "Xiàngdìxiān Jìsuàn Jìshù (Chóngqìng) Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2020
+    location: {city: "Chongqing", province: "Chongqing Municipality", lat: 29.65, lon: 106.62}
+    product_focus: "Graphics and general-purpose GPUs for domestic PCs, workstations, servers and edge devices (天钧 Tianjun 1 and 2; Fuxi-architecture A0 and B0)"
+    design_scope: "Full GPU chip and graphics-card design on what it describes as a self-developed architecture, plus drivers"
+    node_sophistication: "Process nodes and foundry not disclosed in sources opened"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 2}
+    score_notes:
+      domain_difficulty: "Desktop-class graphics GPUs with GDDR6 and modern graphics APIs (Vulkan 1.3, OpenGL 4.6) are hard designs, though below data-centre AI GPUs."
+      ip_ownership: "Claims its own GPU architecture (Tianjun, then Fuxi) built by a team from Hygon, Loongson, NVIDIA and AMD; this rests on company statements."
+      design_completeness: "At least two GPUs (Tianjun 1 in 2022, Tianjun 2 in 2023) and Fuxi-generation parts are reported as taped out and produced, all at undisclosed nodes."
+      market_readiness: "Claims batch card deliveries, but disclosed no revenue, nearly collapsed in 2024 with months of unpaid wages and frozen accounts, and is only now refinancing."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "A cautionary case among China's GPU start-ups. Founded in Liangjiang New Area, Chongqing in September 2020 by Tang Zhimin (唐志敏), who led the Loongson CPU project at the Chinese Academy of Sciences' Institute of Computing Technology and was president of Hygon, it raised over ¥2 billion and was valued at about US$2.17 billion on a 2024 Chongqing unicorn list. A valuation-adjustment (对赌) clause promised a ¥500 million B round; when it failed, investor 江苏中德商贸产业投资基金 sued and the company's accounts were frozen. At an all-hands meeting on 30 August 2024 Tang announced a cash crisis and a 'dormant state'; most of roughly 400 remaining staff (from a peak of over 700) were let go with wages for July and August unpaid (界面). The company denied it had dissolved. It recovered partly: a strategic round of several hundred million yuan led by A-share-listed Anfu Technology (安孚科技) in February 2025; an IPO advisory agreement with China Securities (中信建投) on 20 April 2026; and a new round on 9 May 2026 co-led by Wise Road Capital (智路资本) and 钧鑫投资, with 粤港基金 joining, to fund its next-generation 神农 (Shennong) GPUs. It plans to become a joint-stock company in 2026 before filing. No revenue is public."
+      what_it_designs: "Discrete GPUs and graphics cards. Tianjun 1 (2022) has 16GB GDDR6 and 4.8 TFLOPS FP32; Tianjun 2 (2023) targets industrial and edge use. Fuxi A0 is for high-end rendering and B0 for low-power edge AI in robots and AI PCs. It also sells X1900 servers and XDX130 cards; Shennong is next."
+    sources:
+      - url: "https://www.jiemian.com/article/11659632.html"
+        title: "国产GPU独角兽象帝先否认全员解散，公司“重整”前景不明 (界面新闻)"
+        date: "2024-09-02"
+      - url: "https://tech.ifeng.com/c/8sVbRa2hRaY"
+        title: "象帝先签约中信建投启动上市准备 (芯东西, via 凤凰网)"
+        date: "2026-04-21"
+      - url: "https://www.36kr.com/p/3779305254556676"
+        title: "“起死回生”后，百亿GPU独角兽要IPO了 (猎云网, via 36氪)"
+        date: "2026-04-23"
+      - url: "https://finance.eastmoney.com/a/202605093732230235.html"
+        title: "象帝先完成新一轮融资首批签约 (界面新闻, via 东方财富)"
+        date: "2026-05-09"
+
+  - id: sunrise-gpu
+    name_en: "Sunrise (曦望)"
+    name_zh: "浙江曦望智能科技股份有限公司"
+    name_pinyin: "Zhèjiāng Xīwàng Zhìnéng Kējì Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2020
+    location: {city: "Hangzhou", province: "Zhejiang", lat: 30.21, lon: 120.21}
+    product_focus: "Inference-only GPGPUs for AI: 启望 S1 (vision inference), S2 (large-model inference) and S3 (LPDDR6-based large-model inference, launched January 2026), plus accelerator cards and servers"
+    design_scope: "Full inference GPU chip design (described by the company as its own architecture), boards, servers and the software stack"
+    node_sophistication: "Process nodes and foundry not disclosed by the company; media reports of 7nm for S2 could not be confirmed in a strong source"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 4, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Data-centre AI inference GPUs are top-tier work, but S3 deliberately drops training features and HBM for LPDDR6."
+      ip_ownership: "Developed in-house since 2020 by a team led by an ex-AMD GPU chief architect; third-party IP content is undisclosed."
+      design_completeness: "Three chip generations taped out (S1, S2, S3), with S1 and S2 in volume; S3 volume delivery was the stated use of 2026 funding."
+      market_readiness: "Over 10,000 inference chips delivered in 2025 (company figure) to finance and industrial customers, but revenue is undisclosed and the firm is loss-making."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "SenseTime's former large-chip unit, set up in 2020 as 上海阵量智能 and spun out at the end of 2024 under SenseTime's '1+X' restructuring; SenseTime remains its largest shareholder at 12.43% (Tianyancha, via 21世纪经济报道). Chairman Xu Bing (徐冰), a SenseTime co-founder, left SenseTime's board in 2025; co-CEOs are Wang Yong (王勇, ex-AMD GPU chief architect and Kunlunxin) and Wang Zhan (王湛, ex-Baidu senior vice-president). Funding has been unusually fast: close to ¥3 billion in its first year of independence, from SANY's 华胥基金, 4Paradigm, IDG and CICC Capital, among others, with state-owned 诚通混改基金, 杭州金投 and 杭州高新金投 (投资界, 23 January 2026); over ¥1 billion in April 2026 led by Hangzhou Capital (杭州资本) at a valuation above ¥10 billion (中国证券报); and about ¥2 billion in late August 2026 at a post-money valuation of about ¥20 billion, with PICC Equity, CCB Equity and CP Group (科创板日报). Cumulative funding is close to ¥6 billion. Its 2024 predecessor lost ¥190 million. It has about 400 staff and no disclosed revenue or IPO filing. Its former parent SenseTime is on the US Entity List; Sunrise itself is not named in any Federal Register notice."
+      what_it_designs: "GPUs built only for AI inference. S1 targets computer-vision workloads; S2 serves large-model inference in volume. S3 uses LPDDR6 instead of HBM, supports FP4, PCIe Gen6 and clusters of up to 256 chips, and claims about 5x S2's inference performance. S4 and S5 are on the roadmap."
+    sources:
+      - url: "https://finance.eastmoney.com/a/202608283858780525.html"
+        title: "商汤分拆的GPU公司曦望再融20亿元 四个月估值接近翻倍至200亿元 (科创板日报, via 东方财富)"
+        date: "2026-08-28"
+      - url: "https://finance.eastmoney.com/a/202609043864678894.html"
+        title: "杭州芯片黑马 飙上200亿 (21世纪经济报道, via 东方财富)"
+        date: "2026-09-04"
+      - url: "https://www.cs.com.cn/ssgs/07/2026/04/21/detail_2026042110005458.html"
+        title: "曦望完成超10亿元新一轮融资 (中国证券报)"
+        date: "2026-04-21"
+      - url: "https://news.pedaily.cn/202601/560331.shtml"
+        title: "曦望一年内完成近30亿元战略融资 (投资界)"
+        date: "2026-01-23"
+      - url: "https://www.qbitai.com/2026/01/373113.html"
+        title: "曦望发布推理GPU启望S3 (量子位)"
+        date: "2026-01-27"
+
+  - id: kiwimoore
+    name_en: "Kiwimoore"
+    name_zh: "奇异摩尔（衢州）集成电路股份有限公司"
+    name_pinyin: "Qíyì Mó'ěr (Qúzhōu) Jíchéng Diànlù Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2021
+    location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.23, lon: 121.47}
+    product_focus: "Interconnect for AI clusters: chiplet I/O and base dies (Kiwi G2G IOD for GPU-to-GPU scale-up), die-to-die IP, and RDMA 'super NIC' chips for scale-out networking"
+    design_scope: "Interconnect chiplets, die-to-die IP (including UCIe-based lines) and RDMA network-interface ASICs, plus reference platforms; it does not design compute dies"
+    node_sophistication: "Process nodes and foundry not disclosed; a 3D base die was taped out in 2023 (36氪)"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 3, design_completeness: 3, domain_difficulty: 4, market_readiness: 2}
+    score_notes:
+      domain_difficulty: "High-bandwidth chiplet interconnect and 400G-class RDMA engines for AI clusters are demanding interface designs, though not full compute SoCs."
+      ip_ownership: "Develops its own die-to-die IP, Kiwi-Link architecture and RDMA engine; whether SerDes and PHY blocks are licensed is not disclosed."
+      design_completeness: "A general-purpose 3D base die was taped out in 2023 and a 400G RDMA engine was demonstrated with Biren in July 2026, but no full product family is shown in volume."
+      market_readiness: "Pre-volume: it has a 2023 co-development agreement with Houmo AI and a 2026 demonstration with Biren but no shipment figures or revenue have been disclosed."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "A bet that China's AI-chip makers, cut off from NVIDIA's NVLink and leading-edge packaging, will buy interconnect from a domestic specialist. Founded in early 2021 (the Quzhou, Zhejiang operating entity was registered on 22 March 2021, legal representative 田陌晨) and since converted to a joint-stock company, it operates from Shanghai with R&D in Xi'an and Wuxi; co-founder 祝俊东 is ex-NXP. Rounds: an angel round of about ¥100 million in August 2022 from investors including CAS Star (中科创星) and Fosun; a Pre-A of about ¥100 million in September 2023 led by the state-owned enterprise mixed-ownership reform fund (混改基金), with China Chengtong also named among its backers by Reuters; an A round in November 2024; and about ¥700 million in July 2026 at a post-money valuation of about ¥8 billion (智通财经; Reuters gives US$104 million at US$1.2 billion). Reuters reported in August 2026 that it plans a Hong Kong IPO in the first half of 2027 at about US$2 billion, with CITIC Securities and ABC International considered as sponsors; no HKEX filing is public. It sits on China's 2026 super-node advancement plan and backs the OISA, ETH-X and UALink efforts."
+      what_it_designs: "Chiplets and IP that move data between AI accelerators: the Kiwi G2G IOD scale-up interconnect die (claimed up to 2 TB/s), 2.5D I/O dies and 3D base dies, a die-to-die IP series, and RDMA 'super NIC' ASICs on its 800G Kiwi SNIC platform for cluster networking."
+    sources:
+      - url: "https://pitchhub.36kr.com/project/1835503407624071"
+        title: "奇异摩尔 company profile: registration, shareholders and financing rounds (36氪)"
+      - url: "https://www.36kr.com/p/2451397961176966"
+        title: "「奇异摩尔」完成亿元级Pre-A轮融资，将推出chiplet互联底座 (36氪)"
+        date: "2023-09-29"
+      - url: "https://hk.stockstar.com/IG2026081700011565.shtml"
+        title: "奇异摩尔据报拟2027年上半年赴港上市 (智通财经, via 证券之星)"
+        date: "2026-08-17"
+      - url: "https://www.electronicsweekly.com/news/business/kiwimoore-to-list-on-hkse-2026-08/"
+        title: "Kiwimoore to list on HKSE (Electronics Weekly, citing Reuters)"
+        date: "2026-08-18"
+      - url: "https://www.ncsti.gov.cn/kjdt/ztbd/2026spcf/202601/t20260123_236344.html"
+        title: "2026超节点大会: 奇异摩尔 Kiwi G2G IOD (国家科技创新中心网)"
+        date: "2026-01-23"
+      - url: "https://news.mydrivers.com/1/1138/1138600.htm"
+        title: "奇异摩尔亮相WAIC 2026 (快科技)"
+        date: "2026-07-23"
+      - url: "https://www.kiwimoore.com/"
+        title: "奇异摩尔 Kiwimoore (company site)"
+
+  - id: axera
+    name_en: "Axera"
+    name_zh: "爱芯元智半导体股份有限公司"
+    name_pinyin: "Àixīn Yuánzhì Bàndǎotǐ Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Listed"
+    founded: 2019
+    location: {city: "Ningbo", province: "Zhejiang", lat: 29.87, lon: 121.55}
+    product_focus: "Edge AI SoCs: vision-terminal chips for cameras (AX620/AX630C 'Black Light' and AX520C series), ADAS chips for cars (M55H, M57, M76H; M97 and M95 sampling) and the 8850 edge-inference series"
+    design_scope: "Full SoC design around its own NPU (爱芯通元) and AI-ISP (爱芯智眸) plus the Pulsar2 toolchain; CPU-core provenance not disclosed in sources opened"
+    node_sophistication: "Process nodes and foundry not disclosed in sources opened; the company describes M97, M95 and its next AI chips (taped out 2026) only as 'advanced-process' SoCs"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 3, design_completeness: 4, domain_difficulty: 4, market_readiness: 4}
+    score_notes:
+      domain_difficulty: "Automotive ADAS SoCs and edge AI inference chips with in-house image processing sit in the high-performance AI band, below data-centre accelerators."
+      ip_ownership: "The NPU, AI-ISP and toolchain are in-house, but nothing opened shows its own CPU cores, so a mix (3), in line with Black Sesame."
+      design_completeness: "Dozens of SoC models across several generations in volume, and two new automotive chips (M97 in February, M95 in July 2026) back from the fab and lit up."
+      market_readiness: "About 86 million SoCs shipped in 2025 and ¥5.62亿 revenue, rising 181.8% to ¥4.02亿 in H1 2026, but still loss-making and 85% dependent on camera chips."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "Founded in May 2019 in Ningbo by Qiu Xiaoxin (仇肖莘), who left the CTO post at Unisoc after about 15 years at Broadcom; CEO Sun Weifeng (孙微风), ex-HiSilicon, joined in 2024. It raised about ¥3.63 billion over six rounds (¥10.63 billion valuation after a May 2025 Series C) from Will Semiconductor-linked 韦豪创芯 (the largest outside holder), Qiming, Meituan, Tencent and Lenovo Star, with Chongqing state funds (两江投资, 重庆产业投资母基金) and Ningbo Zhenhai's fund also holding stakes. It listed on the HKEX Main Board (00600) on 10 February 2026 at HK$28.20, raising about HK$2.96 billion, with Will Semiconductor, Youngor and Desay SV among cornerstones. Revenue was ¥4.73亿 in 2024 and ¥5.62亿 in 2025 (+18.8%, gross margin 21.6%), when it shipped 86 million SoCs including 630,000 automotive chips. H1 2026 revenue was ¥4.02亿 (+181.8%) with a gross margin of 29.0% and a loss of ¥6.88亿. CIC (灼识咨询), cited in the prospectus, ranks it first by 2024 shipments in mid-to-high-end vision edge AI chips and second among domestic intelligent-driving SoC suppliers."
+      what_it_designs: "SoCs that run neural networks at the edge: camera chips with AI image processing for night and low-light video, ADAS processors for L2/L2+ driving and the M97 for urban navigation assistance, and 8850-series chips for local inference (72 TOPS INT4). It also sells the Pulsar2 model-compilation toolchain."
+    sources:
+      - url: "https://www.laoyaoba.com/n/1101089"
+        title: "爱芯元智半年度业绩解读：收入同比增181.8% (爱集微, based on the HKEX interim results announcement)"
+        date: "2026-09-06"
+      - url: "https://pdf.dfcfw.com/pdf/H3_AP202604291821741846_1.pdf"
+        title: "爱芯元智(0600.HK) 公司点评：高端启新，智驱全球 (中邮证券, on FY2025 results)"
+        date: "2026-04-29"
+      - url: "https://www.cls.cn/detail/2286129"
+        title: "爱芯元智港交所上市 (科创板日报 / 财联社)"
+        date: "2026-02-10"
+      - url: "https://www.36kr.com/p/3676853665489795"
+        title: "爱芯元智IPO: prospectus figures, shareholders and products (智能车参考, via 36氪)"
+        date: "2026-02-10"
+
+  - id: houmo-ai
+    name_en: "Houmo AI"
+    name_zh: "后摩智能科技股份有限公司"
+    name_pinyin: "Hòumó Zhìnéng Kējì Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2020
+    location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
+    product_focus: "SRAM-based digital compute-in-memory (CIM) AI chips for on-device and edge large-model inference (Manjie M50) and, earlier, autonomous driving (Hongtu H30)"
+    design_scope: "Own CIM compute core (Tianshu and Tianxuan IPU architectures) and full SoC design, plus a software toolchain; 3D CIM (A20) in development"
+    node_sophistication: "H30 on 12nm (2023, foundry not named in the source opened); node and foundry for M50 and A20 undisclosed"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "A 160 TOPS edge inference SoC built on digital SRAM compute-in-memory is high-performance AI silicon, though it targets edge rather than data-centre training."
+      ip_ownership: "The compute core is its own CIM microarchitecture (Tianshu, then Tianxuan); whether the host CPU and interfaces are licensed is not disclosed."
+      design_completeness: "At least two full SoCs taped out (H30 at 12nm in 2023, M50 in 2025) and a 3D CIM chip (A20) said to be in production, but no repeated leading-node families."
+      market_readiness: "M50 entered mass production after its July 2025 launch and the company claims 150+ design wins and 100+ customers including Lenovo's Kaitian P7, but revenue is undisclosed."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "One of the better-funded Chinese bets that compute-in-memory can beat conventional accelerators on energy per inference. Wu Qiang, a Princeton computer-science PhD who worked at Intel, AMD and Facebook and was CTO of Horizon Robotics, founded it in Beijing in late 2020. Early investors include Sequoia China, Matrix Partners China and Qiming, with Lenovo Capital in from the angel round; China Chengtong's mixed-ownership reform fund and a China Mobile-affiliated fund are among state-linked holders (36氪). Its first product, the Hongtu H30 automotive chip (May 2023), was sampled to early customers, but the company has since pivoted to on-device large-model inference. It converted from 北京后摩智能科技有限公司 to a joint-stock company in April 2026, a usual step before an IPO, and in early November 2026 announced a Series B of 'several billion yuan' from industrial, state and international investors whose names were not published. It says the M50 had more than 150 product design wins by end-August 2026; Lenovo's Kaitian P7 uses it. Revenue and design-win figures are company claims and unaudited."
+      what_it_designs: "The Manjie M50 (July 2025) is a digital SRAM compute-in-memory inference chip rated at 160 TOPS INT8 at about 10W, with up to 48GB of memory, for AI PCs, terminals and robots running local language models. The earlier Hongtu H30 was a 256 TOPS, 35W automotive chip on 12nm. A20, its first 3D CIM chip, and the next-generation M6X are in development or early production."
+    sources:
+      - url: "https://eu.36kr.com/zh/p/4056122878907529"
+        title: "资金密集涌入“存算一体”芯片 (36氪)"
+        date: "2026-11-05"
+      - url: "https://www.ithome.com/1/022/182.htm"
+        title: "后摩智能低调完成 B 轮融资，重磅产业资本集体押注，150 多个产品定点加速兑现 (IT之家)"
+        date: "2026-11-04"
+      - url: "https://www.cls.cn/detail/2097316"
+        title: "10W功耗掀起160TOPS算力！后摩智能发布首款存算一体芯片漫界M50 端边AI计算迎来破局者 (财联社)"
+        date: "2025-07-27"
+      - url: "https://www.ithome.com/0/692/588.htm"
+        title: "后摩智能发布存算一体智驾芯片鸿途 H30，最高物理算力 256TOPS (IT之家)"
+        date: "2023-05-15"
+
+  - id: witmem
+    name_en: "Witmem Technology"
+    name_zh: "北京知存科技有限公司"
+    name_pinyin: "Běijīng Zhīcún Kējì Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2017
+    location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
+    product_focus: "Flash-based compute-in-memory (in-memory computing) AI chips: WTM2101 SoC for voice and health processing in wearables, WTM-8 series for video enhancement, and newer parts aimed at on-device large-model inference"
+    design_scope: "Own analog in-flash compute arrays and full SoC design; company says it taped out more than 10 products in 2023-2025"
+    node_sophistication: "Undisclosed; flash-based compute-in-memory relies on embedded-flash processes rather than leading logic nodes"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Computing neural-network weights inside analog flash cells is hard mixed-signal work, though its shipping parts are low-power wearable chips rather than high-throughput accelerators."
+      ip_ownership: "The flash compute-in-memory arrays are its own; the host processor cores in its SoCs are not disclosed."
+      design_completeness: "WTM2101 has been in mass production since January 2022 and the company claims 10+ tape-outs in three years, but its larger WTM-8 and LLM-oriented parts have little public evidence of volume."
+      market_readiness: "Revenue first passed ¥100 million in 2024 per China Daily, with more than 30 customers served over three years, small against R&D spending the company puts above ¥1.5 billion over the same period."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "The longest-shipping Chinese compute-in-memory start-up. Wang Shaodi, a Peking University microelectronics graduate with a UCLA PhD, founded it in Beijing in October 2017 to run neural-network maths inside flash memory and so avoid shuttling data between memory and processor. Disclosed rounds include a B1 of ¥200 million (January 2022, led by 领航新界), a B1+ of ¥100 million (September 2022, led by Shenzhen Capital Group with 国开科创) and a B2 of ¥200 million (January 2023, led by SDIC Venture Capital, 国投创业), which places state-owned investors on its register; no later round has been reported. WTM2101 went into mass production in January 2022 and ships in TWS earphones, hearing aids and AR glasses. China Daily reported in May 2026 that revenue first passed ¥100 million in 2024, that R&D spending exceeded ¥1.5 billion over three years (up 414% in 2025) and that the R&D team passed 400. These are company figures, not audited accounts, and the gap between revenue and spending suggests a further raise or listing will be needed. No IPO tutoring filing was reported in the sources reviewed."
+      what_it_designs: "Compute-in-memory AI chips that store neural-network weights in flash cells and compute in place. WTM2101 is a low-power SoC for speech recognition, noise reduction and health monitoring in wearables; WTM-8 targets real-time 4K-8K video enhancement; since 2025 it has been courting customers for on-device large-model inference, which it says will be 80% of shipments by 2027."
+    sources:
+      - url: "https://news.10jqka.com.cn/20260527/c677022517.shtml"
+        title: "三年15亿研发！知存科技押注芯片长跑 (中国日报网, via 同花顺)"
+        date: "2026-05-27"
+      - url: "https://www.36kr.com/p/2075236962619656"
+        title: "36氪首发：知存科技完成2亿元B2轮融资 (36氪; headline paraphrased)"
+        date: "2023-01-06"
+      - url: "https://news.pedaily.cn/202209/501391.shtml"
+        title: "创始人来自北大，知存科技获深创投领投1亿元B1+轮融资 (投资界)"
+        date: "2022-09-28"
+      - url: "https://laoyaoba.com/n/841959"
+        title: "产学研联合编写，首个《存算一体白皮书》权威发布 (集微网)"
+        date: "2022-12-13"
+
+  - id: tsingmicro
+    name_en: "TsingMicro"
+    name_zh: "北京清微智能科技股份有限公司"
+    name_pinyin: "Běijīng Qīngwēi Zhìnéng Kējì Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Tutoring filed"
+    founded: 2018
+    location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
+    product_focus: "Reconfigurable dataflow processors (RPU, a coarse-grained reconfigurable array design) for data-centre AI training and inference (TX81 cards and REX servers), plus edge chips for security, office and industrial devices"
+    design_scope: "Own reconfigurable computing architecture from Tsinghua's CGRA research, full-chip design including chip-to-chip mesh interconnect, cards and servers; second-generation 3D reconfigurable chip with 3D compute-in-memory and four-chiplet integration nearing tape-out"
+    node_sophistication: "Undisclosed; TX81 is a roughly 800 mm2 single die that the company says uses mature-process technology; foundry not named"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 4, domain_difficulty: 5, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "An 800 mm2 data-centre AI accelerator with switchless chip-to-chip mesh for thousand-card clusters is top-tier (5) design work."
+      ip_ownership: "The reconfigurable dataflow architecture comes from about 20 years of Tsinghua research by Wei Shaojun and Yin Shouyi's group; licensed blocks such as memory PHYs are not disclosed."
+      design_completeness: "Two product series with more than ten chips in volume production, including the TX81 data-centre part first powered on in early 2024, with a second-generation 3D chip close to tape-out."
+      market_readiness: "Company reports more than 30,000 card orders and thousand-card deployments in over ten provinces, but no audited revenue has been published and it has not yet filed a prospectus."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "The main Chinese commercial test of coarse-grained reconfigurable computing as an alternative to GPUs. Tsinghua professor Yin Shouyi and CEO Wang Bo founded it in Beijing in July 2018 to commercialise the Tsinghua Institute of Microelectronics' reconfigurable-chip work led by Wei Shaojun and Yin. Investors named in press reports include Baidu, Ant Group, SenseTime's Guoxiang Capital and the National IC Industry Investment Fund (Big Fund). In December 2025 it closed a Series C of more than ¥2 billion led by Beijing Energy Holding (京能集团), a Beijing municipal state-owned enterprise, with 北创投, 建投投资, 成都科创投 and existing holders such as 京国瑞 and 中关村科学城公司 (财联社). It filed for CSRC tutoring with Huatai United on 4 March 2026, targeting ChiNext, and submitted a tutoring-completion report to the Beijing CSRC bureau in June 2026; no exchange acceptance had been reported by late November 2026. The company says its cards have over 30,000 orders and run in thousand-card intelligent-computing centres in Beijing, Zhejiang, Xinjiang, Inner Mongolia and Anhui, many tied to the 东数西算 programme. Revenue is undisclosed."
+      what_it_designs: "Reconfigurable processing units that rewire their compute arrays to fit each workload's dataflow. TX81 is the data-centre chip, sold in cards and REX servers whose chips connect in a direct mesh without switches. Earlier TX-series edge chips serve security cameras and office devices. A second-generation chip adds 3D-stacked compute-in-memory and four-chiplet packaging, and a 4,096-chip supernode was shown with BAAI in March 2026."
+    sources:
+      - url: "https://finance.eastmoney.com/a/202606163772890561.html"
+        title: "AI芯片明星企业清微智能完成IPO辅导 (大河财立方, via 东方财富)"
+        date: "2026-06-16"
+      - url: "https://www.cls.cn/detail/2221728"
+        title: "财联社创投通：一级市场本周99起融资环比增加6.45%，清微智能完成超20亿元C轮融资 (财联社)"
+        date: "2025-12-06"
+      - url: "https://www.tsinghua.edu.cn/info/1182/125034.htm"
+        title: "以原创全方位推动科产融合，清微智能书写中关村论坛创新答卷 (央广网, via 清华新闻网)"
+        date: "2026-03-30"
+
+  - id: moffett-ai
+    name_en: "Moffett AI"
+    name_zh: "墨芯人工智能科技（深圳）有限公司"
+    name_pinyin: "Mòxīn Réngōng Zhìnéng Kējì (Shēnzhèn) Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2018
+    location: {city: "Shenzhen", province: "Guangdong", lat: 22.54, lon: 113.95}
+    product_focus: "Sparse-computing AI inference chips and accelerator cards for data centres (Antoum chip; S4, S30 and S40 cards; SparsePrime/SP200 next generation)"
+    design_scope: "Own sparse-computing chip architecture (Antoum), accelerator cards, sparsification, compiler and cluster-management software"
+    node_sophistication: "First-generation Antoum on 12nm (foundry not named in the source opened); node of Antoum 2.0 undisclosed"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "A data-centre inference accelerator whose hardware skips zero-valued weights and activations is high-performance AI silicon, though inference-only."
+      ip_ownership: "Antoum is its own sparse-computing architecture backed by in-house sparsification and compiler tools; any licensed interface IP is not disclosed."
+      design_completeness: "One production chip generation (12nm Antoum, 2022) sold on three cards; the Antoum 2.0-based SparsePrime card was announced for 2026 but its tape-out is not confirmed."
+      market_readiness: "Thousand-card inference clusters are deployed in several Chinese regions and an unnamed telecom operator uses its cards, but revenue has never been disclosed beyond a claim of several-fold Q3 2026 growth."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "China's main commercial bet on sparse computing, which cuts inference cost by skipping zero-valued weights and activations. Founder and CEO Wang Wei (Carnegie Mellon ECE master's, formerly at Qualcomm and Intel) and co-founder Lu Yong (formerly at SK Hynix and Marvell) set it up in 2018; it is registered in Shenzhen. Its 12nm Antoum cards posted top ResNet-50 results in the MLPerf Inference open division in April 2023, a category with fewer entrants than the closed division. Early backers include Ant Group, the Shenzhen angel mother fund (深圳天使母基金) and 真格基金. In May 2026 it raised a Series C of nearly ¥1 billion with Shenzhen Capital Group (深创投), 岩山科技 and 大湾区共同家园 among investors, and in early November 2026 a C+ of nearly ¥1 billion from 仁爱资本, 海棠基金, 东恒石油 and others, taking cumulative funding to nearly ¥2 billion (科创板日报). Customers named only by type include a leading telecom operator, local-government computing centres and a Shanghai state-owned platform's offshore 'token factory'. Revenue is undisclosed and no IPO tutoring filing was reported in the sources reviewed."
+      what_it_designs: "Antoum, an inference processor built to exploit sparsity, sold on the S4, S30 and S40 cards with one, three and four chips, plus software to sparsify, compile and deploy models across clusters. The Antoum 2.0-based SparsePrime card (SP200) and SECA software stack were slated for release by end-2026."
+    sources:
+      - url: "https://www.cls.cn/detail/2524290"
+        title: "AI推理芯片再获大额融资 墨芯C+轮融了近10亿元 (科创板日报 / 财联社)"
+        date: "2026-11-03"
+      - url: "https://www.36kr.com/p/3827395788247944"
+        title: "墨芯人工智能完成C轮近十亿元融资，下一代芯片SparsePrime®年内推出 (36氪)"
+        date: "2026-05-29"
+      - url: "https://www.qbitai.com/2023/04/43480.html"
+        title: "MLPerf放榜！大模型时代算力领域'潜力股'浮出水面 (量子位)"
+        date: "2023-04-06"
+
+  - id: lightelligence
+    name_en: "Lightelligence (Shanghai Xizhi Technology)"
+    name_zh: "上海曦智科技股份有限公司"
+    name_pinyin: "Shànghǎi Xīzhì Kējì Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Listed"
+    founded: 2018
+    location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
+    product_focus: "Optoelectronic computing: silicon-photonics optical interconnect for GPU scale-up clusters (LightSphere X optical circuit switching, NPO and CPO engines) and photonic matrix-multiply accelerators (PACE 2, PACE 3 in development)"
+    design_scope: "Own photonic integrated circuits (PIC) and matching electronic chips (EIC) built on three in-house technologies (oNOC, oNET, oMAC), plus boards, switching systems and software"
+    node_sophistication: "Undisclosed; photonic chips use silicon-photonics processes where geometry matters less than device design; PACE 3 PIC returned from fabrication in 2026, 3.2T NPO PIC taped out"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 4, domain_difficulty: 5, market_readiness: 3}
+    score_notes:
+      domain_difficulty: "Co-designing photonic and electronic chips for optical matrix multiplication and terabit-class GPU interconnect is frontier (5) work."
+      ip_ownership: "PIC and EIC designs rest on its own oNOC, oNET and oMAC technologies traced to Shen Yichen's MIT research; foundry process design kits and any licensed SerDes are not disclosed."
+      design_completeness: "Several photonic products taped out and shipping (PACE 2 since March 2025, OCS silicon-photonics PIC in mass production), with 3.2T NPO taped out and PACE 3 back from fab."
+      market_readiness: "H1 2026 revenue of ¥79.78 million (+284%), three-quarters from optical interconnect, and an adjusted loss of ¥147 million show early commercial delivery rather than scale."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "The first Chinese photonic-computing start-up to list, and a test of whether optical computing can earn revenue. Its technology traces to a 2017 Nature Photonics paper by founder and chairman Shen Yichen, an MIT PhD; the Shanghai operating company was incorporated on 27 February 2018 and converted to a joint-stock company in July 2025. Backers before the IPO included 真格基金, 五源资本 and 百度风投 (2018 Series A), 经纬创投 and Tencent (2021), and Sequoia China, Tencent, Baidu, 中科创星 and China Mobile in a ¥1.265 billion Series C (March 2024), followed by Shanghai state-linked 浦东创投 in a ¥300 million C+ (April 2025), per IT桔子. It listed on the HKEX Main Board (1879) under Chapter 18C on 28 April 2026 at HK$183.2, raising HK$2.38 billion net, and closed up 383% on debut (China Daily). FY2025 revenue was about ¥106 million. H1 2026 revenue was ¥79.78 million (+284%), of which ¥60.70 million came from optical interconnect and ¥19.08 million from optical computing; the reported loss of ¥3.26 billion was mostly a non-cash preferred-share revaluation, and cash stood at ¥2.86 billion on 30 June 2026."
+      what_it_designs: "Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU supernode deployed in a cluster of several thousand GPUs in 2026, and near- and co-packaged optical engines (3.2T NPO taped out, 6.4T in development). Optical computing: PACE 2, a hybrid photonic-electronic accelerator for vision and Ising-type optimisation, and PACE 3, aimed at large-model inference."
+    sources:
+      - url: "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100256.pdf"
+        title: "Shanghai Xizhi Technology Co., Ltd. Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)"
+        date: "2026-08-21"
+      - url: "https://www.chinadailyhk.com/article/632699"
+        title: "Lightelligence jumps 383% on Hong Kong debut (China Daily HK)"
+        date: "2026-04-28"
+      - url: "https://www.huxiu.com/article/4861559.html"
+        title: "六家追光者：中国光子计算创业的来时路与未竟局 (IT桔子, via 虎嗅)"
+        date: "2026-05-26"
+
+  - id: guangbenwei
+    name_en: "Guangbenwei Technology"
+    name_zh: "光本位智能科技（上海）有限公司"
+    name_pinyin: "Guāngběnwèi Zhìnéng Kējì (Shànghǎi) Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2022
+    location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
+    product_focus: "Photonic in-memory computing chips that combine silicon photonics with phase-change materials (PCM), optoelectronic compute cards and systems for AI inference, and optical interconnect"
+    design_scope: "Own photonic matrix-compute chip design (128x128 in 2024, 256x256 in 2026, 512x512 in design), glass-substrate optical chip research, compute cards, systems and software"
+    node_sophistication: "Silicon photonics with heterogeneously integrated PCM; process and foundry undisclosed"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 2, domain_difficulty: 5, market_readiness: 2}
+    score_notes:
+      domain_difficulty: "Integrating phase-change materials on silicon photonics so that light both stores weights and computes is research-frontier (5) device and chip design."
+      ip_ownership: "The PCM photonic-computing approach comes from co-founder Cheng Tangsheng's work under Oxford's Harish Bhaskaran and is designed in house; foundry processes are external."
+      design_completeness: "Matrix-compute chips of 128x128 (June 2024) and 256x256 (July 2026) have been taped out, but these are test-scale photonic cores rather than complete product families."
+      market_readiness: "It claims more than ten optical computing systems delivered, dozens of customers and orders and letters of intent worth hundreds of millions of yuan, but revenue is undisclosed and volume chip production has not begun."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "The most richly valued of China's young photonic-computing firms, priced well ahead of evidence. It was set up in Shanghai's Zhangjiang area in April 2022 by two 1990s-born founders: Cheng Tangsheng, who trained under Oxford materials scientist Harish Bhaskaran, a pioneer of phase-change photonic computing, leads R&D; Xiong Yinjiang, founder and chairman, runs operations and sales. A December 2024 round was led by 锦秋基金 and a June 2025 round by 敦鸿资产, with Pudong's angel mother fund, Suzhou's future-industry angel fund and 张江科投 co-investing (36氪). In late August 2026 it disclosed several rounds over the previous year totalling 'several billion yuan' at a post-money valuation near ¥20 billion, from state platforms 国投先导, 上海科投 and 申能诚毅 plus Geely Capital and SenseTime's Guoxiang Capital (新华财经, 钛媒体). It says it has delivered more than ten optical computing systems to dozens of customers, including intelligent-computing centres, and in May 2026 joined 东方天算 to develop an optical computing satellite payload (科技日报). Revenue is undisclosed; 'world-first' claims are the company's own."
+      what_it_designs: "Photonic chips that perform matrix multiplication with light, storing weights in phase-change material cells on silicon waveguides so data need not shuttle to memory. Chip scale has grown from 128x128 to 256x256 matrices, with 512x512 in design and a glass-substrate variant shown at WAIC 2026. It packages these into optoelectronic compute cards and inference systems and also sells optical interconnect."
+    sources:
+      - url: "https://www.cnfin.com/gs-lb/detail/20260902/4463834_1.html"
+        title: "光本位科技完成数十亿元融资 光计算系统已实现规模交付 (新华财经)"
+        date: "2026-09-02"
+      - url: "https://www.tmtpost.com/8120301.html"
+        title: "光本位科技完成数十亿元融资，估值达到近200亿元 (钛媒体)"
+        date: "2026-08-28"
+      - url: "https://www.stdaily.com/web/gdxw/2026-05/17/content_517794.html"
+        title: "上海启动全球首颗光计算卫星研制，构建天基计算体系化能力 (科技日报)"
+        date: "2026-05-17"
+      - url: "https://eu.36kr.com/zh/p/3368264662025984"
+        title: "光计算系统解决方案商「光本位」半年完成两轮融资，获两地国资加持 (36氪)"
+        date: "2025-07-07"
+      - url: "https://www.cls.cn/detail/2450547"
+        title: "高瓴创投、上海未来产业基金押注 光计算芯片企业奇算光启落地亿元级天使加轮 (科创板日报 / 财联社)"
+        date: "2026-08-10"
+
+  - id: lynxi
+    name_en: "Lynxi Technologies"
+    name_zh: "北京灵汐科技有限公司"
+    name_pinyin: "Běijīng Língxī Kējì Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Unlisted"
+    founded: 2018
+    location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.30}
+    product_focus: "Brain-inspired (neuromorphic) computing chips (Lingqi KA200), HP-series accelerator cards, edge terminals and LynAInfra supernodes that offload feed-forward and mixture-of-experts layers of large-model inference from GPUs"
+    design_scope: "Own heterogeneous many-core brain-inspired chip design that runs both conventional and spiking neural networks with memory beside compute, plus boards, LynxLink switches and scheduling and compiler software"
+    node_sophistication: "Undisclosed for KA200; foundry not named"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 4, design_completeness: 3, domain_difficulty: 4, market_readiness: 2}
+    score_notes:
+      domain_difficulty: "A many-core chip running spiking and conventional networks together, scaled to inference supernodes, is demanding AI architecture work, though KA200 is a mid-scale part."
+      ip_ownership: "KA200's brain-inspired many-core architecture is its own design; whether CPU or interface blocks are licensed is not disclosed."
+      design_completeness: "One commercial chip generation (KA200, about 250,000 neurons and 25 million synapses at about 12W) is in production and sold on several board and system products, but no successor chip has been publicly taped out."
+      market_readiness: "Deployments are reported in pilots across transport, power inspection, ports and a telecom operator's computing centre, but no revenue, volumes or funding since 2021 have been disclosed."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "China's main commercial vehicle for brain-inspired computing, a field in which Tsinghua's Tianjic chip made the cover of Nature in 2019. Lynxi was registered in Haidian, Beijing, on 15 January 2018 (legal representative 祝夭龙); Tsinghua Holdings (清华控股) and 华控基石 were in its August 2018 angel round. Per the 36氪 deal database it raised a Pre-A (March 2021), an A of several hundred million yuan led by GF Xinde (广发信德, April 2021) and an A+ (August 2021) with 松禾资本 and others; no later round has been reported by mainstream outlets, a long gap for a chip firm and a sign of either quiet private funding or constrained capital. Its KA200 is described by 潮新闻 as the only brain-inspired chip in commercial mass production in China, a claim not independently verified. In 2026 it repositioned towards large-model inference, presenting brain-inspired supernodes that sit beside GPU servers and take over feed-forward and mixture-of-experts layers (潮新闻, WAIC 2026). Sourcing is thinner than for peers; no IPO tutoring filing was reported in the sources reviewed."
+      what_it_designs: "KA200 is a many-core chip that keeps memory next to each core and processes events only when they occur, so it can run both standard deep-learning models and spiking neural networks. Lynxi sells it on HP-series cards (such as HP640), edge boxes, and LynAInfra racks that sit beside GPU servers and take over feed-forward and mixture-of-experts layers in large-model inference."
+    sources:
+      - url: "https://tidenews.com.cn/news.html?id=3507305"
+        title: "类脑智算超节点站上风口，脑启社区携全栈成果亮相WAIC (潮新闻)"
+        date: "2026-07-21"
+      - url: "https://www.36kr.com/p/2568941971824520"
+        title: "类脑芯片：人造电子大脑 (36氪)"
+        date: "2023-12-20"
+      - url: "https://pitchhub.36kr.com/project/1678558076449800"
+        title: "灵汐科技 company and funding profile (36氪 PitchHub database)"
+
+  - id: jaguar-microsystems
+    name_en: "Jaguar Microsystems (Yunbao Intelligence)"
+    name_zh: "深圳云豹智能股份有限公司"
+    name_pinyin: "Shēnzhèn Yúnbào Zhìnéng Gǔfèn Yǒuxiàn Gōngsī"
+    category: "Fabless"
+    listing_stage: "Application filed"
+    founded: 2020
+    location: {city: "Shenzhen", province: "Guangdong", lat: 22.55, lon: 113.93}
+    product_focus: "Data processing units (DPUs) for cloud data centres: Yunxiao full-function DPU and Fengchi AI DPU series offloading networking, storage, virtualisation, security and RDMA from server CPUs"
+    design_scope: "Full DPU SoC design with programmable packet-processing and RDMA engines, plus the DDK software framework; 800Gbps and 1.6Tbps generations in development"
+    node_sophistication: "6nm SoC in mass production per 投资界; foundry not disclosed in the sources opened"
+    entity_list: {status: false, date_added: null, list: null}
+    design_score: {ip_ownership: 3, design_completeness: 4, domain_difficulty: 4, market_readiness: 4}
+    score_notes:
+      domain_difficulty: "A 400Gbps programmable DPU SoC on 6nm with hardware RDMA, storage and security offload is high-performance networking silicon."
+      ip_ownership: "Packet-processing and offload engines are its own design, but DPUs of this class typically license CPU cores and high-speed SerDes, and the press reports opened do not say otherwise."
+      design_completeness: "Two 400Gbps DPU SoCs (Yunxiao 1.0 and Fengchi 2.0) taped out on 6nm and in or entering mass production, with 800Gbps parts in development."
+      market_readiness: "H1 2026 revenue of ¥940 million and more than 130,000 DPU SoCs shipped by end-August 2026 show volume, but 97.86% of H1 revenue came from Tencent and losses continue."
+    last_verified: "2026-11-27"
+    narrative:
+      significance: "The leading Chinese merchant DPU maker, and largely a Tencent supply arrangement. Co-founder and CEO Xiao Qiyang, a Stanford EE PhD who co-founded RMI and ran Broadcom's Greater China business until 2015, set it up in Shenzhen in August 2020; he and Zhang Xueli are the actual controllers. Tencent is the largest shareholder at about 19.78% (投资界). Other investors include Sequoia China, Shenzhen Capital Group, 五源资本, Temasek, NIO Capital and 中芯聚源; the Shenzhen municipal and Bao'an district guidance funds joined its B round and three Hangzhou state investors (杭州产投, 杭实资管, 萧山资本) came in during 2025. A late-2025 round valued it at over ¥14 billion. It filed for tutoring with the CSRC Shenzhen bureau at the start of 2026, and the SZSE accepted its ChiNext application on 30 June 2026 under the fourth listing standard, seeking ¥3.035 billion; it had completed two rounds of inquiry by late October 2026. Prospectus figures: revenue ¥0.17 million (2023), ¥36.36 million (2024), ¥369.89 million (2025) and ¥939.89 million (H1 2026); net losses of ¥667 million, ¥610 million, ¥1.189 billion and ¥235 million. Tencent took 95.22% of 2025 revenue and 97.86% in H1 2026."
+      what_it_designs: "DPUs: network-attached SoCs that sit in cloud servers and take over networking, storage, virtualisation, security and low-latency RDMA so that CPUs and GPUs do useful work. Yunxiao 1.0 (400Gbps, full-function) is in mass production and Fengchi 2.0 (400Gbps AI DPU) is ramping; Yunxiao 2.0 (800Gbps), Fengchi 2.5 (800Gbps) and Fengchi 3.0 (1.6Tbps) are in development."
+    sources:
+      - url: "https://finance.ifeng.com/c/8xc3kV82e8U"
+        title: "云豹智能创业板IPO完成两轮问询，募资近六成用于补流和薪资 (凤凰网财经)"
+        date: "2026-10-29"
+      - url: "https://news.pedaily.cn/202607/566155.shtml"
+        title: "腾讯重仓，云豹智能要去IPO了 (投资界)"
+        date: "2026-07-12"
+      - url: "https://wallstreetcn.com/articles/3763615"
+        title: "云豹智能正式启动A股IPO进程，冲刺'国产DPU第一股' (华尔街见闻)"
+        date: "2026-01-19"
+      - url: "https://m.jiemian.com/article/15139426.html"
+        title: "云豹智能冲刺IPO：两年半收入增长超5000倍，腾讯撑起近98%收入 (界面新闻)"

@@ -32,6 +32,7 @@ General-purpose CPUs on its own LoongArch ISA and LA664 cores for government, st
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | General-purpose CPUs for government, industrial, and (increasingly) consumer use |
 | **Node Sophistication** | Not confirmed at leading-edge nodes; primarily mature-node CPU production |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

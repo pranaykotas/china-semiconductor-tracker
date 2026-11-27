@@ -32,6 +32,7 @@ High-precision ADC/AFE, health-sensing (BIA/PPG) and haptic SoCs, PC embedded co
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | Precision ADC/AFE + MCU platform: health-sensing SoCs (BIA/PPG), force-touch HMI SoCs, PC embedded controllers (EC/SuperIO/PD, Thunderbolt), BMS, HarmonyOS ecosystem chips |
 | **Node Sophistication** | Mature mixed-signal nodes (not disclosed); 24-bit sigma-delta ADC resolving signals down to 21nV |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

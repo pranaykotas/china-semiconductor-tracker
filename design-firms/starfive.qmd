@@ -1,0 +1,70 @@
+---
+title: "StarFive Technology · 上海赛昉科技有限公司"
+subtitle: "Fabless"
+description: "Incorporated in the Shanghai free-trade zone on 24 August 2018 and majority-owned through StarFive (Hong Kong) Limited, StarFive began as the China arm of …"
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-starfive.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-starfive.png"
+---
+
+**Chinese name:** 上海赛昉科技有限公司 (Shànghǎi Sàifǎng Kējì Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+Incorporated in the Shanghai free-trade zone on 24 August 2018 and majority-owned through StarFive (Hong Kong) Limited, StarFive began as the China arm of US RISC-V firm SiFive before taking its own brand. Disclosed rounds, all of undisclosed size, are: an A round in October 2019 (MiraclePlus, 成为资本); an A+ in August 2021 that included 国科投资, the state-backed China Internet Investment Fund (中国互联网投资基金), China Mobile, CICC Capital and Shunde 科创集团; a strategic investment from Baidu in March 2023; and a February–March 2025 investment from the government-owned Hong Kong Investment Corporation (港投公司), per 36氪. Cumulative funding was reported at over ¥1 billion. It has since shifted weight to Hong Kong: in November 2025 it launched the Lion Rock data-centre management chip, backed by HKIC and Peter Lee Ka-kit's family office, with server maker xFusion (超聚变) as first customer, and CEO Xu Tao (徐滔) said it was in pilot production. On 17 November 2026 it said the JH-B100 RISC-V BMC was in mass production and delivered to customers after qualification at several server makers and internet firms (人民财讯). No revenue figures are public.
+:::
+
+## What does this firm design?
+
+Licensable RISC-V CPU cores (Dubhe-70/80/90 and a server-class Dubhe-100), plus its own SoCs: the quad-core JH7110 for single-board computers and embedded Linux, the JH-B100 server BMC with national-cryptography (SM2/3/4) support and OpenBMC software, the Lion Rock data-centre management chip and chips for Hong Kong smart gas meters.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2018 |
+| **Location** | Shanghai, Shanghai Municipality |
+| **Product Focus** | RISC-V CPU IP (Dubhe series) and RISC-V SoCs: the JH7110 multimedia processor, the JH-B100 server baseboard management controller (BMC), the Lion Rock (狮子山芯) data-centre management chip and smart-meter chips |
+| **Node Sophistication** | JH7110 on TSMC 28nm; the JH8100 PC-class chip was announced in 2022 for 12nm with tape-out planned for Q2 2023, and no volume shipment has been reported; nodes for JH-B100 and Lion Rock not disclosed |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (7 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Application-class RISC-V CPU cores and server management SoCs are demanding CPU work, though BMCs and meter chips are not leading-edge compute.
+- **IP ownership 3/5:** Owns its Dubhe RISC-V cores and JH-B100 uses a self-developed core, but the JH7110 that built its developer base runs licensed SiFive U74 cores and an Imagination GPU.
+- **Design completeness 3/5:** Several full-chip tape-outs (JH7100, JH7110 at 28nm, JH-B100, Lion Rock), but the 12nm PC-class JH8100 has not been shown in volume.
+- **Market readiness 3/5:** JH7110 boards sell to developers, its meter chip has shipped over 6 million units (界面) and JH-B100 entered mass production in November 2026, but revenue is undisclosed.
+
+## Sources
+
+- [赛昉科技 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1679760891663113)
+- [赛昉科技在港发布狮子山芯 (界面新闻)](https://m.jiemian.com/article/13678715.html) (25 Nov 2025)
+- [赛昉科技：昉·惊鸿-B100已实现量产并交付客户 (人民财讯 via 证券之星)](https://wap.stockstar.com/detail/KX2026111700017824) (17 Nov 2026)
+- [赛昉科技在COMPUTEX 2026展出RISC-V服务器BMC芯片JH-B100 (IT之家)](https://www.ithome.com/0/960/923.htm) (06 Jun 2026)
+- [StarFive Announced 2 High-Performance RISC-V Products: JH7110 SoC and VisionFive 2 SBC (RISC-V International, company announcement)](https://riscv.org/blog/starfive-announced-2-high-performance-risc-v-products-jh7110-soc-and-visionfive-2-sbc-starfive/) (29 Aug 2022)
+- [赛昉科技发布惊鸿8100 (芯智讯, reprinted on 凤凰网)](https://i.ifeng.com/c/8LMbHEgyVVQ) (30 Nov 2022)
+- [StarFive JH7110 RISC-V processor specifications released (CNX Software)](https://www.cnx-software.com/2022/08/29/starfive-jh7110-risc-v-processor-specifications/) (29 Aug 2022)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for StarFive Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20StarFive%20Technology&firm-name=StarFive%20Technology%20%E4%B8%8A%E6%B5%B7%E8%B5%9B%E6%98%89%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

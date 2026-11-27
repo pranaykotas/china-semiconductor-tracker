@@ -32,6 +32,7 @@ Car-grade SRAM, DRAM and NOR Flash, MIPS/RISC-V AIoT and video SoCs, automotive 
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Automotive/industrial memory via ISSI (storage line ¥29.11亿, 61.4% of 2025 revenue: SRAM, niche DRAM, NOR Flash), MIPS/RISC-V AIoT and video SoCs (compute ¥12.93亿), analog and interconnect chips (LED drivers, LIN/CAN; ¥5.06亿) |
 | **Node Sophistication** | DRAM on 20nm/18nm/16nm processes in volume (DDR3/DDR4/LPDDR4); 3D DRAM wafer starts delayed by DRAM foundry capacity shortages (H1 2026 report); SoC nodes not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

@@ -32,6 +32,7 @@ Data-centre GPGPU chips and cards (曦云C training/inference, 曦思N inference
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Full-stack GPGPU: 曦云C training/inference (C500/C600, C700 in dev), 曦思N inference, 曦索X scientific compute, 曦彩G graphics |
 | **Node Sophistication** | C500 N7-equivalent + HBM2e; C600 domestic advanced node + HBM; C700 targeting ~H100-level (per company statements relayed by 21经济, exact node undisclosed) |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

@@ -1,0 +1,66 @@
+---
+title: "Lynxi Technologies · 北京灵汐科技有限公司"
+subtitle: "Fabless"
+description: "China's main commercial vehicle for brain-inspired computing, a field in which Tsinghua's Tianjic chip made the cover of Nature in 2019."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-lynxi.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-lynxi.png"
+---
+
+**Chinese name:** 北京灵汐科技有限公司 (Běijīng Língxī Kējì Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+China's main commercial vehicle for brain-inspired computing, a field in which Tsinghua's Tianjic chip made the cover of Nature in 2019. Lynxi was registered in Haidian, Beijing, on 15 January 2018 (legal representative 祝夭龙); Tsinghua Holdings (清华控股) and 华控基石 were in its August 2018 angel round. Per the 36氪 deal database it raised a Pre-A (March 2021), an A of several hundred million yuan led by GF Xinde (广发信德, April 2021) and an A+ (August 2021) with 松禾资本 and others; no later round has been reported by mainstream outlets, a long gap for a chip firm and a sign of either quiet private funding or constrained capital. Its KA200 is described by 潮新闻 as the only brain-inspired chip in commercial mass production in China, a claim not independently verified. In 2026 it repositioned towards large-model inference, presenting brain-inspired supernodes that sit beside GPU servers and take over feed-forward and mixture-of-experts layers (潮新闻, WAIC 2026). Sourcing is thinner than for peers; no IPO tutoring filing was reported in the sources reviewed.
+:::
+
+## What does this firm design?
+
+KA200 is a many-core chip that keeps memory next to each core and processes events only when they occur, so it can run both standard deep-learning models and spiking neural networks. Lynxi sells it on HP-series cards (such as HP640), edge boxes, and LynAInfra racks that sit beside GPU servers and take over feed-forward and mixture-of-experts layers in large-model inference.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2018 |
+| **Location** | Beijing, Beijing Municipality |
+| **Product Focus** | Brain-inspired (neuromorphic) computing chips (Lingqi KA200), HP-series accelerator cards, edge terminals and LynAInfra supernodes that offload feed-forward and mixture-of-experts layers of large-model inference from GPUs |
+| **Node Sophistication** | Undisclosed for KA200; foundry not named |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (3 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** A many-core chip running spiking and conventional networks together, scaled to inference supernodes, is demanding AI architecture work, though KA200 is a mid-scale part.
+- **IP ownership 4/5:** KA200's brain-inspired many-core architecture is its own design; whether CPU or interface blocks are licensed is not disclosed.
+- **Design completeness 3/5:** One commercial chip generation (KA200, about 250,000 neurons and 25 million synapses at about 12W) is in production and sold on several board and system products, but no successor chip has been publicly taped out.
+- **Market readiness 2/5:** Deployments are reported in pilots across transport, power inspection, ports and a telecom operator's computing centre, but no revenue, volumes or funding since 2021 have been disclosed.
+
+## Sources
+
+- [类脑智算超节点站上风口，脑启社区携全栈成果亮相WAIC (潮新闻)](https://tidenews.com.cn/news.html?id=3507305) (21 Jul 2026)
+- [类脑芯片：人造电子大脑 (36氪)](https://www.36kr.com/p/2568941971824520) (20 Dec 2023)
+- [灵汐科技 company and funding profile (36氪 PitchHub database)](https://pitchhub.36kr.com/project/1678558076449800)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Lynxi Technologies**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Lynxi%20Technologies&firm-name=Lynxi%20Technologies%20%E5%8C%97%E4%BA%AC%E7%81%B5%E6%B1%90%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

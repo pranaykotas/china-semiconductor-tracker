@@ -1,0 +1,67 @@
+---
+title: "Axera · 爱芯元智半导体股份有限公司"
+subtitle: "Fabless"
+description: "Founded in May 2019 in Ningbo by Qiu Xiaoxin (仇肖莘), who left the CTO post at Unisoc after about 15 years at Broadcom; CEO Sun Weifeng (孙微风), ex-HiSilicon, …"
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-axera.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-axera.png"
+---
+
+**Chinese name:** 爱芯元智半导体股份有限公司 (Àixīn Yuánzhì Bàndǎotǐ Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+Founded in May 2019 in Ningbo by Qiu Xiaoxin (仇肖莘), who left the CTO post at Unisoc after about 15 years at Broadcom; CEO Sun Weifeng (孙微风), ex-HiSilicon, joined in 2024. It raised about ¥3.63 billion over six rounds (¥10.63 billion valuation after a May 2025 Series C) from Will Semiconductor-linked 韦豪创芯 (the largest outside holder), Qiming, Meituan, Tencent and Lenovo Star, with Chongqing state funds (两江投资, 重庆产业投资母基金) and Ningbo Zhenhai's fund also holding stakes. It listed on the HKEX Main Board (00600) on 10 February 2026 at HK$28.20, raising about HK$2.96 billion, with Will Semiconductor, Youngor and Desay SV among cornerstones. Revenue was ¥4.73亿 in 2024 and ¥5.62亿 in 2025 (+18.8%, gross margin 21.6%), when it shipped 86 million SoCs including 630,000 automotive chips. H1 2026 revenue was ¥4.02亿 (+181.8%) with a gross margin of 29.0% and a loss of ¥6.88亿. CIC (灼识咨询), cited in the prospectus, ranks it first by 2024 shipments in mid-to-high-end vision edge AI chips and second among domestic intelligent-driving SoC suppliers.
+:::
+
+## What does this firm design?
+
+SoCs that run neural networks at the edge: camera chips with AI image processing for night and low-light video, ADAS processors for L2/L2+ driving and the M97 for urban navigation assistance, and 8850-series chips for local inference (72 TOPS INT4). It also sells the Pulsar2 model-compilation toolchain.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2019 |
+| **Location** | Ningbo, Zhejiang |
+| **Product Focus** | Edge AI SoCs: vision-terminal chips for cameras (AX620/AX630C 'Black Light' and AX520C series), ADAS chips for cars (M55H, M57, M76H; M97 and M95 sampling) and the 8850 edge-inference series |
+| **Node Sophistication** | Process nodes and foundry not disclosed in sources opened; the company describes M97, M95 and its next AI chips (taped out 2026) only as 'advanced-process' SoCs |
+| **Listing Stage** | Listed |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (4 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Automotive ADAS SoCs and edge AI inference chips with in-house image processing sit in the high-performance AI band, below data-centre accelerators.
+- **IP ownership 3/5:** The NPU, AI-ISP and toolchain are in-house, but nothing opened shows its own CPU cores, so a mix (3), in line with Black Sesame.
+- **Design completeness 4/5:** Dozens of SoC models across several generations in volume, and two new automotive chips (M97 in February, M95 in July 2026) back from the fab and lit up.
+- **Market readiness 4/5:** About 86 million SoCs shipped in 2025 and ¥5.62亿 revenue, rising 181.8% to ¥4.02亿 in H1 2026, but still loss-making and 85% dependent on camera chips.
+
+## Sources
+
+- [爱芯元智半年度业绩解读：收入同比增181.8% (爱集微, based on the HKEX interim results announcement)](https://www.laoyaoba.com/n/1101089) (06 Sep 2026)
+- [爱芯元智(0600.HK) 公司点评：高端启新，智驱全球 (中邮证券, on FY2025 results)](https://pdf.dfcfw.com/pdf/H3_AP202604291821741846_1.pdf) (29 Apr 2026)
+- [爱芯元智港交所上市 (科创板日报 / 财联社)](https://www.cls.cn/detail/2286129) (10 Feb 2026)
+- [爱芯元智IPO: prospectus figures, shareholders and products (智能车参考, via 36氪)](https://www.36kr.com/p/3676853665489795) (10 Feb 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Axera**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Axera&firm-name=Axera%20%E7%88%B1%E8%8A%AF%E5%85%83%E6%99%BA%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

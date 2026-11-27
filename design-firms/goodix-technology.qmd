@@ -32,6 +32,7 @@ Fingerprint sensors (in-house ultrasonic sensors on a CMOS sensor architecture w
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | Fingerprint (ultrasonic, optical in-display, capacitive), touch and display-driver, audio, security and Bluetooth LE chips |
 | **Node Sophistication** | Not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

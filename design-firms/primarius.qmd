@@ -32,6 +32,7 @@ EDA tools (device characterisation and compact modelling, SPICE simulation, memo
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | EDA for device-level design and characterization (SPICE modeling, TCAD, memory/compound-semiconductor flows) plus test/verification systems; since 2026, a large semiconductor-IP portfolio via the 锐成芯微 acquisition |
 | **Node Sophistication** | Not applicable — an EDA software and IP vendor; tools qualified across mature-to-advanced domestic nodes |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

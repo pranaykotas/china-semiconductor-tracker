@@ -32,6 +32,7 @@ Graphics/display processors for avionics and 信创 desktops, JM11 virtualisatio
 | **Location** | Changsha, Hunan |
 | **Product Focus** | Military/avionics graphics processors (JM5400, JM7, JM9), JM11 GPUs for cloud desktop and GIS, 景宏 AI modules/servers; CH37 edge-AI SoC (64 TOPS INT8) via controlled subsidiary 无锡诚恒微电子 |
 | **Node Sophistication** | Process nodes not disclosed in filings; JM9 and JM11 fabricated domestically at undisclosed nodes |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

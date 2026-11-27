@@ -1,0 +1,68 @@
+---
+title: "Guangbenwei Technology · 光本位智能科技（上海）有限公司"
+subtitle: "Fabless"
+description: "The most richly valued of China's young photonic-computing firms, priced well ahead of evidence."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-guangbenwei.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-guangbenwei.png"
+---
+
+**Chinese name:** 光本位智能科技（上海）有限公司 (Guāngběnwèi Zhìnéng Kējì (Shànghǎi) Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+The most richly valued of China's young photonic-computing firms, priced well ahead of evidence. It was set up in Shanghai's Zhangjiang area in April 2022 by two 1990s-born founders: Cheng Tangsheng, who trained under Oxford materials scientist Harish Bhaskaran, a pioneer of phase-change photonic computing, leads R&D; Xiong Yinjiang, founder and chairman, runs operations and sales. A December 2024 round was led by 锦秋基金 and a June 2025 round by 敦鸿资产, with Pudong's angel mother fund, Suzhou's future-industry angel fund and 张江科投 co-investing (36氪). In late August 2026 it disclosed several rounds over the previous year totalling 'several billion yuan' at a post-money valuation near ¥20 billion, from state platforms 国投先导, 上海科投 and 申能诚毅 plus Geely Capital and SenseTime's Guoxiang Capital (新华财经, 钛媒体). It says it has delivered more than ten optical computing systems to dozens of customers, including intelligent-computing centres, and in May 2026 joined 东方天算 to develop an optical computing satellite payload (科技日报). Revenue is undisclosed; 'world-first' claims are the company's own.
+:::
+
+## What does this firm design?
+
+Photonic chips that perform matrix multiplication with light, storing weights in phase-change material cells on silicon waveguides so data need not shuttle to memory. Chip scale has grown from 128x128 to 256x256 matrices, with 512x512 in design and a glass-substrate variant shown at WAIC 2026. It packages these into optoelectronic compute cards and inference systems and also sells optical interconnect.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2022 |
+| **Location** | Shanghai, Shanghai Municipality |
+| **Product Focus** | Photonic in-memory computing chips that combine silicon photonics with phase-change materials (PCM), optoelectronic compute cards and systems for AI inference, and optical interconnect |
+| **Node Sophistication** | Silicon photonics with heterogeneously integrated PCM; process and foundry undisclosed |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (5 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2/5 | Design completeness 2, market readiness 2 |
+
+**Why these scores**
+
+- **Domain difficulty 5/5:** Integrating phase-change materials on silicon photonics so that light both stores weights and computes is research-frontier (5) device and chip design.
+- **IP ownership 4/5:** The PCM photonic-computing approach comes from co-founder Cheng Tangsheng's work under Oxford's Harish Bhaskaran and is designed in house; foundry processes are external.
+- **Design completeness 2/5:** Matrix-compute chips of 128x128 (June 2024) and 256x256 (July 2026) have been taped out, but these are test-scale photonic cores rather than complete product families.
+- **Market readiness 2/5:** It claims more than ten optical computing systems delivered, dozens of customers and orders and letters of intent worth hundreds of millions of yuan, but revenue is undisclosed and volume chip production has not begun.
+
+## Sources
+
+- [光本位科技完成数十亿元融资 光计算系统已实现规模交付 (新华财经)](https://www.cnfin.com/gs-lb/detail/20260902/4463834_1.html) (02 Sep 2026)
+- [光本位科技完成数十亿元融资，估值达到近200亿元 (钛媒体)](https://www.tmtpost.com/8120301.html) (28 Aug 2026)
+- [上海启动全球首颗光计算卫星研制，构建天基计算体系化能力 (科技日报)](https://www.stdaily.com/web/gdxw/2026-05/17/content_517794.html) (17 May 2026)
+- [光计算系统解决方案商「光本位」半年完成两轮融资，获两地国资加持 (36氪)](https://eu.36kr.com/zh/p/3368264662025984) (07 Jul 2025)
+- [高瓴创投、上海未来产业基金押注 光计算芯片企业奇算光启落地亿元级天使加轮 (科创板日报 / 财联社)](https://www.cls.cn/detail/2450547) (10 Aug 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Guangbenwei Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Guangbenwei%20Technology&firm-name=Guangbenwei%20Technology%20%E5%85%89%E6%9C%AC%E4%BD%8D%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

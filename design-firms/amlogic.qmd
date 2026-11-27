@@ -32,6 +32,7 @@ China's most globally embedded video-SoC designer: its chips run operator boxes 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Smart set-top-box and smart-TV SoCs (S/T lines), AIoT, smart-vision (C line) and Wi-Fi/Bluetooth (W line); partnerships with nearly 270 operators worldwide |
 | **Node Sophistication** | 6nm in mass production (nearly 9M 6nm chips shipped in 2025; company expects over 30M in 2026); company says it was first to launch a 6nm STB SoC on Armv9 (2024) |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

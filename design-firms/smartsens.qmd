@@ -32,6 +32,7 @@ CMOS image sensors from 1MP to 200MP for security/AIoT, smartphones, automotive 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | CMOS image sensors for security/AIoT, smartphone, automotive and machine vision |
 | **Node Sophistication** | Specialty CIS processes including stacked BSI; 50MP flagship sensors (SC585XS/SC595XS/SC5A5XS, pixels up to 1.6µm), a 200MP 0.61µm sensor (SCC80XS, October 2025) and the SCC62HS 200MP sensor on its domestic stacked-BSI platform (H1 2026); the company says its high-end products have a fully domestic production flow; nm not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

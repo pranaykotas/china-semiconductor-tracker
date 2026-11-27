@@ -32,6 +32,7 @@ Automotive-grade AI SoCs (the Journey series, with its own BPU neural-processing
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Automotive-grade AI processors for intelligent driving and ADAS |
 | **Node Sophistication** | Not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

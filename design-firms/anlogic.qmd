@@ -32,6 +32,7 @@ Reconfigurable logic (FPGA/FPSoC) for telecom, industrial, data-centre, automoti
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | FPGA/FPSoC (ELF, Eagle, Phoenix/Fenghuang lines) + in-house FPGA EDA toolchain |
 | **Node Sophistication** | Domestic 28nm FPGAs and 'advanced-process' high-performance FPGAs both in volume delivery in 2025 (2025 annual report); the ¥12.62亿 placement completed in September 2026 (¥25.49/share, 22 placees) funds a 先进工艺平台超大规模FPGA project with a three-year build period |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

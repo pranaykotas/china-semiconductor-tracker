@@ -1,0 +1,66 @@
+---
+title: "Lightelligence (Shanghai Xizhi Technology) · 上海曦智科技股份有限公司"
+subtitle: "Fabless"
+description: "The first Chinese photonic-computing start-up to list, and a test of whether optical computing can earn revenue."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-lightelligence.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-lightelligence.png"
+---
+
+**Chinese name:** 上海曦智科技股份有限公司 (Shànghǎi Xīzhì Kējì Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+The first Chinese photonic-computing start-up to list, and a test of whether optical computing can earn revenue. Its technology traces to a 2017 Nature Photonics paper by founder and chairman Shen Yichen, an MIT PhD; the Shanghai operating company was incorporated on 27 February 2018 and converted to a joint-stock company in July 2025. Backers before the IPO included 真格基金, 五源资本 and 百度风投 (2018 Series A), 经纬创投 and Tencent (2021), and Sequoia China, Tencent, Baidu, 中科创星 and China Mobile in a ¥1.265 billion Series C (March 2024), followed by Shanghai state-linked 浦东创投 in a ¥300 million C+ (April 2025), per IT桔子. It listed on the HKEX Main Board (1879) under Chapter 18C on 28 April 2026 at HK$183.2, raising HK$2.38 billion net, and closed up 383% on debut (China Daily). FY2025 revenue was about ¥106 million. H1 2026 revenue was ¥79.78 million (+284%), of which ¥60.70 million came from optical interconnect and ¥19.08 million from optical computing; the reported loss of ¥3.26 billion was mostly a non-cash preferred-share revaluation, and cash stood at ¥2.86 billion on 30 June 2026.
+:::
+
+## What does this firm design?
+
+Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU supernode deployed in a cluster of several thousand GPUs in 2026, and near- and co-packaged optical engines (3.2T NPO taped out, 6.4T in development). Optical computing: PACE 2, a hybrid photonic-electronic accelerator for vision and Ising-type optimisation, and PACE 3, aimed at large-model inference.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2018 |
+| **Location** | Shanghai, Shanghai Municipality |
+| **Product Focus** | Optoelectronic computing: silicon-photonics optical interconnect for GPU scale-up clusters (LightSphere X optical circuit switching, NPO and CPO engines) and photonic matrix-multiply accelerators (PACE 2, PACE 3 in development) |
+| **Node Sophistication** | Undisclosed; photonic chips use silicon-photonics processes where geometry matters less than device design; PACE 3 PIC returned from fabrication in 2026, 3.2T NPO PIC taped out |
+| **Listing Stage** | Listed |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (3 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 5/5:** Co-designing photonic and electronic chips for optical matrix multiplication and terabit-class GPU interconnect is frontier (5) work.
+- **IP ownership 4/5:** PIC and EIC designs rest on its own oNOC, oNET and oMAC technologies traced to Shen Yichen's MIT research; foundry process design kits and any licensed SerDes are not disclosed.
+- **Design completeness 4/5:** Several photonic products taped out and shipping (PACE 2 since March 2025, OCS silicon-photonics PIC in mass production), with 3.2T NPO taped out and PACE 3 back from fab.
+- **Market readiness 3/5:** H1 2026 revenue of ¥79.78 million (+284%), three-quarters from optical interconnect, and an adjusted loss of ¥147 million show early commercial delivery rather than scale.
+
+## Sources
+
+- [Shanghai Xizhi Technology Co., Ltd. Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100256.pdf) (21 Aug 2026)
+- [Lightelligence jumps 383% on Hong Kong debut (China Daily HK)](https://www.chinadailyhk.com/article/632699) (28 Apr 2026)
+- [六家追光者：中国光子计算创业的来时路与未竟局 (IT桔子, via 虎嗅)](https://www.huxiu.com/article/4861559.html) (26 May 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Lightelligence (Shanghai Xizhi Technology)**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Lightelligence%20%28Shanghai%20Xizhi%20Technology%29&firm-name=Lightelligence%20%28Shanghai%20Xizhi%20Technology%29%20%E4%B8%8A%E6%B5%B7%E6%9B%A6%E6%99%BA%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

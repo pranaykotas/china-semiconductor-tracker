@@ -32,6 +32,7 @@ Full-function GPUs for AI training and inference, graphics rendering and video, 
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Consumer and data-center GPUs |
 | **Node Sophistication** | Designed for leading-edge nodes; fabrication access constrained by its Entity List status |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

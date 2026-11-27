@@ -1,0 +1,67 @@
+---
+title: "Xiangdixian Computing Technology · 象帝先计算技术（重庆）有限公司"
+subtitle: "Fabless"
+description: "A cautionary case among China's GPU start-ups."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-xiangdixian.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-xiangdixian.png"
+---
+
+**Chinese name:** 象帝先计算技术（重庆）有限公司 (Xiàngdìxiān Jìsuàn Jìshù (Chóngqìng) Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+A cautionary case among China's GPU start-ups. Founded in Liangjiang New Area, Chongqing in September 2020 by Tang Zhimin (唐志敏), who led the Loongson CPU project at the Chinese Academy of Sciences' Institute of Computing Technology and was president of Hygon, it raised over ¥2 billion and was valued at about US$2.17 billion on a 2024 Chongqing unicorn list. A valuation-adjustment (对赌) clause promised a ¥500 million B round; when it failed, investor 江苏中德商贸产业投资基金 sued and the company's accounts were frozen. At an all-hands meeting on 30 August 2024 Tang announced a cash crisis and a 'dormant state'; most of roughly 400 remaining staff (from a peak of over 700) were let go with wages for July and August unpaid (界面). The company denied it had dissolved. It recovered partly: a strategic round of several hundred million yuan led by A-share-listed Anfu Technology (安孚科技) in February 2025; an IPO advisory agreement with China Securities (中信建投) on 20 April 2026; and a new round on 9 May 2026 co-led by Wise Road Capital (智路资本) and 钧鑫投资, with 粤港基金 joining, to fund its next-generation 神农 (Shennong) GPUs. It plans to become a joint-stock company in 2026 before filing. No revenue is public.
+:::
+
+## What does this firm design?
+
+Discrete GPUs and graphics cards. Tianjun 1 (2022) has 16GB GDDR6 and 4.8 TFLOPS FP32; Tianjun 2 (2023) targets industrial and edge use. Fuxi A0 is for high-end rendering and B0 for low-power edge AI in robots and AI PCs. It also sells X1900 servers and XDX130 cards; Shennong is next.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2020 |
+| **Location** | Chongqing, Chongqing Municipality |
+| **Product Focus** | Graphics and general-purpose GPUs for domestic PCs, workstations, servers and edge devices (天钧 Tianjun 1 and 2; Fuxi-architecture A0 and B0) |
+| **Node Sophistication** | Process nodes and foundry not disclosed in sources opened |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (4 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Desktop-class graphics GPUs with GDDR6 and modern graphics APIs (Vulkan 1.3, OpenGL 4.6) are hard designs, though below data-centre AI GPUs.
+- **IP ownership 4/5:** Claims its own GPU architecture (Tianjun, then Fuxi) built by a team from Hygon, Loongson, NVIDIA and AMD; this rests on company statements.
+- **Design completeness 3/5:** At least two GPUs (Tianjun 1 in 2022, Tianjun 2 in 2023) and Fuxi-generation parts are reported as taped out and produced, all at undisclosed nodes.
+- **Market readiness 2/5:** Claims batch card deliveries, but disclosed no revenue, nearly collapsed in 2024 with months of unpaid wages and frozen accounts, and is only now refinancing.
+
+## Sources
+
+- [国产GPU独角兽象帝先否认全员解散，公司“重整”前景不明 (界面新闻)](https://www.jiemian.com/article/11659632.html) (02 Sep 2024)
+- [象帝先签约中信建投启动上市准备 (芯东西, via 凤凰网)](https://tech.ifeng.com/c/8sVbRa2hRaY) (21 Apr 2026)
+- [“起死回生”后，百亿GPU独角兽要IPO了 (猎云网, via 36氪)](https://www.36kr.com/p/3779305254556676) (23 Apr 2026)
+- [象帝先完成新一轮融资首批签约 (界面新闻, via 东方财富)](https://finance.eastmoney.com/a/202605093732230235.html) (09 May 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Xiangdixian Computing Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Xiangdixian%20Computing%20Technology&firm-name=Xiangdixian%20Computing%20Technology%20%E8%B1%A1%E5%B8%9D%E5%85%88%E8%AE%A1%E7%AE%97%E6%8A%80%E6%9C%AF%EF%BC%88%E9%87%8D%E5%BA%86%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

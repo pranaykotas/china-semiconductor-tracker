@@ -32,6 +32,7 @@ Application processors built on licensed Arm cores (octa-core A55, A73+A53 and A
 | **Location** | Zhuhai, Guangdong |
 | **Product Focus** | Smart application processor SoCs, high-performance analog (power management) and wireless connectivity chips for AIoT, automotive, industrial and tablet devices |
 | **Node Sophistication** | Mature nodes typical of consumer/IoT application processors |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

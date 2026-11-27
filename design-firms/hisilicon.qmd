@@ -32,6 +32,7 @@ Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), A
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | Smartphone SoCs (Kirin), server/PC CPUs (Kunpeng), AI accelerators (Ascend), modem/baseband (Balong) |
 | **Node Sophistication** | 7nm-class: TechInsights identified the Kirin 9000S (Mate 60 Pro, August 2023) as made on SMIC's 7nm N+2 process without EUV. The Kirin 9050 series (October 2026) is Huawei's first product use of 'logic folding' (two-layer vertically stacked logic), with a reported density of 238 MTr/mm²; no smaller lithography node is claimed |
+| **Listing Stage** | Unlisted |
 | **Entity List** | Yes — US Commerce BIS |
 | **Last Verified** | 26 Nov 2026 (7 sources) |
 

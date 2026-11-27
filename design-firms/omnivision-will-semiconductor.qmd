@@ -32,6 +32,7 @@ CMOS image sensors for smartphones, cars (the company claims the world's largest
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | CMOS image sensors, analog and display solutions |
 | **Node Sophistication** | Not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

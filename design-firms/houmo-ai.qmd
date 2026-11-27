@@ -1,0 +1,67 @@
+---
+title: "Houmo AI · 后摩智能科技股份有限公司"
+subtitle: "Fabless"
+description: "One of the better-funded Chinese bets that compute-in-memory can beat conventional accelerators on energy per inference."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-houmo-ai.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-houmo-ai.png"
+---
+
+**Chinese name:** 后摩智能科技股份有限公司 (Hòumó Zhìnéng Kējì Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+One of the better-funded Chinese bets that compute-in-memory can beat conventional accelerators on energy per inference. Wu Qiang, a Princeton computer-science PhD who worked at Intel, AMD and Facebook and was CTO of Horizon Robotics, founded it in Beijing in late 2020. Early investors include Sequoia China, Matrix Partners China and Qiming, with Lenovo Capital in from the angel round; China Chengtong's mixed-ownership reform fund and a China Mobile-affiliated fund are among state-linked holders (36氪). Its first product, the Hongtu H30 automotive chip (May 2023), was sampled to early customers, but the company has since pivoted to on-device large-model inference. It converted from 北京后摩智能科技有限公司 to a joint-stock company in April 2026, a usual step before an IPO, and in early November 2026 announced a Series B of 'several billion yuan' from industrial, state and international investors whose names were not published. It says the M50 had more than 150 product design wins by end-August 2026; Lenovo's Kaitian P7 uses it. Revenue and design-win figures are company claims and unaudited.
+:::
+
+## What does this firm design?
+
+The Manjie M50 (July 2025) is a digital SRAM compute-in-memory inference chip rated at 160 TOPS INT8 at about 10W, with up to 48GB of memory, for AI PCs, terminals and robots running local language models. The earlier Hongtu H30 was a 256 TOPS, 35W automotive chip on 12nm. A20, its first 3D CIM chip, and the next-generation M6X are in development or early production.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2020 |
+| **Location** | Beijing, Beijing Municipality |
+| **Product Focus** | SRAM-based digital compute-in-memory (CIM) AI chips for on-device and edge large-model inference (Manjie M50) and, earlier, autonomous driving (Hongtu H30) |
+| **Node Sophistication** | H30 on 12nm (2023, foundry not named in the source opened); node and foundry for M50 and A20 undisclosed |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (4 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** A 160 TOPS edge inference SoC built on digital SRAM compute-in-memory is high-performance AI silicon, though it targets edge rather than data-centre training.
+- **IP ownership 4/5:** The compute core is its own CIM microarchitecture (Tianshu, then Tianxuan); whether the host CPU and interfaces are licensed is not disclosed.
+- **Design completeness 3/5:** At least two full SoCs taped out (H30 at 12nm in 2023, M50 in 2025) and a 3D CIM chip (A20) said to be in production, but no repeated leading-node families.
+- **Market readiness 3/5:** M50 entered mass production after its July 2025 launch and the company claims 150+ design wins and 100+ customers including Lenovo's Kaitian P7, but revenue is undisclosed.
+
+## Sources
+
+- [资金密集涌入“存算一体”芯片 (36氪)](https://eu.36kr.com/zh/p/4056122878907529) (05 Nov 2026)
+- [后摩智能低调完成 B 轮融资，重磅产业资本集体押注，150 多个产品定点加速兑现 (IT之家)](https://www.ithome.com/1/022/182.htm) (04 Nov 2026)
+- [10W功耗掀起160TOPS算力！后摩智能发布首款存算一体芯片漫界M50 端边AI计算迎来破局者 (财联社)](https://www.cls.cn/detail/2097316) (27 Jul 2025)
+- [后摩智能发布存算一体智驾芯片鸿途 H30，最高物理算力 256TOPS (IT之家)](https://www.ithome.com/0/692/588.htm) (15 May 2023)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Houmo AI**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Houmo%20AI&firm-name=Houmo%20AI%20%E5%90%8E%E6%91%A9%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

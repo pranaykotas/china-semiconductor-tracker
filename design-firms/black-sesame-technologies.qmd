@@ -32,6 +32,7 @@ Automotive-grade computing SoCs and the software stacks that go with them: the H
 | **Location** | Wuhan, Hubei |
 | **Product Focus** | Automotive AI computing chips for self-driving and ADAS |
 | **Node Sophistication** | 7nm (Huashan A2000, taped out January 2025; cleared US Commerce/Defense review in January 2026 for global sale, per TrendForce citing ijiwei) |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

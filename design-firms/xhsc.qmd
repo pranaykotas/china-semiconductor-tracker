@@ -32,6 +32,7 @@ General, motor-control, automotive and ultra-low-power 32-bit MCUs (HC32 lines, 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | HC32-family 32-bit MCUs across four lines: general control, motor control, automotive electronics, ultra-low-power; XC-series automotive MCUs |
 | **Node Sophistication** | Mature nodes (undisclosed); XC38 automotive MCU taped out on a 'fully domestic' mature automotive process (node and foundry undisclosed); ISO 26262 ASIL-D process certification (2022) and AEC-Q100 parts since 2019 |
+| **Listing Stage** | Unlisted |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

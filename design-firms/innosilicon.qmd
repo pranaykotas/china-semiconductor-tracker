@@ -32,6 +32,7 @@ Interface IP cores (DDR/LPDDR/GDDR/HBM PHYs, PCIe, SerDes, UCIe, UALink), PCIe s
 | **Location** | Wuhan, Hubei |
 | **Product Focus** | High-speed interface IP (PCIe 3/4/5/6+CXL3.0, GDDR7, HBM3E/4 PHY, LPDDR6, 224G SerDes, UCIe, full UALink suite), 风华 Fenghua GPUs, custom ASIC/chiplet services |
 | **Node Sophistication** | Company says its IP and custom-chip services span foundry processes from 55nm to 5nm; HBM3E/4, UCIe and 224G PHYs imply leading-node enablement. Fenghua GPU process nodes are not disclosed |
+| **Listing Stage** | Unlisted |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

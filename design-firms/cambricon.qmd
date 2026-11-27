@@ -32,6 +32,7 @@ AI accelerator chips (the MLU line) and boards for cloud servers, edge computing
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | AI accelerator chips for cloud training/inference and edge devices |
 | **Node Sophistication** | Not disclosed in filings |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

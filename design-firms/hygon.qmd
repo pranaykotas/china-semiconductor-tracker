@@ -32,6 +32,7 @@ Server, desktop and new edge-side (海光1000 series) x86 CPUs, DCU AI accelerat
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | x86-licensed server/desktop CPUs (C86 3000/5000/7000) + DCU GPGPUs (8000 series, DeepSeek-compatible DTK stack) |
 | **Node Sophistication** | GF 14nm-class licensed lineage; 深算三号 DCU entering domestic first tier ('Hopper-class' claim not officially made — not verified) |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

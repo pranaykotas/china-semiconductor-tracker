@@ -32,6 +32,7 @@ EDA software for analog/mixed-signal, memory, flat-panel display, RF, digital an
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Electronic design automation (EDA) software |
 | **Node Sophistication** | Not applicable — an EDA software vendor |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

@@ -1,0 +1,68 @@
+---
+title: "ESWIN Computing · 北京奕斯伟计算技术股份有限公司"
+subtitle: "Fabless"
+description: "Founded in Beijing in September 2019 by Wang Dongsheng (王东升), who led BOE's founding in 1993 and is the actual controller (indirectly about 31.55%)."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-eswin-computing.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-eswin-computing.png"
+---
+
+**Chinese name:** 北京奕斯伟计算技术股份有限公司 (Běijīng Yìsīwěi Jìsuàn Jìshù Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+Founded in Beijing in September 2019 by Wang Dongsheng (王东升), who led BOE's founding in 1993 and is the actual controller (indirectly about 31.55%). It raised about ¥9 billion over four private rounds, including a ¥3 billion round in June 2023, from investors including IDG, Legend Capital and the state Big Fund Phase II; BOE holds 5.78% indirectly through 北京芯动能. It listed on the HKEX Main Board (01256) on 9 October 2026 at HK$1.55 a share, raising about HK$2.4 billion, after two earlier applications (May 2025, January 2026) lapsed; cornerstones included 合肥建投 and a Tongfu Microelectronics subsidiary. Revenue was ¥17.52亿 (2023), ¥20.25亿 (2024) and ¥24.31亿 (2025), with net losses of ¥18.37亿, ¥15.47亿 and ¥15.16亿. Q1 2026 revenue was ¥4.94亿 (+18.4%) with a loss of ¥3.75亿. BOE took 76.8% of 2024 revenue, falling to 67% in the first nine months of 2025. Computing-chip revenue rose to ¥3.20亿 in 2025 from almost nothing in 2023. Frost & Sullivan, cited in its filing, ranks it China's largest domestic supplier of human-machine interaction chips by 2025 revenue (5.7% share).
+:::
+
+## What does this firm design?
+
+AMOLED display-driver chips (EPD8828, used in Honor phones) and OLED touch controllers (EPH8621); RISC-V multimedia and interconnect chips; the EAM2011 automotive MCU and R520A safety-certified RISC-V core; and EIC77-series RISC-V AI SoCs sold as modules, boards and accelerator cards under its RISAA (RISC-V + AI) platform.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2019 |
+| **Location** | Beijing, Beijing Municipality |
+| **Product Focus** | Display driver and touch (human-machine interaction) chips for smartphones and panels, plus RISC-V SoCs for multimedia, interconnect, automotive MCUs and edge AI computing (EIC77 series) |
+| **Node Sophistication** | Fabbed mainly at SMIC (its core foundry, per prospectus coverage); specific nodes not disclosed in sources opened |
+| **Listing Stage** | Listed |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (5 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Design completeness 4, market readiness 4 |
+
+**Why these scores**
+
+- **Domain difficulty 3/5:** Revenue rests on AMOLED display-driver and OLED touch chips (mixed-signal, 3); its RISC-V AI SoCs are a newer and smaller line.
+- **IP ownership 4/5:** Claims over 20 series of self-developed RISC-V cores and 620+ IP modules (company figures to 31 March 2026), so 4; third-party IP content is not broken out.
+- **Design completeness 4/5:** More than 150 hardware-software products shipped across display, multimedia, automotive MCU and computing lines, though not at leading-edge nodes.
+- **Market readiness 4/5:** ¥24.31亿 revenue in 2025 and an HKEX listing, but heavily dependent on BOE (76.8% of 2024 revenue) and still losing about ¥15亿 a year.
+
+## Sources
+
+- [北京奕斯伟计算技术股份有限公司在港交所主板挂牌上市 (北京经开区 via 国家科技创新中心网)](https://www.ncsti.gov.cn/kjdt/scyq/bjjjjskfq/jkdt/202610/t20261010_257989.html) (10 Oct 2026)
+- [奕斯伟计算启动港股招股，“京东方之父”再创业准备敲钟 (21世纪经济报道)](https://www.21jingji.com/article/20260930/366e8fe3ad11fa90431d50eb8daace2f.html) (30 Sep 2026)
+- [RISC-V chipmaker Eswin clears Hong Kong listing hearing (KrASIA)](https://kr-asia.com/risc-v-chipmaker-eswin-clears-hong-kong-listing-hearing)
+- [ESWIN Computing's IPO: Pursuing Listing Despite Massive Losses, High-Stakes Bet on RISC-V Sector (Deep News via Tiger Brokers)](https://www.itiger.com/news/1144923351) (18 Mar 2026)
+- [奕斯伟计算港交所主板上市 (乐居财经 via 证券之星)](https://wap.stockstar.com/detail/IG2026100900008609) (09 Oct 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for ESWIN Computing**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20ESWIN%20Computing&firm-name=ESWIN%20Computing%20%E5%8C%97%E4%BA%AC%E5%A5%95%E6%96%AF%E4%BC%9F%E8%AE%A1%E7%AE%97%E6%8A%80%E6%9C%AF%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

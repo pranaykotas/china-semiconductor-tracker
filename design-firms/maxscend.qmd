@@ -32,6 +32,7 @@ RF switches, LNAs, SAW/MAX-SAW filters and front-end modules (DiFEM, L-DiFEM, L-
 | **Location** | Wuxi, Jiangsu |
 | **Product Focus** | Smartphone RF front-end: switches, LNAs, DiFEM/L-DiFEM modules, SAW/MAX-SAW filters, L-PAMiD, WiFi/BLE, satellite NTN front-ends |
 | **Node Sophistication** | 12-inch silicon RF platform (switches and LNAs on its second-generation platform in volume); 6-inch SAW/MAX-SAW filter process; L-PAMiD transmit module that the company calls the industry's first with a fully domestic supply chain |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

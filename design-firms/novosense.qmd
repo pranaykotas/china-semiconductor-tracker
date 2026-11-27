@@ -32,6 +32,7 @@ Sensor signal conditioning and magnetic/pressure sensors, digital isolators and 
 | **Location** | Suzhou, Jiangsu |
 | **Product Focus** | Automotive and industrial analog: sensor signal-chain ASICs, magnetic/pressure sensors, digital isolators, gate drivers, LED/motor drivers |
 | **Node Sophistication** | Specialty analog/BCD and isolation processes, nodes undisclosed; AEC-Q100 automotive parts and an ISO 26262 functional-safety flow; 3,900+ orderable part numbers at end-2025 (FY2025 annual report); third-generation capacitive isolation parts in packages 50–70% smaller launched 10 October 2026 |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

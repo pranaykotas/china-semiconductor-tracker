@@ -32,6 +32,7 @@ Appliance and industrial MCUs, BMICs and fuel gauges for batteries and tools, AM
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Industrial-grade MCUs for home appliances and industrial control (near 60% of revenue), lithium-battery management ICs (around 30%), AMOLED display drivers, early automotive MCUs |
 | **Node Sophistication** | Mature MCU nodes; no advanced-node exposure |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

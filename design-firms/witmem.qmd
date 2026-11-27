@@ -1,0 +1,67 @@
+---
+title: "Witmem Technology · 北京知存科技有限公司"
+subtitle: "Fabless"
+description: "The longest-shipping Chinese compute-in-memory start-up."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-witmem.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-witmem.png"
+---
+
+**Chinese name:** 北京知存科技有限公司 (Běijīng Zhīcún Kējì Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+The longest-shipping Chinese compute-in-memory start-up. Wang Shaodi, a Peking University microelectronics graduate with a UCLA PhD, founded it in Beijing in October 2017 to run neural-network maths inside flash memory and so avoid shuttling data between memory and processor. Disclosed rounds include a B1 of ¥200 million (January 2022, led by 领航新界), a B1+ of ¥100 million (September 2022, led by Shenzhen Capital Group with 国开科创) and a B2 of ¥200 million (January 2023, led by SDIC Venture Capital, 国投创业), which places state-owned investors on its register; no later round has been reported. WTM2101 went into mass production in January 2022 and ships in TWS earphones, hearing aids and AR glasses. China Daily reported in May 2026 that revenue first passed ¥100 million in 2024, that R&D spending exceeded ¥1.5 billion over three years (up 414% in 2025) and that the R&D team passed 400. These are company figures, not audited accounts, and the gap between revenue and spending suggests a further raise or listing will be needed. No IPO tutoring filing was reported in the sources reviewed.
+:::
+
+## What does this firm design?
+
+Compute-in-memory AI chips that store neural-network weights in flash cells and compute in place. WTM2101 is a low-power SoC for speech recognition, noise reduction and health monitoring in wearables; WTM-8 targets real-time 4K-8K video enhancement; since 2025 it has been courting customers for on-device large-model inference, which it says will be 80% of shipments by 2027.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2017 |
+| **Location** | Beijing, Beijing Municipality |
+| **Product Focus** | Flash-based compute-in-memory (in-memory computing) AI chips: WTM2101 SoC for voice and health processing in wearables, WTM-8 series for video enhancement, and newer parts aimed at on-device large-model inference |
+| **Node Sophistication** | Undisclosed; flash-based compute-in-memory relies on embedded-flash processes rather than leading logic nodes |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (4 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Computing neural-network weights inside analog flash cells is hard mixed-signal work, though its shipping parts are low-power wearable chips rather than high-throughput accelerators.
+- **IP ownership 4/5:** The flash compute-in-memory arrays are its own; the host processor cores in its SoCs are not disclosed.
+- **Design completeness 3/5:** WTM2101 has been in mass production since January 2022 and the company claims 10+ tape-outs in three years, but its larger WTM-8 and LLM-oriented parts have little public evidence of volume.
+- **Market readiness 3/5:** Revenue first passed ¥100 million in 2024 per China Daily, with more than 30 customers served over three years, small against R&D spending the company puts above ¥1.5 billion over the same period.
+
+## Sources
+
+- [三年15亿研发！知存科技押注芯片长跑 (中国日报网, via 同花顺)](https://news.10jqka.com.cn/20260527/c677022517.shtml) (27 May 2026)
+- [36氪首发：知存科技完成2亿元B2轮融资 (36氪; headline paraphrased)](https://www.36kr.com/p/2075236962619656) (06 Jan 2023)
+- [创始人来自北大，知存科技获深创投领投1亿元B1+轮融资 (投资界)](https://news.pedaily.cn/202209/501391.shtml) (28 Sep 2022)
+- [产学研联合编写，首个《存算一体白皮书》权威发布 (集微网)](https://laoyaoba.com/n/841959) (13 Dec 2022)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Witmem Technology**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Witmem%20Technology&firm-name=Witmem%20Technology%20%E5%8C%97%E4%BA%AC%E7%9F%A5%E5%AD%98%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

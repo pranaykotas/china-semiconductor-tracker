@@ -32,6 +32,7 @@ Precision and high-speed analog/mixed-signal ICs (op-amps, ADC/DAC, interface, A
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | High-performance analog: precision/high-speed signal chain, ADC/DAC, RF PA-control and optical-module/server-power AFEs + power management (via 创芯微 acquisition) |
 | **Node Sophistication** | Nodes undisclosed; headline capabilities: 8GHz-bandwidth op-amps, 250MSPS 8/10-bit ADCs, 64-channel base-station AFE in volume, 1.6T optical-module SiPho AFE sampling, 120V ASIL-D BMS AFE |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (2 sources) |
 

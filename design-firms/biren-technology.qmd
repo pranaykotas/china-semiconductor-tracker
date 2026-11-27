@@ -32,6 +32,7 @@ General-purpose GPUs (GPGPU) and server/cluster systems for AI training and infe
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | General-purpose GPUs for AI training and inference (BR100 series) |
 | **Node Sophistication** | Designed for leading-edge nodes; fabrication access constrained by its Entity List status |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

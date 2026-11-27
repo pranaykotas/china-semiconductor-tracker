@@ -32,6 +32,7 @@ A long-standing supplier of trusted-computing and security silicon that is now s
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | General-purpose and secure MCUs (N32 line, Arm Cortex-M4/M7 based), trusted-computing and security chips, BMS chips, RF chips; graphite anode materials arm |
 | **Node Sophistication** | Mature nodes; process nodes not disclosed in filings |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

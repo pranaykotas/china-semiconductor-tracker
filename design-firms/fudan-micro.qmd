@@ -32,6 +32,7 @@ FPGAs, PSoCs, RF-FPGAs/RFSoCs and FPAI programmable-AI chips with in-house EDA; 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | FPGA family (million-gate 28nm mainstream, billion-gate FinFET, RF-FPGA, PSoC, FPAI), security/ID chips, EEPROM/NOR/SLC NAND, metering MCUs; test via 华岭股份 |
 | **Node Sophistication** | 1x-nm FinFET and mature-node SRAM FPGA, RF-FPGA, PSoC and FPAI product lines (2025 annual report); 28nm mainline; Footnote 4 designation extends US jurisdiction to foreign-made items destined for the company |
+| **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

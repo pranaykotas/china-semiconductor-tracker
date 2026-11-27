@@ -32,6 +32,7 @@ NOR Flash, EEPROM, SLC NAND, eMMC and MCP memory; general-purpose and motor-cont
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | NOR Flash (global #5 by 2024 sales per Web-Feet Research; cumulative shipments over 5.5bn units), EEPROM (global #6; major camera-module supplier), MCUs, VCM/OIS drivers; SLC NAND/eMMC/MCP via SkyHigh Memory (SHM) |
 | **Node Sophistication** | 40nm SONOS NOR in full volume (4Mbit to 128Mbit), third-generation '40E' platform shipping; 55nm EEPROM; SHM eMMC on 16nm |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

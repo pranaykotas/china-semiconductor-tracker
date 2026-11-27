@@ -32,6 +32,7 @@ Mobile SoCs and cellular baseband for entry-level and mid-range smartphones, plu
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Mobile communication chipsets (mid-range and entry-level), IoT chipsets, automotive chipsets |
 | **Node Sophistication** | Mid-range mobile nodes; not confirmed at the most advanced nodes |
+| **Listing Stage** | Tutoring filed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

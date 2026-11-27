@@ -32,6 +32,7 @@ Audio amplifiers, haptic drivers, power management, signal-chain and RF front-en
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Smartphone/IOE analog portfolio — audio amps, haptics, PMIC (charge pump/backlight/AMOLED), RF switches/LNA, LED/motor drivers |
 | **Node Sophistication** | Mature BCD/analog nodes; no advanced-node dependency |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

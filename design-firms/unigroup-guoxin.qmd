@@ -32,6 +32,7 @@ Radiation-tolerant and specialty processors, FPGAs, memory and analogue; SIM/eSI
 | **Location** | Tangshan, Hebei |
 | **Product Focus** | Specialty (military/aerospace-grade) ICs: 800+ shelf parts across processors, programmable devices, memory, interfaces, analogue and AI vision, including aerospace FPGAs; smart-security chips (SIM/eSIM, bank-card, automotive security, MCUs); quartz frequency devices |
 | **Node Sophistication** | Aerospace-grade qualification matters more than geometry; aerospace FPGAs, DDR/MRAM memory and power chips have completed in-orbit verification; edge AI video chip expected in small batches from late 2026 into 2027 |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

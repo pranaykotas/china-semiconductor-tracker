@@ -32,6 +32,7 @@ Charging and battery-management chains from adapter to cell (charge pumps, switc
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Wired/wireless charging and power management: charge pumps, switch charging, AC-DC adapters, BMS, automotive PMIC, power MCUs |
 | **Node Sophistication** | High-voltage BCD power processes (nm not disclosed); charge-pump, switching-charger and GaN-integrated AC-DC topologies; the company says its 25W Qi2.2 wireless-charging modules were among the first certified worldwide |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

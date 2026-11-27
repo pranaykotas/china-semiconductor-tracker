@@ -32,6 +32,7 @@ SLC NAND, NOR Flash, niche DRAM and MCP combos; Wi-Fi 7 connectivity chips in de
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Niche small-capacity memory — SLC NAND (domestic leader), NOR, DDR3/LPDDR4x DRAM, MCP combos for phone/module platforms |
 | **Node Sophistication** | 1xnm SLC NAND and 48nm NOR in volume; affiliate Lisuan's G100 GPU (LX 7G100 card) on 6nm, first taped out in 2025, consumer retail card launched on JD at ¥2,688 on 17 July 2026 |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

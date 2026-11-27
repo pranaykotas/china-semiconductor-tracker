@@ -32,6 +32,7 @@ Wi-Fi/BLE/Thread/Zigbee connectivity SoCs and MCUs with self-designed RISC-V CPU
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Wi-Fi/Bluetooth/802.15.4 connectivity SoCs: ESP32 C, H, S, P and E series, from entry RISC-V MCUs to dual-band Wi-Fi 6 (ESP32-C5), tri-band Wi-Fi 6E co-processor (ESP32-E22) and the dual-core RISC-V ESP32-S31 |
 | **Node Sophistication** | Mature nodes (40nm-class, not disclosed in filings); value lies in integration and software, not geometry |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

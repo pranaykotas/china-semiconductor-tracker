@@ -32,6 +32,7 @@ Communication, industrial and data-centre FPGAs (Logos, Titan, Kosmo, Titan-3), 
 | **Location** | Shenzhen, Guangdong |
 | **Product Focus** | FPGA and SoPC: Logos/Titan/Kosmo lines, the FinFET Titan-3 (PG3T1300/PG3T1500) high-end family launched July 2026, PG2K100 heterogeneous SoPC, plus in-house EDA; telecom, industrial, data-centre acceleration |
 | **Node Sophistication** | 28nm-class mainstream; Titan-3 high-end FPGAs on a FinFET process launched at electronica China, July 2026 (node not stated) |
+| **Listing Stage** | Tutoring filed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 

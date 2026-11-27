@@ -32,6 +32,7 @@ Cloud AI training/inference XPU chips, cluster and supernode systems, and softwa
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | AI accelerators: Kunlun 1/2 (2018/2021), P800 third-gen general AI chip (FP16 345 TFLOPS), M100 inference chip (launched 2026), M300 train-and-infer chip due 2027 |
 | **Node Sophistication** | Process node not officially disclosed (Samsung 7nm for P800 is widely reported but not verified); TechInsights' May 2026 teardown found P800 packaged two ways, on Samsung I-CubeS4 and on a Chinese-made silicon interposer |
+| **Listing Stage** | Application filed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

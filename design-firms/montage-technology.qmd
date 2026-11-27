@@ -32,6 +32,7 @@ Interconnect chips for servers and AI infrastructure: DDR5 memory interface chip
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Memory interface chips (DDR5 RCD/DB, MRCD/MDB, CKD), PCIe/CXL retimers, CXL memory expansion controllers (MXC), clock chips and Jintide server CPUs |
 | **Node Sophistication** | Not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

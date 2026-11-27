@@ -32,6 +32,7 @@ Arm-based AIoT application processors (RK3588, RK3576, RK3572 and the RV11 visio
 | **Location** | Fuzhou, Fujian |
 | **Product Focus** | AIoT application processor SoCs and AI co-processors for tablets, set-top boxes, vision, automotive, industrial and robotics devices |
 | **Node Sophistication** | 8nm for the RK3588, RK3576 and RK3572 flagship-to-mid-range tier (2025 annual report); next-generation RK3668/RK3688 described only as 'more advanced process' |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

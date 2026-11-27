@@ -32,6 +32,7 @@ Cloud training/inference GPGPU chips and cards, edge AI products, AI servers/clu
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | General GPGPUs: 天垓 training series (天垓100/150, and 天垓300 new-architecture flagship launched at WAIC on 19 July 2026), 智铠 inference series, 彤央 edge products, AI computing solutions |
 | **Node Sophistication** | Process nodes undisclosed in filings; HBM-equipped training parts; any shift to domestic foundry nodes not verified |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

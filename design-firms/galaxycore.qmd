@@ -32,6 +32,7 @@ Smartphone, PC, IoT and automotive CMOS image sensors (up to 50MP in volume, 200
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | High-volume CMOS image sensors (VGA–50MP) and display driver ICs |
 | **Node Sophistication** | GalaxyCell 2.0 BSI platform with 0.61–1.0µm pixels; the company describes its single-chip 0.61µm 50MP sensor as a world first; 12-inch in-house fab producing LOFIC HDR sensors (up to 140dB), which the company calls the first domestic 12-inch fab to apply LOFIC HDR |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

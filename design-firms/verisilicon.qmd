@@ -32,6 +32,7 @@ Licensable semiconductor IP (GPU, NPU, video, display and other processor IP) pl
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Semiconductor IP licensing and one-stop chip customization (ASIC/SoC design services) |
 | **Node Sophistication** | Leading-node design services for customers: in January–September 2026, 55.3% of design-service revenue came from 7nm-and-below projects and 70.9% from 14nm-and-below (Q3 2026 report); it does not sell its own branded chips |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

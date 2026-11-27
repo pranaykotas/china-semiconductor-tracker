@@ -32,6 +32,7 @@ Cockpit and gateway automotive SoCs (X9/X10/G9), ASIL-D safety MCUs (E3), roboti
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Automotive compute: X9 smart-cockpit SoCs and X10 AI cockpit (80 TOPS), G9 central gateway, E3-series ASIL-D MCUs (E3650, E3620); robotics R1 'brain' SoC, D9-Max motion controller and E3-R MCUs |
 | **Node Sophistication** | 16nm-class cockpit SoCs; E3650 on 22nm; X10 node undisclosed |
+| **Listing Stage** | Unlisted |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

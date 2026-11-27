@@ -32,6 +32,7 @@ General-purpose and application-specific analog/mixed-signal ICs for industrial 
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Broadline analog: signal chain (amplifiers, comparators, ADC/DAC, interface), power management (LDO, DC-DC, AMOLED power, battery management), sensors and EEPROM; 7,200+ saleable parts in 38 categories, including 600+ automotive-grade parts |
 | **Node Sophistication** | Mature specialty analog and mixed-signal processes; nm not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (5 sources) |
 

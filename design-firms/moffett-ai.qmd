@@ -1,0 +1,66 @@
+---
+title: "Moffett AI · 墨芯人工智能科技（深圳）有限公司"
+subtitle: "Fabless"
+description: "China's main commercial bet on sparse computing, which cuts inference cost by skipping zero-valued weights and activations."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-moffett-ai.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-moffett-ai.png"
+---
+
+**Chinese name:** 墨芯人工智能科技（深圳）有限公司 (Mòxīn Réngōng Zhìnéng Kējì (Shēnzhèn) Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+China's main commercial bet on sparse computing, which cuts inference cost by skipping zero-valued weights and activations. Founder and CEO Wang Wei (Carnegie Mellon ECE master's, formerly at Qualcomm and Intel) and co-founder Lu Yong (formerly at SK Hynix and Marvell) set it up in 2018; it is registered in Shenzhen. Its 12nm Antoum cards posted top ResNet-50 results in the MLPerf Inference open division in April 2023, a category with fewer entrants than the closed division. Early backers include Ant Group, the Shenzhen angel mother fund (深圳天使母基金) and 真格基金. In May 2026 it raised a Series C of nearly ¥1 billion with Shenzhen Capital Group (深创投), 岩山科技 and 大湾区共同家园 among investors, and in early November 2026 a C+ of nearly ¥1 billion from 仁爱资本, 海棠基金, 东恒石油 and others, taking cumulative funding to nearly ¥2 billion (科创板日报). Customers named only by type include a leading telecom operator, local-government computing centres and a Shanghai state-owned platform's offshore 'token factory'. Revenue is undisclosed and no IPO tutoring filing was reported in the sources reviewed.
+:::
+
+## What does this firm design?
+
+Antoum, an inference processor built to exploit sparsity, sold on the S4, S30 and S40 cards with one, three and four chips, plus software to sparsify, compile and deploy models across clusters. The Antoum 2.0-based SparsePrime card (SP200) and SECA software stack were slated for release by end-2026.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2018 |
+| **Location** | Shenzhen, Guangdong |
+| **Product Focus** | Sparse-computing AI inference chips and accelerator cards for data centres (Antoum chip; S4, S30 and S40 cards; SparsePrime/SP200 next generation) |
+| **Node Sophistication** | First-generation Antoum on 12nm (foundry not named in the source opened); node of Antoum 2.0 undisclosed |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (3 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** A data-centre inference accelerator whose hardware skips zero-valued weights and activations is high-performance AI silicon, though inference-only.
+- **IP ownership 4/5:** Antoum is its own sparse-computing architecture backed by in-house sparsification and compiler tools; any licensed interface IP is not disclosed.
+- **Design completeness 3/5:** One production chip generation (12nm Antoum, 2022) sold on three cards; the Antoum 2.0-based SparsePrime card was announced for 2026 but its tape-out is not confirmed.
+- **Market readiness 3/5:** Thousand-card inference clusters are deployed in several Chinese regions and an unnamed telecom operator uses its cards, but revenue has never been disclosed beyond a claim of several-fold Q3 2026 growth.
+
+## Sources
+
+- [AI推理芯片再获大额融资 墨芯C+轮融了近10亿元 (科创板日报 / 财联社)](https://www.cls.cn/detail/2524290) (03 Nov 2026)
+- [墨芯人工智能完成C轮近十亿元融资，下一代芯片SparsePrime®年内推出 (36氪)](https://www.36kr.com/p/3827395788247944) (29 May 2026)
+- [MLPerf放榜！大模型时代算力领域'潜力股'浮出水面 (量子位)](https://www.qbitai.com/2023/04/43480.html) (06 Apr 2023)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Moffett AI**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Moffett%20AI&firm-name=Moffett%20AI%20%E5%A2%A8%E8%8A%AF%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%A7%91%E6%8A%80%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

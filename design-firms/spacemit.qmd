@@ -1,0 +1,68 @@
+---
+title: "SpacemiT · 进迭时空（杭州）科技有限公司"
+subtitle: "Fabless"
+description: "One of the better-funded Chinese RISC-V start-ups aiming above microcontrollers."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-spacemit.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-spacemit.png"
+---
+
+**Chinese name:** 进迭时空（杭州）科技有限公司 (Jìndié Shíkōng (Hángzhōu) Kējì Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+One of the better-funded Chinese RISC-V start-ups aiming above microcontrollers. It was incorporated in Yuhang, Hangzhou on 3 November 2021 by 陈志坚 (a Zhejiang University PhD working on domestic processors since 2006) and 孙彦邦, with core staff from Alibaba's T-Head, Huawei HiSilicon and Allwinner; headcount was over 280 in January 2026. Rounds: Pre-A and Pre-A+ in September and October 2022; an A round of several hundred million yuan in August 2023 led by Lenovo Capital and Legend Capital, with Beijing's state-owned 国管顺禧 fund; an A+ in December 2024 with Yuhang district funds; and a B round announced on 15 January 2026, reported as several hundred million yuan by 36氪 and over ¥600 million in 36氪's financing database, with the state-backed China Internet Investment Fund, ABC's AIC unit and the Beijing AI Industry Investment Fund. The K1 has shipped about 150,000 units. The K3 launched in January 2026 and began volume delivery on 30 April 2026. Revenue was roughly ¥20–30 million in its third year.
+:::
+
+## What does this firm design?
+
+Octa-core RISC-V SoCs that pair general CPU cores with AI cores. The K1 uses eight X60 cores; the K3 uses eight X100 cores plus eight A100 AI cores, claims 60 TOPS and conformance with the RVA23 profile that newer Linux distributions require. A cloud inference chip and a server CPU are planned.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2021 |
+| **Location** | Hangzhou, Zhejiang |
+| **Product Focus** | RISC-V 'AI CPU' SoCs for edge devices, AI PCs and robots (K1, K3), with cloud inference and server CPUs in development |
+| **Node Sophistication** | Process nodes for K1 and K3 not disclosed by the company; press coverage puts the X100 core and the planned V100 server CPU on a 12nm-class process; foundry undisclosed |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (5 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 3/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 3/5 | Design completeness 3, market readiness 3 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** Out-of-order application-class RISC-V cores and SoCs with integrated AI compute are high-performance CPU work, though not yet at server scale.
+- **IP ownership 4/5:** Claims in-house CPU cores across three generations, its own AI core and NoC; the provenance of third-party blocks (GPU, interfaces) is not disclosed.
+- **Design completeness 3/5:** Two full SoC generations taped out and shipping (K1, then K3 in 2026); the cloud and server chips are still on the roadmap.
+- **Market readiness 3/5:** K1 has shipped about 150,000 units and K3 began volume delivery on 30 April 2026, but revenue was only about ¥20–30 million in its third year (36氪).
+
+## Sources
+
+- [进迭时空 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1964022106723330)
+- [RISC-V架构AI芯片公司进迭时空再获数亿元融资，新一代RISC-V AI芯片即将发布 (36氪)](https://www.36kr.com/p/3639229542780294) (15 Jan 2026)
+- [RISC-V架构AI芯片公司「进迭时空」完成数亿元B轮融资 (投资界)](https://news.pedaily.cn/202601/560019.shtml) (16 Jan 2026)
+- [进迭时空新一代 RISC-V AI CPU 芯片 K3 实现规模量产交付 (中国日报网)](https://tech.chinadaily.com.cn/a/202604/30/WS69f305caa310942cc49aa5d2.html) (30 Apr 2026)
+- [SpacemiT K3 RISC-V SoC system information and early benchmarks (CNX Software)](https://www.cnx-software.com/2026/01/23/spacemit-k3-16-core-risc-v-soc-system-information-and-early-benchmarks/) (23 Jan 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for SpacemiT**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20SpacemiT&firm-name=SpacemiT%20%E8%BF%9B%E8%BF%AD%E6%97%B6%E7%A9%BA%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

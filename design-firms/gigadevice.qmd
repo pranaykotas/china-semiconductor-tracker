@@ -32,6 +32,7 @@ NOR flash and SLC NAND flash, niche DRAM (DDR4, DDR3L, LPDDR4 for consumer, indu
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | NOR and SLC NAND flash, niche DRAM, microcontrollers (MCUs), sensors and analog chips |
 | **Node Sophistication** | Mature nodes typical of flash memory and MCU products |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (6 sources) |
 

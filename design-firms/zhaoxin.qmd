@@ -32,6 +32,7 @@ x86-compatible desktop, server and embedded CPUs, chipsets and ZX86 instruction-
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | x86-compatible CPUs: 开先 KX desktop/embedded (KX-7000, up to 8 cores/3.7GHz, chiplet), 开胜 KH servers (KH-50000, up to 96 cores per chip, 384 cores in four-socket systems, 12-channel DDR5) |
 | **Node Sophistication** | KX-6000 16nm; KX-7000/KH-50000 on more advanced undisclosed node (~N7-class presumed — not verified); domestic-fab pivot underway |
+| **Listing Stage** | Application filed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (4 sources) |
 

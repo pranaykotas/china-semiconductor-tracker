@@ -1,0 +1,70 @@
+---
+title: "Kiwimoore · 奇异摩尔（衢州）集成电路股份有限公司"
+subtitle: "Fabless"
+description: "A bet that China's AI-chip makers, cut off from NVIDIA's NVLink and leading-edge packaging, will buy interconnect from a domestic specialist."
+date: last-modified
+format:
+  html:
+    open-graph:
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-kiwimoore.png"
+    twitter-card:
+      card-style: summary_large_image
+      image: "https://fabs-china.pranaykotas.com/images/cards/design-kiwimoore.png"
+---
+
+**Chinese name:** 奇异摩尔（衢州）集成电路股份有限公司 (Qíyì Mó'ěr (Qúzhōu) Jíchéng Diànlù Gǔfèn Yǒuxiàn Gōngsī)
+
+::: {.callout-tip}
+## Why This Matters
+A bet that China's AI-chip makers, cut off from NVIDIA's NVLink and leading-edge packaging, will buy interconnect from a domestic specialist. Founded in early 2021 (the Quzhou, Zhejiang operating entity was registered on 22 March 2021, legal representative 田陌晨) and since converted to a joint-stock company, it operates from Shanghai with R&D in Xi'an and Wuxi; co-founder 祝俊东 is ex-NXP. Rounds: an angel round of about ¥100 million in August 2022 from investors including CAS Star (中科创星) and Fosun; a Pre-A of about ¥100 million in September 2023 led by the state-owned enterprise mixed-ownership reform fund (混改基金), with China Chengtong also named among its backers by Reuters; an A round in November 2024; and about ¥700 million in July 2026 at a post-money valuation of about ¥8 billion (智通财经; Reuters gives US$104 million at US$1.2 billion). Reuters reported in August 2026 that it plans a Hong Kong IPO in the first half of 2027 at about US$2 billion, with CITIC Securities and ABC International considered as sponsors; no HKEX filing is public. It sits on China's 2026 super-node advancement plan and backs the OISA, ETH-X and UALink efforts.
+:::
+
+## What does this firm design?
+
+Chiplets and IP that move data between AI accelerators: the Kiwi G2G IOD scale-up interconnect die (claimed up to 2 TB/s), 2.5D I/O dies and 3D base dies, a die-to-die IP series, and RDMA 'super NIC' ASICs on its 800G Kiwi SNIC platform for cluster networking.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Fabless |
+| **Founded** | 2021 |
+| **Location** | Shanghai, Shanghai Municipality |
+| **Product Focus** | Interconnect for AI clusters: chiplet I/O and base dies (Kiwi G2G IOD for GPU-to-GPU scale-up), die-to-die IP, and RDMA 'super NIC' chips for scale-out networking |
+| **Node Sophistication** | Process nodes and foundry not disclosed; a 3D base die was taped out in 2023 (36氪) |
+| **Listing Stage** | Unlisted |
+| **Entity List** | No |
+| **Last Verified** | 27 Nov 2026 (7 sources) |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 4, IP ownership 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2.5/5 | Design completeness 3, market readiness 2 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** High-bandwidth chiplet interconnect and 400G-class RDMA engines for AI clusters are demanding interface designs, though not full compute SoCs.
+- **IP ownership 3/5:** Develops its own die-to-die IP, Kiwi-Link architecture and RDMA engine; whether SerDes and PHY blocks are licensed is not disclosed.
+- **Design completeness 3/5:** A general-purpose 3D base die was taped out in 2023 and a 400G RDMA engine was demonstrated with Biren in July 2026, but no full product family is shown in volume.
+- **Market readiness 2/5:** Pre-volume: it has a 2023 co-development agreement with Houmo AI and a 2026 demonstration with Biren but no shipment figures or revenue have been disclosed.
+
+## Sources
+
+- [奇异摩尔 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1835503407624071)
+- [「奇异摩尔」完成亿元级Pre-A轮融资，将推出chiplet互联底座 (36氪)](https://www.36kr.com/p/2451397961176966) (29 Sep 2023)
+- [奇异摩尔据报拟2027年上半年赴港上市 (智通财经, via 证券之星)](https://hk.stockstar.com/IG2026081700011565.shtml) (17 Aug 2026)
+- [Kiwimoore to list on HKSE (Electronics Weekly, citing Reuters)](https://www.electronicsweekly.com/news/business/kiwimoore-to-list-on-hkse-2026-08/) (18 Aug 2026)
+- [2026超节点大会: 奇异摩尔 Kiwi G2G IOD (国家科技创新中心网)](https://www.ncsti.gov.cn/kjdt/ztbd/2026spcf/202601/t20260123_236344.html) (23 Jan 2026)
+- [奇异摩尔亮相WAIC 2026 (快科技)](https://news.mydrivers.com/1/1138/1138600.htm) (23 Jul 2026)
+- [奇异摩尔 Kiwimoore (company site)](https://www.kiwimoore.com/)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Kiwimoore**](https://github.com/pranaykotas/china-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Kiwimoore&firm-name=Kiwimoore%20%E5%A5%87%E5%BC%82%E6%91%A9%E5%B0%94%EF%BC%88%E8%A1%A2%E5%B7%9E%EF%BC%89%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&category=Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>

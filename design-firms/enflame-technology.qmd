@@ -32,6 +32,7 @@ Cloud AI training and inference chips, sold as AI accelerator cards/modules and 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | AI training and inference accelerators (GCU — general-purpose compute units) |
 | **Node Sophistication** | Not disclosed |
+| **Listing Stage** | Listed |
 | **Entity List** | No |
 | **Last Verified** | 26 Nov 2026 (3 sources) |
 
