@@ -73,9 +73,12 @@ scored <- firms %>%
   # Short labels so ~45 names fit: drop corporate suffixes and parentheticals
   mutate(short = gsub(" \\(.*\\)| Technologies| Technology| Semiconductor| Microelectronics| Information Technology| Integrated Circuits| Systems| Electronic| Inc\\.| Co\\., Ltd\\.| Corp\\.|^Shanghai |^Changsha ", "", name_en))
 
-# Quadrant labels sit in the corners; midpoint of the 1–5 scale is 3
+# Quadrant labels sit in the corners; midpoint of the 1–5 scale is 3.
+# Axes are zoomed to where the firms sit, but widen if a firm scores lower.
+x_lo <- min(2.2, min(scored$ambition) - 0.3)
+y_lo <- min(2.4, min(scored$progress) - 0.3)
 quads <- tibble::tibble(
-  x = c(1.55, 5.25, 1.55, 5.25), y = c(5.05, 5.05, 0.62, 0.62),
+  x = c(x_lo + 0.05, 5.25, x_lo + 0.05, 5.25), y = c(5.12, 5.12, y_lo + 0.02, y_lo + 0.02),
   hjust = c(0, 1, 0, 1), vjust = c(1, 1, 0, 0),
   label = c("Shipping simpler chips", "Delivering hard chips",
             "Early and modest", "Big bets, yet to deliver")
@@ -103,7 +106,7 @@ scored <- scored %>%
   ungroup()
 
 ggplot(scored, aes(x = x_plot, y = y_plot)) +
-  annotate("rect", xmin = 3, xmax = 5.3, ymin = 0.6, ymax = 3, fill = "#f1a222", alpha = 0.08) +
+  annotate("rect", xmin = 3, xmax = 5.3, ymin = y_lo, ymax = 3, fill = "#f1a222", alpha = 0.08) +
   geom_hline(yintercept = 3, colour = "#cfc8c3", linewidth = 0.4) +
   geom_vline(xintercept = 3, colour = "#cfc8c3", linewidth = 0.4) +
   geom_text(data = quads, aes(x = x, y = y, label = label, hjust = hjust, vjust = vjust),
@@ -114,8 +117,8 @@ ggplot(scored, aes(x = x_plot, y = y_plot)) +
                   force = 3, max.iter = 20000, segment.colour = "#9a918c") +
   scale_colour_manual(values = c("Fabless" = "#620d3c", "State-Backed Design House" = "#2f6b4a"), name = NULL) +
   scale_shape_manual(values = c("Not designated" = 16, "On a US designation list" = 21), name = NULL) +
-  scale_x_continuous("Ambition (domain difficulty + IP ownership)", limits = c(1.5, 5.3), breaks = 1:5) +
-  scale_y_continuous("Progress (design completeness + market readiness)", limits = c(0.6, 5.1), breaks = 1:5) +
+  scale_x_continuous("Ambition (domain difficulty + IP ownership)", limits = c(x_lo, 5.3), breaks = 1:5) +
+  scale_y_continuous("Progress (design completeness + market readiness)", limits = c(y_lo, 5.15), breaks = 1:5) +
   theme_minimal(base_size = 11) +
   theme(panel.grid.minor = element_blank(), legend.position = "top")
 ```
