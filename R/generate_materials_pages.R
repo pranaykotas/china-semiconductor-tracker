@@ -21,7 +21,7 @@ format:
     open-graph:
       image: "{image}"
     twitter-card:
-      card: summary_large_image
+      card-style: summary_large_image
       image: "{image}"
 ---
 

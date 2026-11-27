@@ -8,7 +8,7 @@ format:
     open-graph:
       image: "https://fabs-china.pranaykotas.com/images/cards/facility-cxmt-shanghai.png"
     twitter-card:
-      card: summary_large_image
+      card-style: summary_large_image
       image: "https://fabs-china.pranaykotas.com/images/cards/facility-cxmt-shanghai.png"
 ---
 

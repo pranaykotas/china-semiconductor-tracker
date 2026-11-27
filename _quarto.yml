@@ -78,5 +78,5 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/og-image.png"
       site-name: "China Semiconductor Tracker"
     twitter-card:
-      card: summary_large_image
+      card-style: summary_large_image
       image: "https://fabs-china.pranaykotas.com/images/og-image.png"
