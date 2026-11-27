@@ -1,7 +1,7 @@
 ---
 title: "ACM Research (Shanghai) · 盛美半导体设备（上海）股份有限公司"
-subtitle: "Cleaning, Deposition (PECVD), ECP"
-description: "China-based subsidiary of NASDAQ-listed ACM Research — its Shanghai and Korea units were both added to the Entity List in the same December 2024 action tha…"
+subtitle: "Cleaning, ECP, Furnace (LPCVD/ALD), PECVD, Track, Advanced-packaging and panel-level tools"
+description: "The Shanghai-listed (STAR Market 688082) operating subsidiary of Nasdaq-listed ACM Research."
 date: last-modified
 format:
   html:
@@ -16,31 +16,32 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China-based subsidiary of NASDAQ-listed ACM Research — its Shanghai and Korea units were both added to the Entity List in the same December 2024 action that named Naura, illustrating how a dual-listed structure doesn't shield the China-based operating unit. 2025 full-year revenue reached ¥6.786 billion (+20.8% YoY) with net profit of ¥1.396 billion (+21.1% YoY); 2026 guidance was raised to $1.125-1.175 billion in revenue (+25-30% YoY), with management citing electroplating (ECP) demand and H1 2026 order growth of 105% year-on-year, concentrated in advanced packaging.
+The Shanghai-listed (STAR Market 688082) operating subsidiary of Nasdaq-listed ACM Research. ACM Research (Shanghai) and ACM Research Korea were added to the US Entity List in the rule effective 2 December 2024, the same rule that named Naura, which shows that a US-listed parent does not shield the China-based operating unit. FY2025 revenue was ¥6.79 billion (+20.8%) with net profit of ¥1.40 billion (+21.1%). Under Chinese accounting, nine-month 2026 revenue was ¥5.74 billion (+11.6%) and net profit ¥1.07 billion (-15.5%), hit by lower fair-value gains on investments; backlog stood at ¥17.1 billion at 29 September 2026 (+88% year-on-year). The US parent, which recognises revenue differently, raised its 2026 revenue guidance on 5 November 2026 to $1.24-1.28 billion (+38-42%), citing ECP and advanced packaging.
 :::
 
 ## What does this firm supply?
 
-Wafer cleaning systems, electrochemical plating (ECP) tools, PECVD deposition, furnace, and track platforms — several adjacent front-end process categories beyond its original cleaning-tool business.
+Single-wafer and batch wet cleaning (SAPS, TEBO, Tahoe), electrochemical copper plating (ECP) for front-end and packaging, vertical furnaces (LPCVD, oxidation/anneal, ALD), PECVD, front-end coater/developer (track), stress-free polishing, and wafer-level and panel-level advanced-packaging tools.
 
 ## Key Facts
 
 | | |
 |---|---|
 | **Category** | Equipment |
-| **Segment** | Cleaning, Deposition (PECVD), ECP |
-| **Node Capability** | Not disclosed at a specific node; tools sold across mature and advanced-node fab lines |
+| **Segment** | Cleaning, ECP, Furnace (LPCVD/ALD), PECVD, Track, Advanced-packaging and panel-level tools |
+| **Node Capability** | Company filings say SAPS cleaning is used at logic 28nm and DRAM 1x-nm nodes, TEBO cleaning at logic 28nm, and Ultra ECP map copper plating targets 28nm and below. No leading-edge (7nm-class) qualification disclosed. |
 | **Founded** | 2005 |
 | **HQ** | Shanghai |
-| **Capacity** | Planned: 3,000 USD million annual output capacity (Lingang, two buildings at full build), as of 2026-02 — company-stated maximum output value supported by both Lingang buildings; only building A in use |
+| **Capacity** | Planned: 3,000 USD million annual output capacity (Lingang, two buildings at full build), as of 2026-02 — company-stated maximum output value for both Lingang buildings; the second building comes online in Q4 2026, doubling manufacturing floor space (ACMR Q3 2026 release) |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2011**: First 12-inch single-wafer (SAPS megasonic) cleaning tool wins volume order from SK hynix
-- **2019**: First Ultra-C Tahoe cleaning tool delivered for evaluation; Ultra ECP MAP front-end Cu plating launched
-- **2025**: 300 WPH KrF track delivered for evaluation (Sept 2025); PECVD/furnace (LPCVD, ALD) ramping
+- **2011**: First order for a 12-inch SAPS megasonic single-wafer cleaning tool, from an unnamed Korean memory maker
+- **2019**: First Ultra-C Tahoe cleaning tool delivered for evaluation (January); Ultra ECP MAP front-end copper plating launched (March)
+- **2025**: First high-throughput KrF front-end track delivered to a leading Chinese logic fab (September 2025); furnace and PECVD in volume at Chinese fabs
+- **2026**: First 310x310mm panel-level horizontal ECP production tool shipped to an Asian customer (October 2026)
 
 ## Manufacturing Sites in China
 
@@ -49,14 +50,13 @@ Wafer cleaning systems, electrochemical plating (ECP) tools, PECVD deposition, f
 
 ## Sources
 
-- [Federal Register: Additions to the Entity List (2024-28267)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
-- [US adds 140 Chinese semiconductor firms to Entity List, targeting key equipment makers](https://technode.com/2024/12/03/us-adds-140-chinese-semiconductor-firms-to-entity-list-targeting-key-equipment-makers/) (03 Dec 2024)
-- [盛美半导体设备（上海）股份有限公司2025年年度报告 (Shanghai Stock Exchange annual report filing)](http://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-27/688082_20260227_7FPP.pdf) (27 Feb 2026)
-- [盛美上海总经理王坚：以差异化创新铸就'芯'高度 (中国证券报)](https://cs.com.cn/ssgs/gsxw/202507/t20250722_6502969.html) (22 Jul 2025)
-- [ACM Research Reports First Quarter 2019 Results (EX-99.1)](https://www.sec.gov/Archives/edgar/data/1680062/000165495419005406/acmr_ex991.htm) (07 May 2019)
-- [ACM Research (ACMR) Q4 2025 Earnings Call Transcript](https://www.fool.com/earnings/call-transcripts/2026/02/27/acm-research-acmr-q4-2025-earnings-transcript/) (27 Feb 2026)
-- [盛美上海：预计今年营收至高71亿元 关税影响"整体可控"|直击业绩会 (财联社)](https://www.cls.cn/detail/2000191) (10 Apr 2025)
-- [ACM Research Q2 Income Rises From Higher Revenue; Raises FY26 Revenue Guidance; Shares Up (RTTNews)](https://www.rttnews.com/story.aspx?Id=3677808) (07 Aug 2026)
+- [盛美半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-02-27/1224986438.PDF) (27 Feb 2026)
+- [盛美上海 2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF) (29 Oct 2026)
+- [Additions and Modifications to the Entity List (FR Doc 2024-28267), effective 2 December 2024 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
+- [ACM Research Reports Third Quarter 2026 Results (EX-99.1, SEC)](https://www.sec.gov/Archives/edgar/data/1680062/000162828026070600/acmr-q32026xearningsreleas.htm) (05 Nov 2026)
+- [ACM Research's Operating Subsidiary ACM Research (Shanghai) Provides Backlog Data (EX-99.1, SEC)](https://www.sec.gov/Archives/edgar/data/1680062/000162828026063896/acmr-acmshbacklogdata_9302.htm) (30 Sep 2026)
+- [ACM Research Reports First Quarter 2019 Results (EX-99.1, SEC)](https://www.sec.gov/Archives/edgar/data/1680062/000165495419005406/acmr_ex991.htm) (07 May 2019)
+- [ACM Research Shanghai wins first order for Ultra C SAPS tool from Korean firm (AZoM)](https://www.azom.com/news.aspx?newsID=31017) (29 Oct 2011)
 
 ---
 

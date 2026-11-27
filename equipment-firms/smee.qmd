@@ -1,7 +1,7 @@
 ---
 title: "SMEE (Shanghai Micro Electronics Equipment) · 上海微电子装备（集团）股份有限公司"
 subtitle: "Lithography"
-description: "China's only domestic lithography scanner maker of consequence, and the firm most exposed to the export controls that target lithography hardest."
+description: "China's only domestic front-end lithography scanner maker with tools in volume use, founded in Zhangjiang, Shanghai in March 2002, and on the US Entity Lis…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's only domestic lithography scanner maker of consequence, and the firm most exposed to the export controls that target lithography hardest. Its real position is more modest than its reputation: a 90nm-class dry scanner in production, and a 28nm-class immersion tool that remained in testing at ICRD as of May 2026, despite widely shared but unfounded claims in March-April 2026 that it had entered batch delivery to SMIC. The official picture is consistent with testing, not delivery: Science and Technology Daily (科技日报, the Ministry of Science and Technology's newspaper) reported in March 2026 that in 2025 domestic lithography made major breakthroughs in core subsystems (light source, objective lens, dual wafer stage) and that several verification tools had entered production-line testing, without naming a company. No ministry source was found for the circulating claim that the minister had announced 28nm immersion mass production; the ministry's summary of his January 2026 work report does not mention lithography. Separately, a July 2026 report (The Information, relayed by 金角财经) said an unnamed Shanghai state-backed firm planned about 5 immersion DUV tools in 2026 and 20 in 2027, and a September 2025 FT report said the domestic immersion tool SMIC was trialling came from the startup Yuliangsheng, not SMEE.
+China's only domestic front-end lithography scanner maker with tools in volume use, founded in Zhangjiang, Shanghai in March 2002, and on the US Entity List since the rule effective 16 December 2022 (it had been on the Unverified List before that). Its position is more modest than its reputation. What is in production is dry lithography: a 90nm-class ArF tool and, as marketed at the China International Import Expo in November 2026, KrF (SSC800, 110nm and above) and i-line (SSB800, 280nm and above) scanners, for which SMEE claims more than 10 million wafers processed and more than 90% domestic key components (company figures, not independently tested). Its 28nm-class immersion tool (SSA800) was reported in May 2026 to be still under test at ICRD; claims in March-April 2026 of batch delivery to SMIC and 90%+ yields were refuted by 芯智讯. Science and Technology Daily (科技日报) reported in March 2026 only that domestic lithography had made breakthroughs in the light source, objective lens and dual wafer stage in 2025 and that several verification tools had entered production-line testing, without naming a company; the Minister's January 2026 work report does not mention lithography. Immersion DUV now appears to be moving through a different vehicle: Reuters reported in July 2026 that Shanghai Aishengna (上海爱胜纳), a state-owned firm set up in August 2023 that has absorbed teams from SMEE and Yuliangsheng, was leading domestic immersion DUV production, with about five tools planned for 2026 and 20 for 2027 (figures from The Information, not confirmed by Reuters). In 2025 SMEE also spun off AMIES Technology (芯上微装), which took over its packaging lithography business and patents and is not itself on the Entity List.
 :::
 
 ## What does this firm supply?
 
-Photolithography scanners: the SSA600 series (90nm-class dry ArF, the established product), the SSA800 series (28nm-class ArF immersion, still in testing), KrF scanners such as the SSC800/10 (110nm resolution; one sold to a Ministry of Science and Technology lab in late 2025 for about ¥110m), and lithography tools for 2.5D/3D advanced packaging.
+Photolithography scanners and steppers: the 600 series (90nm-class dry ArF), the SSC800 KrF series (110nm and above; one SSC800/10 sold to a Ministry of Science and Technology lab in late 2025 for about ¥110m) and the SSB800 i-line series (280nm and above), plus the SSA800 28nm-class ArF immersion tool still in testing. It also built lithography tools for advanced packaging, flat-panel displays and LEDs; packaging lithography has since moved to its spin-off AMIES.
 
 ## Key Facts
 
@@ -29,20 +29,22 @@ Photolithography scanners: the SSA600 series (90nm-class dry ArF, the establishe
 |---|---|
 | **Category** | Equipment |
 | **Segment** | Lithography |
-| **Node Capability** | 90nm-class dry ArF (SSA600 series) is SMEE's established front-end product; its 90nm programme passed state acceptance in 2018. The 28nm-class immersion scanner (SSA800 series) has NOT been delivered to commercial fabs: as of May 2026 it was still being tested at the Integrated Circuit R&D Center (ICRD), and spring 2026 reports of batch delivery and 90%+ yields were rumours that industry press (芯智讯, 证券时报) refuted. |
+| **Node Capability** | 90nm-class dry ArF (600 series) is SMEE's established front-end product; the 90nm programme passed formal acceptance in March 2018 (company history page). Its current front-end dry line marketed at CIIE in November 2026 is KrF (SSC800, 110nm and above) and i-line (SSB800, 280nm and above). The 28nm-class immersion scanner (SSA800) has not been confirmed in any commercial fab: as of May 2026 it was reported to be still under test at ICRD, and spring 2026 claims of batch delivery and 90%+ yields were refuted by 芯智讯. |
 | **Founded** | 2002 |
 | **HQ** | Shanghai |
 | **Capacity** | Not yet recorded |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2018**: 90nm front-end lithography (SSA600-class) project passes state acceptance
-- **2022**: First Chinese 2.5D/3D advanced-packaging lithography tool shipped
-- **2025**: 90nm ArF scanner claimed in mass production (company claim, May 2025)
-- **2025**: SSC800/10 scanner (KrF 248nm, 110nm resolution) sold to MOST lab, ~RMB 110m
-- **2026**: SSA800 28nm-class ArF immersion still in testing at ICRD; not in any commercial fab
+- **2016**: First front-end scanning lithography tool delivered to a customer (company history)
+- **2018**: 90nm lithography project passes formal acceptance (March 2018, company history)
+- **2022**: First 2.5D/3D advanced-packaging lithography tool shipped (7 February 2022)
+- **2025**: Company claims 90nm ArF scanner in mass production (May 2025, company claim)
+- **2025**: SSC800/10 KrF scanner (110nm) sold to a Ministry of Science and Technology lab, about RMB 110m
+- **2026**: SSA800 28nm-class ArF immersion still under test at ICRD, not in a commercial fab (May 2026 report)
+- **2026**: SSC800 (KrF) and SSB800 (i-line) declared in volume production; company claims >10m wafers processed and >90% domestic key parts (CIIE, Nov 2026)
 
 ## Manufacturing Sites in China
 
@@ -50,13 +52,16 @@ Photolithography scanners: the SSA600 series (90nm-class dry ArF, the establishe
 
 ## Sources
 
-- [Shanghai Micro Electronics Equipment (Wikipedia)](https://en.wikipedia.org/wiki/Shanghai_Micro_Electronics_Equipment) (28 Sep 2026)
-- [The U.S. Restricted China's Chipmaking-Tech Champion. Its New Spinoff Is Another Story.](https://www.kharon.com/brief/semiconductors-lithography-smee-amies-technology-entity-list-export-controls) (28 Sep 2026)
-- [国产光刻机突传年产5台，张江高科终于等到了 (金角财经, via Tiger Brokers)](https://www.itiger.com/news/2654369074) (28 Jul 2026)
-- [[News] China's SMEE Reportedly Wins RMB 110M Lithography Tool Contract Amid Domestic Push](https://www.trendforce.com/news/2025/12/26/news-chinas-smee-reportedly-wins-rmb-110m-lithography-tool-contract-amid-domestic-push/) (26 Dec 2025)
-- [国产28nm光刻机SSA800批量交付 良率超90%？媒体辟谣：假消息 (凤凰网/快科技, citing 芯智讯)](https://tech.ifeng.com/c/8t0l6csZTBT) (10 May 2026)
+- [发展历程 (上海微电子装备（集团）股份有限公司 official website)](https://www.smee.com.cn/eis.pub?service=homepageService&method=indexinfo&onclicknodeno=1_2_2)
+- [Additions to the Entity List (FR Doc 2022-27151), effective 16 December 2022 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2022-12-19/html/2022-27151.htm) (19 Dec 2022)
+- [国产28nm光刻机SSA800批量交付 良率超90%？媒体辟谣：假消息 (快科技 via 凤凰网, summarising 芯智讯)](https://tech.ifeng.com/c/8t0l6csZTBT) (10 May 2026)
 - [锚定科技强国目标，“十五五”聚力启程 (科技日报)](https://www.stdaily.com/web/gdxw/2026-03/04/content_479913.html) (04 Mar 2026)
 - [阴和俊在全国科技工作会议上作工作报告 (科学技术部)](https://www.most.gov.cn/kjbgz/202601/t20260127_195800.html) (27 Jan 2026)
+- [China starts production of home-grown immersion DUV chipmaking tools (Reuters, via The Standard)](https://www.thestandard.com.hk/innovation/article/338440/China-starts-production-of-home-grown-immersion-DUV-chipmaking-tools) (28 Jul 2026)
+- [China's SMEE Showcases Lithography Systems with 90%+ Localized Parts, Claims 10M+ Wafers Processed (TrendForce)](https://www.trendforce.com/news/2026/11/09/news-chinas-smee-showcases-lithography-systems-with-90-localized-parts-claims-10m-wafer/) (09 Nov 2026)
+- [China's SMEE Reportedly Wins RMB 110M Lithography Tool Contract Amid Domestic Push (TrendForce)](https://www.trendforce.com/news/2025/12/26/news-chinas-smee-reportedly-wins-rmb-110m-lithography-tool-contract-amid-domestic-push/) (26 Dec 2025)
+- [上海微电子首台2.5D/3D先进封装光刻机发运 (品玩)](https://www.pingwest.com/w/258110) (07 Feb 2022)
+- [The U.S. Restricted China's Chipmaking-Tech Champion. Its New Spinoff Is Another Story. (Kharon)](https://www.kharon.com/brief/semiconductors-lithography-smee-amies-technology-entity-list-export-controls) (05 Mar 2026)
 
 ---
 

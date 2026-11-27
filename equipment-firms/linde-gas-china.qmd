@@ -1,7 +1,7 @@
 ---
 title: "Linde Gas China · 林德气体（中国）有限公司"
 subtitle: "Specialty Gas"
-description: "A foreign (German/UK-headquartered) industrial gas major with confirmed on-the-ground manufacturing in China specifically to supply chip fabs — not merely …"
+description: "A foreign industrial gas major (Linde plc: incorporated in Ireland, head office in Woking, UK; formerly Germany's Linde AG) with on-the-ground production i…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A foreign (German/UK-headquartered) industrial gas major with confirmed on-the-ground manufacturing in China specifically to supply chip fabs — not merely a sales office. Linde built and started up dedicated ultra-high-purity nitrogen generation and air-separation plants in Shanghai for named China fabs, including a 20-year supply contract with GTA Semiconductor in Lingang and an air-separation plant serving HLMC (Hua Hong).
+A foreign industrial gas major (Linde plc: incorporated in Ireland, head office in Woking, UK; formerly Germany's Linde AG) with on-the-ground production in China built to supply chip fabs, not merely a sales office. Its electronics joint venture Linde LienHwa built and runs ultra-high-purity nitrogen plants in Shanghai's Lingang zone under a 20-year contract with GTA Semiconductor, and Linde started up an air separation plant serving Shanghai Huali Microelectronics (HLMC) in January 2020.
 :::
 
 ## What does this firm supply?
 
-Ultra-high-purity industrial and electronic gases (nitrogen, oxygen, argon, and specialty electronic gases) piped or delivered directly to fab customers — confirmed named customers include GTA Semiconductor and Shanghai Huali Microelectronics (HLMC), with broader on-site gas production facilities across China's major fab clusters.
+Ultra-high-purity bulk gases (nitrogen, oxygen, argon, hydrogen, helium, CO2) and compressed dry air, produced on site or piped to fab customers. Named customers include GTA Semiconductor and HLMC; Linde said in 2017 it already supplied more than a dozen electronics facilities in China.
 
 ## Key Facts
 
@@ -32,16 +32,16 @@ Ultra-high-purity industrial and electronic gases (nitrogen, oxygen, argon, and 
 | **Node Capability** | Not applicable — a materials/gas supplier, not a process-node-specific tool |
 | **Founded** | Unknown |
 | **HQ** | Shanghai |
-| **Capacity** | 110,000 Nm3/h gaseous nitrogen (combined, 2017 China electronics plants), as of 2017 — combined capacity of the 2017 investment batch only; not Linde's total China electronics capacity |
+| **Capacity** | Planned: 110,000 Nm3/h gaseous nitrogen (combined, 2017 China electronics plants), as of 2017 — announced capacity of the 2017 investment batch (foundry, memory and flat-panel fabs), due on stream by end-2017; not Linde's total China electronics capacity |
 | **Entity List** | No |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2009**: UHP nitrogen/oxygen plant + H2 generator for new 300mm fab in Dalian (ops early 2009)
-- **2017**: Multiple on-site N2 plants for China electronics fabs, >110,000 Nm3/h combined, on stream end-2017
-- **2020**: Air separation plant + on-site N2/CDA started up in Shanghai to supply HLMC (Hua Hong)
-- **2020**: First of two UHP N2 generators started in Shanghai Lingang for GTA Semiconductor (20-yr deal)
+- **2009**: UHP nitrogen/oxygen plant + hydrogen generator for a new 300mm fab in Dalian, planned to start early 2009 (customer unnamed)
+- **2017**: Multiple on-site N2 plants for China foundry, memory and display fabs, >110,000 Nm3/h combined, planned on stream by end-2017
+- **2020**: Air separation plant + on-site N2/CDA started up in Shanghai to supply HLMC (Hua Hong group)
+- **2020**: First of two UHP N2 generators started in Shanghai Lingang for GTA Semiconductor (20-year deal, via Linde LienHwa JV)
 
 ## Manufacturing Sites in China
 
@@ -51,10 +51,11 @@ Ultra-high-purity industrial and electronic gases (nitrogen, oxygen, argon, and 
 
 ## Sources
 
-- [Linde Starts Up New Plant in China to Supply GTA Semiconductor](https://www.linde.com/news-and-media/2020/linde-starts-up-new-plant-in-china-to-supply-gta-semiconductor) (28 Sep 2026)
-- [Linde Starts Up New Plant in China to Supply Shanghai Huali Microelectronics](https://www.linde.com/news-and-media/2020/linde-starts-up-new-plant-in-china-to-supply-shanghai-huali-microelectronics) (28 Sep 2026)
-- [Linde invests over EUR 110 million in China to strengthen position as supplier of choice for electronics manufacturers](https://www.prnewswire.com/news-releases/linde-invests-over-eur-110-million-in-china-to-strengthen-position-as-supplier-of-choice-for-electronics-manufacturers-300422247.html) (28 Sep 2026)
-- [Linde expands China semiconductor business](https://siliconsemiconductor.net/article/70279/Linde_expands_China_semiconductor_business) (15 Jan 2008)
+- [Linde Starts Up New Plant in China to Supply GTA Semiconductor (Linde)](https://www.linde.com/news-and-media/2020/linde-starts-up-new-plant-in-china-to-supply-gta-semiconductor) (06 May 2020)
+- [Linde Starts Up New Plant in China to Supply Shanghai Huali Microelectronics (Linde)](https://www.linde.com/news-and-media/2020/linde-starts-up-new-plant-in-china-to-supply-shanghai-huali-microelectronics) (23 Jan 2020)
+- [Linde invests over EUR 110 million in China to strengthen position as supplier of choice for electronics manufacturers (Linde via PR Newswire)](https://www.prnewswire.com/news-releases/linde-invests-over-eur-110-million-in-china-to-strengthen-position-as-supplier-of-choice-for-electronics-manufacturers-300422247.html) (13 Mar 2017)
+- [Linde expands China semiconductor business (Silicon Semiconductor)](https://siliconsemiconductor.net/article/70279/Linde_expands_China_semiconductor_business) (15 Jan 2008)
+- [Linde plc company record: incorporated in Ireland, business address Woking, UK (SEC EDGAR)](https://data.sec.gov/submissions/CIK0001707925.json)
 
 ---
 

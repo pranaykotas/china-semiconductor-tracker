@@ -1,7 +1,7 @@
 ---
 title: "AMEC (Advanced Micro-Fabrication Equipment) · 中微半导体设备（上海）股份有限公司"
-subtitle: "Etch, Deposition (MOCVD)"
-description: "Founded by veteran semiconductor engineer Dr."
+subtitle: "Etch (CCP, ICP), Deposition (LPCVD, ALD, epi, MOCVD), metrology (early)"
+description: "Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive."
 date: last-modified
 format:
   html:
@@ -16,33 +16,33 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded by veteran semiconductor engineer Dr. Gerald Yin (尹志尧) in May 2004 — not on the US Entity List as of the sources checked for this tracker, notable given how central etch tools are to advanced-node manufacturing. H1 2026 revenue reached ¥6.691 billion (+34.9% year-on-year) with net profit of ¥2.825 billion, up roughly 300% year-on-year; the company reported several key etch processes for advanced logic and memory devices reaching mass production during the half, and a second Lingang, Shanghai facility was reportedly being planned.
+Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive. AMEC is not on the US Commerce Entity List. It was placed on the Pentagon's 1260H list of 'Chinese military companies' in January 2024, sued, and was removed by a Federal Register notice dated 13 December 2024; it does not appear on the June 2026 1260H list. FY2025 revenue was ¥12.38 billion (+36.6%), of which etch tools ¥9.83 billion, with net profit of ¥2.11 billion (+30.7%). In the first nine months of 2026 revenue reached ¥10.33 billion (+28.1%) and net profit ¥4.13 billion (+241%); much of the profit jump came from fair-value and disposal gains on equity holdings, including the sale of part of its Piotech stake, while recurring net profit rose 83% to ¥1.62 billion.
 :::
 
 ## What does this firm supply?
 
-Plasma etching systems (Capacitively Coupled Plasma and Inductively Coupled Plasma, under the Primo brand) and MOCVD deposition tools used in compound semiconductor and LED manufacturing.
+Plasma etch systems (CCP and ICP, under the Primo and Nanova brands), thin-film deposition tools (LPCVD, ALD, Si/SiGe epitaxy), MOCVD tools for GaN LED and power-device epitaxy (the largest MOCVD supplier for GaN-based LEDs since 2017, per the company), and early CMP and optical/e-beam metrology products. The company says it has developed 54 tool types.
 
 ## Key Facts
 
 | | |
 |---|---|
 | **Category** | Equipment |
-| **Segment** | Etch, Deposition (MOCVD) |
-| **Node Capability** | Plasma etch tools (Primo CCP/ICP series) in use down to 5nm at some customers, per company statements |
+| **Segment** | Etch (CCP, ICP), Deposition (LPCVD, ALD, epi, MOCVD), metrology (early) |
+| **Node Capability** | Company states its plasma etch tools are used from 65nm down to 3nm and more advanced nodes, including volume sales of CCP etch tools to overseas 3nm lines (customer not named) (2025 annual report). |
 | **Founded** | 2004 |
 | **HQ** | Shanghai |
 | **Capacity** | Not yet recorded |
 | **Entity List** | No |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2021**: Etch tools on tier-1 lines 65nm to 5nm; 12-inch etch used for key 5nm/sub-5nm steps
-- **2021**: 1,500th CCP etch reaction chamber shipped; products used at 5nm and below
-- **2025**: Advanced-logic MOL etch and memory ultra-high-aspect-ratio etch in volume; >6,800 etch chambers shipped
-- **2025**: LPCVD cumulative shipments pass 300 chambers; RP-epi tools at customers for qualification
-- **2026**: >8,800 reaction chambers in volume production on 220+ lines (all tool types)
+- **2021**: Company says 12-inch etch tools used on 5nm production lines (company statement)
+- **2021**: 1,500th CCP etch reaction chamber shipped
+- **2025**: Cumulative CCP etch installs above 5,000 chambers and ICP 1,800 chambers; CCP etch sold to overseas 3nm lines
+- **2025**: Thin-film (LPCVD/ALD) shipments pass 300 chambers; Si/SiGe epi tools at customers for production qualification
+- **2026**: More than 9,300 reaction chambers in volume production at domestic and overseas lines (end-September 2026)
 
 ## Manufacturing Sites in China
 
@@ -55,20 +55,12 @@ Plasma etching systems (Capacitively Coupled Plasma and Inductively Coupled Plas
 
 ## Sources
 
-- [中微公司荣获“杰出半导体设备奖” (科技日报)](https://www.stdaily.com/web/gdxw/2026-03/30/content_495067.html) (30 Mar 2026)
-- [China's Amec setting industry standard for chipmaking tech, founder says](https://www.scmp.com/tech/tech-trends/article/3353937/chinas-amec-semiconductor-technology-now-industry-standard-adopted-rivals-founder) (28 Sep 2026)
-- [中微公司上半年归母净利增长3倍 刻蚀设备新品取得重复订单 临港二期项目拟投建 (财联社)](https://www.cls.cn/detail/2458571) (28 Sep 2026)
-- [[News] China's AMEC Reportedly Saw Plasma Etching Grow at 50% CAGR, Backs 5nm Without EUV](https://www.trendforce.com/news/2025/06/03/news-chinas-amec-reportedly-saw-plasma-etching-grow-at-50-cagr-believes-5nm-achievable-without-euv/) (03 Jun 2025)
-- [中微公司：公司 12 英寸高端刻蚀设备已应用于 5nm 芯片生产线](https://www.ithome.com/0/544/414.htm) (06 Apr 2021)
-- [中微公司：第 1500 个 CCP 刻蚀设备反应台顺利付运](https://www.ithome.com/0/584/412.htm) (03 Nov 2021)
-- [中微公司2025年营收123亿元创新高，净利润同增30.69%，薄膜设备成新增长点 | 财报见闻](https://wallstreetcn.com/articles/3766347) (27 Feb 2026)
-- [中微公司董事长尹志尧：已开发出 54 种高端半导体设备，刻蚀和薄膜设备的加工的精度已经达到了原子级水平](https://www.ithome.com/0/984/806.htm) (02 Aug 2026)
-- [中微临港产业化基地正式启用：到2035年要成第一流半导体设备公司](https://m.thepaper.cn/newsDetail_forward_28286932) (02 Aug 2024)
-- [中微公司上半年营收同比增长34.89%，净利润增300.22%，斥资35亿扩产能 | 财报见闻](https://wallstreetcn.com/articles/3779798) (19 Aug 2026)
-- [中微公司董事长尹志尧：到 2035 年在规模、产品竞争力上成为全球第一梯队的半导体设备公司](https://www.ithome.com/0/984/618.htm) (01 Aug 2026)
-- [中微公司成都研发及生产基地 暨西南总部项目正式开工](https://cn.chinadaily.com.cn/a/202510/17/WS68f20182a310c4deea5ece2c.html) (17 Oct 2025)
-- [Federal Register Vol. 89 No. 234, Additions to the Entity List (2024-28267)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
-- [钛媒体 (林志佳)](https://www.tmtpost.com/7541066.html) (19 Apr 2025)
+- [中微半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF) (31 Mar 2026)
+- [中微公司 2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-20/1225482884.PDF) (20 Aug 2026)
+- [中微公司 2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-31/1225646685.PDF) (31 Oct 2026)
+- [Notice of Removal of Designated Chinese Military Companies (FR Doc 2024-30018), Department of Defense (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-30018.htm) (18 Dec 2024)
+- [Notice of Availability of Designation of Chinese Military Companies (FR Doc 2026-11571) (Federal Register)](https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies) (10 Jun 2026)
+- [中微公司：公司 12 英寸高端刻蚀设备已应用于 5nm 芯片生产线 (IT之家)](https://www.ithome.com/0/544/414.htm) (06 Apr 2021)
 
 ---
 

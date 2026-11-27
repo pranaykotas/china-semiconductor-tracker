@@ -1,7 +1,7 @@
 ---
 title: "Air Liquide China (Electronics) · 液化空气（中国）投资有限公司"
 subtitle: "Specialty Gas"
-description: "A foreign (French-headquartered) industrial gas major with one of the largest confirmed manufacturing footprints of any multinational in China — close to 9…"
+description: "A foreign (French) industrial gas major with a large manufacturing footprint in China: by its own corporate profile, close to 90 plants in more than 40 Chi…"
 date: last-modified
 format:
   html:
@@ -16,12 +16,12 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A foreign (French-headquartered) industrial gas major with one of the largest confirmed manufacturing footprints of any multinational in China — close to 90 factories across 40+ Chinese cities and over 4,000 employees overall, as of 2018, with a dedicated electronics business (ultra-high-purity gases, chemical liquids, and related equipment for semiconductor, flat-panel-display, and photovoltaic customers) employing over 3,000 of them. Represented here at its Shanghai electronics-business base; its actual gas plants are distributed nationally, not concentrated at one site — a genuine case where a single map marker understates the real footprint.
+A foreign (French) industrial gas major with a large manufacturing footprint in China: by its own corporate profile, close to 90 plants in more than 40 Chinese cities and over 4,000 employees, with a presence in China dating to 1916. Its electronics business supplies ultra-pure carrier gases, specialty gases and precursors to semiconductor, display and solar customers, and it has supplied SMIC since 2001, including an EUR 18m on-site nitrogen plant for SMIC's 28nm Beijing Fab B2 announced in December 2013. It is represented here at its Shanghai China headquarters; its gas plants are spread across the country, so a single map marker understates the real footprint.
 :::
 
 ## What does this firm supply?
 
-Ultra-high-purity carrier gases, electronic specialty gases, and chemical liquids for semiconductor fabs, alongside related delivery equipment — a parallel supplier to Linde in the same specialty-gas chokepoint category.
+Ultra-pure bulk carrier gases (nitrogen, hydrogen, oxygen, argon, helium, CDA), electronic specialty gases and mixtures from its Shanghai electronics materials centre, advanced precursors, and gas and chemical delivery systems and on-site services for fabs. A parallel supplier to Linde in the same specialty-gas chokepoint category.
 
 ## Key Facts
 
@@ -32,27 +32,26 @@ Ultra-high-purity carrier gases, electronic specialty gases, and chemical liquid
 | **Node Capability** | Not applicable — a materials/gas supplier, not a process-node-specific tool |
 | **Founded** | Unknown |
 | **HQ** | Shanghai |
-| **Capacity** | 52,000 Nm3/h nitrogen (Wuhan plant), as of 2022 — single-plant capacity, planned start 2022; group China electronics total not disclosed |
+| **Capacity** | Planned: 52,000 Nm3/h nitrogen (Wuhan plant), as of 2021-06 — single-plant capacity announced June 2021, planned operational 2022; start-up not confirmed; group China electronics total not disclosed |
 | **Entity List** | No |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2014**: On-site UHP nitrogen generator for SMIC Beijing Fab B2 (300mm, 28nm), EUR 18m, start early 2014
-- **2022**: Wuhan plant, 52,000 Nm3/h N2 plus O2/Ar, for a flash memory leader; EUR ~70m
-- **2027**: Four UHP N2 units for electronics customers in YRD/PRD, >100,000 Nm3/h, start late 2027-early 2028
+- **2014**: On-site UHP nitrogen generator and bulk gas supply for SMIC Beijing Fab B2 (300mm, 28nm), EUR 18m, fab due to start early 2014
+- **2022**: Wuhan plant, 52,000 Nm3/h N2 plus O2/Ar, for a major memory chipmaker it has supplied for 12+ years; ~EUR 70m, planned operational 2022
 
 ## Manufacturing Sites in China
 
 - **Air Liquide on-site N2 generator, SMIC Beijing Fab B2** (Beijing) — Ultra-high-purity nitrogen and bulk carrier gases for SMIC's 300mm 28nm fab
-- **Air Liquide Wuhan electronics gas plant** (Wuhan) — 52,000 Nm3/h nitrogen plus oxygen and argon for a flash-memory maker (unnamed; YMTC is the Wuhan flash maker but not named)
+- **Air Liquide Wuhan electronics gas plant** (Wuhan) — 52,000 Nm3/h nitrogen plus oxygen and argon for a major memory chipmaker (unnamed in the release)
+- **Air Liquide China Electronics Materials Centre** (Shanghai) — Electronic specialty gases and mixtures (production, mixing, filling); opened 2008, expanded 2014 and 2017
 
 ## Sources
 
-- [液化空气集团 在中国 (Air Liquide China corporate overview)](https://www.airliquide.com/sites/airliquide.com/files/2018/03/02/ye_hua_kong_qi_ji_tuan_zai_zhong_guo_.pdf) (28 Sep 2026)
-- [Air Liquide signs a major ultra-pure carrier gases contract in China](https://www.airliquide.com/group/press-releases-news/2013-12-05/air-liquide-signs-major-ultra-pure-carrier-gases-contract-china) (05 Dec 2013)
-- [Air Liquide announces new investment to reinforce its position in the electronics hub of Wuhan, China](https://cn.airliquide.com/en/air-liquide-announces-new-investment-reinforce-its-position-electronics-hub-wuhan-china) (28 Jun 2021)
-- [Air Liquide strengthens footprint in China's key semiconductor basins with major investments](https://cn.airliquide.com/en/air-liquide-strengthens-footprint-chinas-key-semiconductor-basins-major-investments) (02 Jul 2026)
+- [液化空气集团在中国 (Air Liquide China corporate profile)](https://www.airliquide.com/sites/airliquide.com/files/2018/03/02/ye_hua_kong_qi_ji_tuan_zai_zhong_guo_.pdf)
+- [Air Liquide signs a major ultra-pure carrier gases contract in China (Air Liquide press release, AMF regulatory filing)](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2013/12/FCBWR074804_20131205.pdf) (05 Dec 2013)
+- [Air Liquide announces new investment to reinforce its position in the electronics hub of Wuhan, China (Air Liquide press release, AMF regulatory filing)](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2021/06/FCBWR134777_20210628.pdf) (28 Jun 2021)
 
 ---
 

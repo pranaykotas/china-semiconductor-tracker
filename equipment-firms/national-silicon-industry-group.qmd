@@ -1,7 +1,7 @@
 ---
-title: "National Silicon Industry Group (NSIG) · 沪硅产业集团股份有限公司"
+title: "National Silicon Industry Group (NSIG) · 上海硅产业集团股份有限公司"
 subtitle: "Wafers"
-description: "China's largest domestic semiconductor silicon wafer producer, founded December 2015 — announced a ¥13.2 billion ($1.82B) investment in 2024 to expand 300m…"
+description: "China's largest domestic semiconductor silicon wafer producer, incorporated on 9 December 2015 by Shanghai Guosheng, the National IC Industry Investment Fu…"
 date: last-modified
 format:
   html:
@@ -12,16 +12,16 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/material-national-silicon-industry-group.png"
 ---
 
-**Chinese name:** 沪硅产业集团股份有限公司 (Hù Guī Chǎnyè Jítuán Gǔfèn Yǒuxiàn Gōngsī)
+**Chinese name:** 上海硅产业集团股份有限公司 (Shànghǎi Guī Chǎnyè Jítuán Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-China's largest domestic semiconductor silicon wafer producer, founded December 2015 — announced a ¥13.2 billion ($1.82B) investment in 2024 to expand 300mm wafer capacity toward 1.2 million wafers per month, from 450,000/month at end-2023 (650,000 at end-2024, 850,000 at end-2025, per company filings). The expansion is ahead of its original pace: H1 2026 revenue grew 36.5% year-on-year with 300mm wafer shipment volume up over 90%, and combined Shanghai + Taiyuan 300mm capacity had already reached roughly 1 million wafers/month, with 1.2 million/month now targeted by end of 2026 rather than as a multi-year goal.
+China's largest domestic semiconductor silicon wafer producer, incorporated on 9 December 2015 by Shanghai Guosheng, the National IC Industry Investment Fund and others, and listed on the STAR Market (688126). Its main 300mm wafer subsidiary, Shanghai Xinsheng (上海新昇, a.k.a. Zing Semiconductor), and three related Xinsheng companies at the same Lingang site were added to the US Entity List in the rule effective 2 December 2024; the listed parent itself is not named. In 2024 it announced a ¥13.2 billion project to lift 300mm capacity to 1.2 million wafers/month, from 450,000 at end-2023 (650,000 at end-2024, 850,000 at end-2025, about 1 million at mid-2026, per company filings). The business is growing but loss-making: FY2025 revenue was ¥3.72 billion (+9.7%) with a net loss of ¥1.51 billion, partly from goodwill impairment on Simgui and Okmetic. In the first nine months of 2026 revenue rose 37.7% to ¥3.64 billion on 300mm shipments, with a net loss of ¥728 million, but Q3 2026 alone was profitable (¥237 million).
 :::
 
 ## What does this firm supply?
 
-300mm (12-inch) semiconductor-grade silicon wafers and SOI (silicon-on-insulator) substrates — the base material every fab in this tracker depends on, regardless of the fab's own ownership category or node.
+300mm (12-inch) polished and epitaxial silicon wafers for logic, memory, image-sensor and power chips (Shanghai Xinsheng and the Taiyuan base), 200mm-and-below polished, epi and SOI wafers (Simgui/新傲 and Finland's Okmetic), and 300mm SOI from a pilot line. These are the base material that every fab in this tracker depends on, whatever its ownership or node.
 
 ## Key Facts
 
@@ -34,15 +34,15 @@ China's largest domestic semiconductor silicon wafer producer, founded December 
 | **HQ** | Shanghai |
 | **Capacity** | 1,000,000 300mm wafers/month, as of 2026-06 — installed, Shanghai + Taiyuan combined; company targets 1.2m/month by end-2026 |
 | **Entity List** | No |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
 - **2018**: Shanghai Xinsheng reaches volume production of 300mm wafers (first 300mm ingot pulled 2016)
 - **2023**: 300mm wafer capacity reaches 450k wafers/month
-- **2024**: 300mm wafer capacity 650k/month; 300mm SOI 80k wafers/year
-- **2025**: 300mm wafer capacity 850k/month; 300mm SOI 160k wafers/year
-- **2026**: Shanghai+Taiyuan 300mm capacity 1.0m/month; Taiyuan in bulk prime-wafer sales; SOI pilot line ~300k/yr
+- **2024**: 300mm wafer capacity 650k/month; 300mm SOI line ~80k wafers/year
+- **2025**: Shanghai + Taiyuan 300mm capacity 850k/month; 300mm SOI 160k wafers/year
+- **2026**: Shanghai + Taiyuan 300mm capacity 1.0m/month (June 2026); 300mm SOI pilot line ~300k/year; target 1.2m/month by end-2026
 
 ## Manufacturing Sites in China
 
@@ -52,13 +52,13 @@ China's largest domestic semiconductor silicon wafer producer, founded December 
 
 ## Sources
 
-- [沪硅产业大硅片传奇 (上海证券报)](https://paper.cnstock.com/html/2023-07/28/content_1800214.htm) (28 Jul 2023)
-- [China-based National Silicon Industry to double wafer production capacity to foster self-reliant chip ecosystem](https://www.digitimes.com/news/a20240613VL201/national-silicon-industry-wafer-production-capacity-ic-manufacturing.html) (13 Jun 2024)
-- [沪硅产业：2026年上半年营收同比增长36.51% 300mm硅片销量增幅超90% (中证网)](https://www.cs.com.cn/ssgs/01/2026/08/20/detail_2026082010032570.html) (20 Aug 2026)
-- [再投 68 亿元！国产大硅片战事升级，7 大玩家冲锋 (IT之家)](https://www.ithome.com/0/622/062.htm) (02 Jun 2022)
+- [上海硅产业集团股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-17/1225114274.PDF) (17 Apr 2026)
+- [沪硅产业 2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-20/1225483472.PDF) (20 Aug 2026)
+- [沪硅产业 2026年第三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-31/1225648934.PDF) (31 Oct 2026)
+- [沪硅产业 2024年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2025-04-24/1223237698.PDF) (24 Apr 2025)
+- [Additions and Modifications to the Entity List (FR Doc 2024-28267), effective 2 December 2024 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
 - [沪硅产业拟132亿元投建300mm硅片产能升级项目 产能将达120万片/月 (证券时报)](https://www.stcn.com/article/detail/1228001.html) (11 Jun 2024)
-- [上海硅产业集团股份有限公司关于2025年年度报告的信息披露监管问询函的回复公告 (2026-039)](https://static.cninfo.com.cn/finalpage/2026-07-29/1225445535.PDF) (29 Jul 2026)
-- [豪掷114.48亿元！千亿半导体龙头，携手股东增资子公司 (中国证券报)](https://stock.10jqka.com.cn/20260618/c677582426.shtml) (18 Jun 2026)
+- [沪硅产业大硅片传奇 (上海证券报)](https://paper.cnstock.com/html/2023-07/28/content_1800214.htm) (28 Jul 2023)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
-title: "Naura Technology · 北方华创"
-subtitle: "Etch, Deposition, CMP"
-description: "China's largest semiconductor equipment maker, formed from the restructuring of Beijing Sevenstar Electronics and North Microelectronics — added to the US …"
+title: "Naura Technology · 北方华创科技集团股份有限公司"
+subtitle: "Etch, Deposition (PVD, CVD, ALD, epi), Thermal processing, Cleaning, Ion implant, ECP, Track (via Kingsemi)"
+description: "China's largest listed semiconductor equipment maker by revenue, formed from the restructuring of Beijing Sevenstar Electronics (incorporated 2001) and Nor…"
 date: last-modified
 format:
   html:
@@ -12,36 +12,35 @@ format:
       image: "https://fabs-china.pranaykotas.com/images/cards/material-naura-technology.png"
 ---
 
-**Chinese name:** 北方华创 (Běifāng Huáchuàng)
+**Chinese name:** 北方华创科技集团股份有限公司 (Běifāng Huáchuàng Kējì Jítuán Gǔfèn Yǒuxiàn Gōngsī)
 
 ::: {.callout-tip}
 ## Why This Matters
-China's largest semiconductor equipment maker, formed from the restructuring of Beijing Sevenstar Electronics and North Microelectronics — added to the US Entity List in the December 2024 action that named 140 Chinese semiconductor firms. H1 2026 revenue reached ¥20.161 billion (+24.9% year-on-year) with net profit of ¥3.37 billion (+5.05%), driven by rising market share in etch and deposition tools.
+China's largest listed semiconductor equipment maker by revenue, formed from the restructuring of Beijing Sevenstar Electronics (incorporated 2001) and North Microelectronics, and renamed NAURA in February 2017. Naura Technology Group and eight of its regional Naura subsidiaries were added to the US Entity List in the rule effective 2 December 2024. FY2025 revenue was ¥39.35 billion (+30.85%) with IC-equipment revenue up more than 50%, but net profit fell 1.77% to ¥5.52 billion as R&D expense rose 47%. Growth slowed in 2026: H1 revenue ¥20.16 billion (+24.9%, net profit ¥3.37 billion, +5.05%), and nine-month revenue ¥31.47 billion (+15.26%) with Q3 revenue up only 1.31% year-on-year (net profit ¥5.39 billion, +5.10%).
 :::
 
 ## What does this firm supply?
 
-Etch systems, deposition tools (CVD and PVD), thermal processing equipment, and wafer cleaning systems — alongside NAURA, AMEC, and Piotech helped raise China's global deposition-tool market share from roughly 2% to 7% between 2019 and 2024.
+A broad front-end tool platform: ICP and CCP etch, PVD, CVD and ALD deposition, vertical furnaces and other thermal processing, epitaxy, wet cleaning, and since 2025 ion implanters, electroplating (ECP) and bonding tools. The 2025 acquisition of Kingsemi (芯源微) added coater/developer (track) tools. It also makes vacuum equipment for PV and lithium-battery production and precision electronic components.
 
 ## Key Facts
 
 | | |
 |---|---|
 | **Category** | Equipment |
-| **Segment** | Etch, Deposition, CMP |
-| **Node Capability** | Advanced-node etch/deposition tools in volume use at SMIC and other mature-node fabs; not confirmed at leading-edge (sub-14nm) nodes |
+| **Segment** | Etch, Deposition (PVD, CVD, ALD, epi), Thermal processing, Cleaning, Ion implant, ECP, Track (via Kingsemi) |
+| **Node Capability** | Filings no longer state a node. The 2019 placement filing said its 12-inch tools had completed 90-28nm process work and 14nm tools were at customers for qualification, with 5/7nm tools in R&D. Use on leading-edge (7nm-class and below) lines has not been confirmed by the company. |
 | **Founded** | 2001 |
 | **HQ** | Beijing |
 | **Capacity** | Planned: 500 IC equipment units/year (planned, Majuqiao phase IV), as of 2021 — planned design capacity of 2021 fundraising project, not confirmed installed output; plus 500 emerging-semi, 300 LED, 700 PV tools/year |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | 26 Nov 2026 |
 
 ## Capability Trajectory
 
-- **2019**: 12-inch tools qualified 90-28nm; 28nm+ in volume; 14nm tools at customer for qualification
-- **2019**: 28nm-and-above IC tools in mass production; key 14nm tools in validation
-- **2022**: Oxidation furnace, etch, cleaning tools validated at SMIC for 90/55/40/28nm
-- **2025**: Vertical furnace and PVD each pass 1,000 units delivered; ion implant and ECP tools launched
+- **2019**: 12-inch tools completed 90-28nm process work under the 02 national programme; 14nm tools delivered to customers for qualification; 5/7nm tool R&D planned
+- **2022**: Oxidation furnace, etch and cleaning tools validated at SMIC for 90/55/40/28nm (press report of SMIC IPO filings)
+- **2025**: Vertical furnace and PVD each pass 1,000 units delivered (after etch); ion implant, ECP and bonding tools launched; Kingsemi (track) acquisition integrated
 
 ## Manufacturing Sites in China
 
@@ -51,14 +50,13 @@ Etch systems, deposition tools (CVD and PVD), thermal processing equipment, and 
 
 ## Sources
 
-- [北方华创董事长赵晋荣：着力打造规范透明高效国有上市公司形象 (中证网)](https://www.cs.com.cn/xwzx/hg/202304/t20230422_6339334.html) (22 Apr 2023)
-- [US adds 140 Chinese semiconductor firms to Entity List, targeting key equipment makers](https://technode.com/2024/12/03/us-adds-140-chinese-semiconductor-firms-to-entity-list-targeting-key-equipment-makers/) (03 Dec 2024)
-- [5000亿市值半导体设备龙头发半年报：营收狂飙25%、净利仅增5%！ (每日经济新闻)](https://www.mrjjxw.com/articles/2026-08-25/4555845.html) (25 Aug 2026)
-- [北方华创 非公开发行A股股票募集资金使用的可行性分析报告（修订稿）](https://disc.static.szse.cn/disc/disk02/finalpage/2019-07-06/6d7b8829-3f4e-4f2a-8587-fc07f620ec19.PDF) (06 Jul 2019)
-- [北方华创 非公开发行股票募集资金使用可行性分析报告](https://disc.static.szse.cn/disc/disk02/finalpage/2021-04-22/9da9c849-2973-46e8-a2a1-74e021fd40cd.PDF) (22 Apr 2021)
-- [不止晶圆代工，中芯国际捧出 10 个 IPO (IT之家/芯东西)](https://www.ithome.com/0/625/385.htm) (20 Jun 2022)
-- [北方华创(002371)2025年报及2026年一季报点评：收入保持稳健增长 平台型龙头持续完善产品矩阵](https://m.gelonghui.com/news/5228431) (06 May 2026)
-- [Federal Register Vol. 89 No. 234, Additions to the Entity List (2024-28267)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
+- [北方华创科技集团股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF) (18 Apr 2026)
+- [北方华创 2026年半年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF) (26 Aug 2026)
+- [北方华创 2026年三季度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF) (30 Oct 2026)
+- [北方华创 非公开发行A股股票募集资金使用的可行性分析报告（修订稿） (深交所)](https://disc.static.szse.cn/disc/disk02/finalpage/2019-07-06/6d7b8829-3f4e-4f2a-8587-fc07f620ec19.PDF) (06 Jul 2019)
+- [北方华创 非公开发行股票募集资金使用可行性分析报告 (深交所)](https://disc.static.szse.cn/disc/disk02/finalpage/2021-04-22/9da9c849-2973-46e8-a2a1-74e021fd40cd.PDF) (22 Apr 2021)
+- [Additions and Modifications to the Entity List, 89 FR 96790 (FR Doc 2024-28267), effective 2 December 2024 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm) (05 Dec 2024)
+- [不止晶圆代工，中芯国际捧出 10 个 IPO (IT之家, reprinting 芯东西)](https://www.ithome.com/0/625/385.htm) (20 Jun 2022)
 
 ---
 
