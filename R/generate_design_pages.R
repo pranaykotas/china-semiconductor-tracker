@@ -45,6 +45,7 @@ format:
 | **Location** | {city}, {province} |
 | **Product Focus** | {product_focus} |
 | **Node Sophistication** | {node_sophistication} |
+| **Listing Stage** | {listing_text} |
 | **Entity List** | {entity_list_text} |
 | **Last Verified** | {last_verified_text} |
 
@@ -75,6 +76,8 @@ for (i in 1:nrow(firms)) {
   zh_name_block <- if (!is.na(f$name_zh)) glue("**Chinese name:** {f$name_zh} ({f$name_pinyin})") else "*Chinese name not yet verified.*"
   founded_text <- if (!is.na(f$founded)) as.character(f$founded) else "Unknown"
   entity_list_text <- if (isTRUE(f$entity_list_flagged)) paste0("Yes — ", f$entity_list_name) else "No"
+  listing_text <- if (!is.na(f$listing_stage)) f$listing_stage else "Not recorded"
+
   # Two scores (see design.qmd): Ambition = what the firm attempts; Progress = what it has delivered.
   # Each row shows the bar, the score and the two dimensions it averages.
   score_row <- function(label, score, parts) {

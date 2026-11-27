@@ -28,7 +28,7 @@ After editing any `data/*.yml`, re-run the matching `R/generate_*_pages.R`; prof
 ## Data files
 
 - `data/facilities.yml`: fabs and back-end sites. Enums are in the file header. Cancelled projects stay on record but are excluded from investment totals.
-- `data/design.yml`: chip design firms. `category`: `Fabless` | `State-Backed Design House` | `EDA & IP Provider`.
+- `data/design.yml`: chip design firms. `category`: `Fabless` | `State-Backed Design House` | `EDA & IP Provider`. `listing_stage`: `Unlisted` | `Tutoring filed` (CSRC 辅导备案) | `Application filed` (SSE/SZSE accepted, or HKEX A1 live) | `Listed`. Coverage = listed/pre-IPO firms, US-designated firms, plus a start-up cohort (added Nov 2026) on new architectures; start-up entries rest on announcements and press, not audited filings.
 - `data/materials.yml`: equipment & materials chokepoint firms.
 - `data/funding.yml`: Big Fund and other funding vehicles.
 

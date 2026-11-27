@@ -24,6 +24,7 @@ FACILITY_TYPE = {"Fab", "Memory", "Assembly & Packaging", "Compound Semiconducto
 FACILITY_CATEGORY = {"State-Backed", "Private", "JV", "Foreign-Invested"}
 FUNDING_SOURCE = {"Big Fund I", "Big Fund II", "Big Fund III", "Local Govt", "Private", "Foreign", "Not disclosed"}
 DESIGN_CATEGORY = {"Fabless", "State-Backed Design House", "EDA & IP Provider"}
+LISTING_STAGE = {"Unlisted", "Tutoring filed", "Application filed", "Listed"}
 MATERIALS_CATEGORY = {"Equipment", "Materials", "Wafer/Substrate"}
 
 # Rough bounding box for mainland China (generous margins)
@@ -200,6 +201,8 @@ def validate_design(path: str = "data/design.yml") -> int:
         check_sources(label, f.get("sources"))
         check_entity_list(label, f.get("entity_list"))
         check_date(label, "last_verified", f.get("last_verified"))
+        if f.get("listing_stage") is not None:
+            check_enum(label, "listing_stage", f.get("listing_stage"), LISTING_STAGE)
         for k, v in (f.get("design_score") or {}).items():
             if v is not None and not (1 <= v <= 5):
                 err(label, f"design_score.{k} '{v}' must be between 1 and 5")

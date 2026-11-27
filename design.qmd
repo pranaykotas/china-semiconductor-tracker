@@ -28,6 +28,8 @@ design_categories_present <- c(
 
 As of `r format(Sys.Date(), "%B %Y")`, this tracker covers **`r nrow(firms)` design firms** spanning fabless companies, state-backed design houses, and EDA/IP providers.
 
+**How firms are chosen.** Coverage started with the firms that matter most and are best documented: listed and pre-IPO companies, and those on US designation lists. Their facts can be checked against exchange filings. From November 2026 the tracker also covers start-ups attempting new architectures (RISC-V, compute-in-memory, photonic and neuromorphic chips, chiplets). Of the firms tracked, `r sum(firms$listing_stage %in% "Listed")` are listed, `r sum(firms$listing_stage %in% c("Tutoring filed", "Application filed"))` are in the IPO process, and `r sum(firms$listing_stage %in% "Unlisted")` are unlisted. Start-up entries rest on company announcements, funding disclosures and the financial press rather than audited filings. The tracker is not a census: hundreds of small MCU, power and display-driver vendors are not listed.
+
 ## Design Firm Map
 
 ```{r map, echo=FALSE, warning=FALSE, message=FALSE}
@@ -133,6 +135,7 @@ table_data <- firms %>%
   mutate(
     Name = paste0('<a href="design-firms/', id, '.html">', name_en, '</a>'),
     Category = factor(category, levels = design_categories_present),
+    Stage = factor(listing_stage, levels = c("Unlisted", "Tutoring filed", "Application filed", "Listed")),
     Designation = factor(
       ifelse(entity_list_flagged, designation_label(entity_list_name), "No"),
       levels = c("No", "Entity List (BIS)", "Entity List · FN4", "DoD 1260H")
@@ -141,7 +144,7 @@ table_data <- firms %>%
     Progress = mapply(design_score_bar_html, progress, "Progress"),
     Location = paste0(city, ", ", province)
   ) %>%
-  select(Name, Category, Founded = founded, "Product Focus" = product_focus, Ambition, Progress, Location, Designation)
+  select(Name, Category, Stage, Founded = founded, "Product Focus" = product_focus, Ambition, Progress, Location, Designation)
 
 datatable(table_data, escape = FALSE, filter = list(position = "top", clear = TRUE), options = list(pageLength = 20, dom = "ftip", scrollX = TRUE), rownames = FALSE)
 ```
