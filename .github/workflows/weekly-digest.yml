@@ -38,7 +38,7 @@ jobs:
 
       - if: steps.cadence.outputs.run == 'true'
         name: Install dependencies
-        run: pip install anthropic pyyaml requests markdown
+        run: pip install anthropic pyyaml requests markdown googlenewsdecoder==0.2.2
 
       - if: steps.cadence.outputs.run == 'true'
         name: Generate digest

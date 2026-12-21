@@ -427,6 +427,16 @@ def decode_google_news_url(url: str) -> str | None:
     then ask Google's batchexecute endpoint for the publisher URL.
     Returns None if anything fails.
     """
+    # Primary: googlenewsdecoder (pinned in weekly-digest.yml, as in the India
+    # tracker); maintained upstream when Google changes the format again.
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        result = gnewsdecoder(url, interval=1)
+        if result.get("success") and str(result.get("decoded_url", "")).startswith("http"):
+            return result["decoded_url"]
+    except Exception:
+        pass
+    # Fallback: same mechanism, done directly
     m = re.search(r"news\.google\.com/(?:rss/)?articles/([^?&/]+)", url)
     if not m:
         return None
