@@ -4,7 +4,7 @@ Weekly digest agent for the China Semiconductor Tracker
 (live at https://fabs-china.pranaykotas.com).
 
 Ported from the India tracker's weekly_digest.py. Architecture is identical:
-  1. Python fetches search snippets via Google News RSS (free, no API key)
+  1. Python fetches search snippets via Bing + Google News RSS (free, no API key)
   2. Claude synthesizes the snippets against the live data/facilities.yml
      state into a structured digest (no search tools — cheap, bounded)
   3. Output is written as HTML for readable email delivery by the workflow
@@ -21,12 +21,13 @@ Run from the repo root:
     ANTHROPIC_API_KEY=... python scripts/weekly_digest.py
 """
 
-import base64
+import json
 import os
 import sys
 import time
 from datetime import date, datetime, timezone, timedelta
-from urllib.parse import quote_plus
+from email.utils import parsedate_to_datetime
+from urllib.parse import parse_qs, quote, quote_plus, urlparse
 
 import re
 import xml.etree.ElementTree as ET
@@ -332,7 +333,7 @@ Rules:
        - date: "YYYY-MM-DD"
          event: "Description of what happened"
      sources:
-       - url: <use the real article URL from the search results, not a proxy URL>
+       - url: <copy the URL exactly as given in the search results; Google News links are resolved to publisher URLs after you write>
          title: <article headline>
          date: "YYYY-MM-DD"
 - Today's date: {today}
@@ -411,158 +412,150 @@ def build_facilities_summary(facilities_yaml: str) -> str:
     return yaml.dump(summary, allow_unicode=True, sort_keys=False)
 
 
-def resolve_google_news_url(url: str) -> str:
-    """
-    Resolve a Google News RSS proxy URL to the real article URL.
+GN_UA = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    )
+}
 
-    Strategy 1: base64 decode the URL blob (fast, no network request).
-    Strategy 2: HTTP GET to the non-RSS Google News URL (follows HTTP redirect).
-    """
-    if "news.google.com" not in url:
-        return url
 
-    # Strategy 1: decode base64 blob — older Google News format embeds URL directly
-    match = re.search(r"news\.google\.com/(?:rss/)?articles/([^?&/]+)", url)
-    if match:
-        encoded = match.group(1)
-        encoded += "=" * (-len(encoded) % 4)
+def decode_google_news_url(url: str) -> str | None:
+    """
+    Decode the current (2024+) Google News link format. The article id no longer
+    embeds the URL, so: fetch the article page for its signature and timestamp,
+    then ask Google's batchexecute endpoint for the publisher URL.
+    Returns None if anything fails.
+    """
+    m = re.search(r"news\.google\.com/(?:rss/)?articles/([^?&/]+)", url)
+    if not m:
+        return None
+    aid = m.group(1)
+    try:
+        page = requests.get(f"https://news.google.com/articles/{aid}", headers=GN_UA, timeout=10).text
+        sig = re.search(r'data-n-a-sg="([^"]+)"', page)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+        if not (sig and ts):
+            return None
+        inner = (
+            '["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+            '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]' % (aid, ts.group(1), sig.group(1))
+        )
+        body = "f.req=" + quote(json.dumps([[["Fbv4je", inner, None, "generic"]]]))
+        r = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=body, timeout=10,
+            headers={**GN_UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+        )
+        payload = json.loads(r.text.split("\n\n", 1)[1])[0][2]
+        decoded = json.loads(payload)[1]
+        return decoded if decoded.startswith("http") else None
+    except Exception:
+        return None
+
+
+BING_MARKETS = {"zh": "zh-HK", "en": "en-US"}  # zh-CN redirects to cn.bing.com (no RSS)
+
+
+def _rss_items(url: str) -> list:
+    """GET an RSS feed and return its <item> elements; retry non-XML replies."""
+    for attempt in range(3):
         try:
-            data = base64.urlsafe_b64decode(encoded)
-            for prefix in (b"https://", b"http://"):
-                idx = data.find(prefix)
-                if idx != -1:
-                    end = idx
-                    while end < len(data) and 0x20 <= data[end] < 0x80:
-                        end += 1
-                    candidate = data[idx:end].decode("ascii", errors="ignore").rstrip(".,)")
-                    if "." in candidate and "news.google.com" not in candidate and len(candidate) > 15:
-                        return candidate
-        except Exception:
-            pass
-
-    # Strategy 2: HTTP GET — non-RSS Google News URLs do HTTP redirect
-    web_url = re.sub(r"/rss/articles/", "/articles/", url).split("?")[0]
-    try:
-        resp = requests.get(
-            web_url,
-            timeout=10,
-            allow_redirects=True,
-            headers={
-                "User-Agent": (
-                    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                    "AppleWebKit/537.36 (KHTML, like Gecko) "
-                    "Chrome/124.0.0.0 Safari/537.36"
-                ),
-                "Accept": "text/html,application/xhtml+xml",
-            },
-        )
-        if "news.google.com" not in resp.url:
-            return resp.url
-    except Exception:
-        pass
-
-    return url
+            resp = requests.get(url, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+            resp.raise_for_status()
+            return ET.fromstring(resp.content).findall(".//item")
+        except (requests.RequestException, ET.ParseError):
+            time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"RSS fetch failed after 3 attempts: {url[:80]}")
 
 
-def fetch_article_info(url: str) -> tuple[str, datetime | None]:
+def _anchor_terms(query: str) -> list[str]:
     """
-    Return (resolved_url, published_date).
-    Resolves Google News proxy URLs and extracts article:published_time meta tag.
+    First term group of a query: "中芯北方 OR 中芯南方 OR SN2 增资" -> [中芯北方, 中芯南方, SN2].
+    Bing matches OR queries loosely, so its headlines must contain one of these.
     """
-    resolved = resolve_google_news_url(url)
-
-    patterns = [
-        r'<meta[^>]+property=["\']article:published_time["\'][^>]+content=["\']([^"\']+)["\']',
-        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']article:published_time["\']',
-        r'"datePublished"\s*:\s*"([^"]+)"',
-        r'<meta[^>]+name=["\']pubdate["\'][^>]+content=["\']([^"\']+)["\']',
-    ]
-    try:
-        resp = requests.get(
-            resolved, timeout=8, stream=True,
-            headers={"User-Agent": "Mozilla/5.0"}
-        )
-        resolved = resp.url  # pick up any further redirects
-        chunk = b""
-        for data in resp.iter_content(chunk_size=1024):
-            chunk += data
-            if len(chunk) >= 5120:
-                break
-        text = chunk.decode("utf-8", errors="ignore")
-        for pattern in patterns:
-            m = re.search(pattern, text, re.IGNORECASE)
-            if m:
-                raw = m.group(1).strip()
-                raw = re.sub(
-                    r"(\d{2}:\d{2}:\d{2})(\+\d{2}:\d{2}|Z)?$",
-                    lambda x: x.group(0) if x.group(2) else x.group(1) + "+00:00",
-                    raw,
-                )
-                return resolved, datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        return resolved, None
-    except Exception:
-        pass
-    return resolved, None
+    tokens = [t.strip('"()') for t in query.split() if ":" not in t]
+    group = tokens[:1]
+    i = 1
+    while i + 1 < len(tokens) and tokens[i] == "OR":
+        group.append(tokens[i + 1])
+        i += 2
+    return [g.lower() for g in group if g and g != "OR"]
 
 
-def fetch_snippets(queries: list[tuple[str, str]], max_results: int = 3) -> str:
+def _bing_items(query: str, locale: str) -> list[tuple[datetime, str, str]]:
+    """Bing News RSS, newest first. Links carry the publisher URL in ?url=."""
+    anchors = _anchor_terms(query)
+    # Bing handles OR loosely; ask it for the firm/topic terms only, newest first
+    bing_q = " OR ".join(f'"{t}"' for t in anchors) if anchors else query
+    url = (
+        f"https://www.bing.com/news/search?q={quote_plus(bing_q)}&format=rss"
+        f"&setmkt={BING_MARKETS[locale]}&qft=sortbydate%3d%221%22"
+    )
+    out = []
+    for item in _rss_items(url):
+        link = item.findtext("link") or ""
+        real = parse_qs(urlparse(link).query).get("url", [link])[0]
+        title = (item.findtext("title") or "").strip()
+        if anchors and not any(t in title.lower() for t in anchors):
+            continue  # off-topic match
+        out.append((parsedate_to_datetime(item.findtext("pubDate")), (item.findtext("title") or "").strip(), real))
+    return out
+
+
+def _google_items(query: str, locale: str) -> list[tuple[datetime, str, str]]:
+    """Google News RSS. when:15d restricts to recent items (default is relevance-ranked)."""
+    q = query if "when:" in query else f"{query} when:15d"
+    url = f"https://news.google.com/rss/search?q={quote_plus(q)}&{LOCALE_PARAMS[locale]}"
+    out = []
+    for item in _rss_items(url):
+        out.append((parsedate_to_datetime(item.findtext("pubDate")), (item.findtext("title") or "").strip(),
+                    (item.findtext("link") or "").strip()))
+    return out
+
+
+# Daily trading chatter: no information about fabs, firms or policy
+MARKET_NOISE = re.compile(
+    r"主力资金|资金净流|融资融券|融资买入|融券|换手率|ETF|涨停|跌停|盘中|收盘|龙虎榜|股价|市值|"
+    r"大宗交易|北向资金|目标价|评级"
+)
+
+
+def fetch_snippets(queries: list[tuple[str, str]], max_results: int = 5) -> str:
     """
-    Fetch news via Google News RSS (free, no API key). Mixed Chinese (zh-CN)
-    and English (en-US) editions per query locale. The digest runs every two
-    weeks, so only articles from the past 15 days are returned.
+    Fetch news for each query from Bing News and Google News RSS (both free,
+    no key), keep items from the past 15 days, drop duplicate headlines.
+    Google items come first (better topical matching); Bing adds recent
+    items with direct publisher URLs. Google links are resolved later, only
+    for items the digest cites. Stock-trading chatter is dropped.
     """
     cutoff = datetime.now(timezone.utc) - timedelta(days=15)
     lines = []
 
     for query, locale in queries:
         lines.append(f"\n### Query: {query} [{locale}]")
-        try:
-            url = (
-                f"https://news.google.com/rss/search"
-                f"?q={quote_plus(query)}&{LOCALE_PARAMS[locale]}"
-            )
-            resp = requests.get(url, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
-            resp.raise_for_status()
-
-            root = ET.fromstring(resp.content)
-            items = root.findall(".//item")
-            found = 0
-            for item in items:
-                if found >= max_results:
-                    break
-                title = (item.findtext("title") or "").strip()
-                link = (item.findtext("link") or "").strip()
-                pub_date_str = (item.findtext("pubDate") or "").strip()
-
-                # Parse and filter by RSS date
-                try:
-                    pub_date = datetime.strptime(pub_date_str, "%a, %d %b %Y %H:%M:%S %Z")
-                    pub_date = pub_date.replace(tzinfo=timezone.utc)
-                    if pub_date < cutoff:
-                        continue
-                    date_label = pub_date.strftime("%Y-%m-%d")
-                except ValueError:
-                    date_label = pub_date_str
-
-                # Resolve proxy URL + verify original article publish date
-                resolved_url, actual_date = fetch_article_info(link)
-                if actual_date and actual_date < cutoff:
-                    continue  # old article re-surfaced by aggregator
-
-                lines.append(f"  - {title} ({date_label})")
-                lines.append(f"    URL: {resolved_url}")
-                found += 1
-
-            if found == 0:
-                lines.append("  (no results in past 15 days)")
-
-        except Exception as e:
-            lines.append(f"  (search failed: {e})")
-
+        items, errors = [], []
+        for source in (_google_items, _bing_items):
+            try:
+                items += source(query, locale)
+            except Exception as e:
+                errors.append(f"{source.__name__}: {e}")
+        seen, found = set(), 0
+        for pub, title, link in items:
+            key = re.sub(r"\W+", "", title.split(" - ")[0])[:30]
+            if pub < cutoff or key in seen or MARKET_NOISE.search(title):
+                continue
+            seen.add(key)
+            lines.append(f"  - {title} ({pub.strftime('%Y-%m-%d')})")
+            lines.append(f"    URL: {link}")
+            found += 1
+            if found >= max_results:
+                break
+        if found == 0:
+            lines.append("  (no results in past 15 days)" + (f" [errors: {'; '.join(errors)}]" if errors else ""))
         time.sleep(0.5)
 
     return "\n".join(lines)
-
 
 def to_html(subject: str, digest_md: str) -> str:
     """Convert markdown digest to a styled HTML email body."""
@@ -582,7 +575,7 @@ def generate_digest(facilities_yaml: str, today: str) -> str:
     auto_queries = build_auto_queries(data.get("facilities", []), QUERIES)
     design_queries = build_design_queries(design_firms, QUERIES)
     queries = QUERIES + auto_queries + design_queries
-    print(f"  Fetching search snippets via Google News RSS ({len(QUERIES)} curated + {len(auto_queries)} facility + {len(design_queries)} design queries)...")
+    print(f"  Fetching search snippets via Bing + Google News RSS ({len(QUERIES)} curated + {len(auto_queries)} facility + {len(design_queries)} design queries)...")
     search_results = fetch_snippets(queries)
 
     facilities_summary = build_facilities_summary(facilities_yaml)
@@ -627,6 +620,31 @@ def generate_digest(facilities_yaml: str, today: str) -> str:
 
     text_blocks = [b.text for b in response.content if hasattr(b, "text") and b.text]
     return text_blocks[-1] if text_blocks else "No digest generated."
+
+
+def resolve_digest_links(text: str) -> str:
+    """
+    Replace the Google News links the digest cites with publisher URLs.
+    Paced, with one back-off retry on rate limiting; unresolved links are kept
+    and flagged so they are not merged as sources by mistake.
+    """
+    links = sorted(set(re.findall(r"https://news\.google\.com/rss/articles/[^\s)\]>\"']+", text)))
+    unresolved = 0
+    for link in links:
+        real = decode_google_news_url(link)
+        if real is None:
+            time.sleep(30)  # back off once if Google is throttling
+            real = decode_google_news_url(link)
+        if real:
+            text = text.replace(link, real)
+        else:
+            unresolved += 1
+        time.sleep(2)
+    print(f"Resolved {len(links) - unresolved} of {len(links)} Google News links.")
+    if unresolved:
+        text += (f"\n\n*{unresolved} Google News link(s) could not be resolved to the publisher's page; "
+                 "open them before using them as sources.*")
+    return text
 
 
 # ---------------------------------------------------------------------------
@@ -692,6 +710,7 @@ def main():
 
     print(f"Generating weekly digest for {today}...")
     digest = generate_digest(facilities_yaml, today)
+    digest = resolve_digest_links(digest)
     digest += "\n\n---\n\n" + build_source_quality()
 
     os.makedirs("data", exist_ok=True)
