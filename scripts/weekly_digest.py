@@ -616,7 +616,10 @@ def generate_digest(facilities_yaml: str, today: str) -> str:
     # recommended fallback model if a safety classifier declines it.
     with client.beta.messages.stream(
         model="claude-sonnet-5-5",
-        max_tokens=32000,
+        # Thinking shares this budget. With ~15k words of snippets, effort "high"
+        # (the default) spent all 32k tokens thinking and wrote no digest.
+        max_tokens=64000,
+        output_config={"effort": "medium"},
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
         messages=[{"role": "user", "content": prompt}],
@@ -628,8 +631,15 @@ def generate_digest(facilities_yaml: str, today: str) -> str:
     if response.stop_reason == "max_tokens":
         print("  WARNING: digest hit max_tokens and may be cut off.", file=sys.stderr)
 
-    text_blocks = [b.text for b in response.content if hasattr(b, "text") and b.text]
-    return text_blocks[-1] if text_blocks else "No digest generated."
+    text_blocks = [b.text for b in response.content if b.type == "text" and b.text]
+    if text_blocks:
+        return text_blocks[-1]
+    u = response.usage
+    print(f"  No text returned: stop_reason={response.stop_reason}, "
+          f"input_tokens={u.input_tokens}, output_tokens={u.output_tokens}", file=sys.stderr)
+    return (f"No digest generated (stop reason: {response.stop_reason}; "
+            f"{u.output_tokens} output tokens). Re-run the workflow; if it repeats, "
+            "the search results are too long for the token budget.")
 
 
 def resolve_digest_links(text: str) -> str:
