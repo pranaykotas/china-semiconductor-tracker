@@ -50,6 +50,23 @@ Data-centre GPGPU chips and cards (曦云C training/inference, 曦思N inference
 - **Design completeness 4/5:** Several full GPU products taped out and shipped (C500, C600 in mass production); next generation C700 not yet taped out.
 - **Market readiness 4/5:** Volume production with material revenue: ¥28.24亿 in the first nine months of 2026 and two consecutive quarters of ex-items profit.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688802.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 128.4% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/metax.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥53m | −¥871m | ¥699m | 1318.1% | 62.9% | [沐曦股份首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-12-11/1224867078.PDF) |
+| FY2024 | ¥743m | −¥1.41bn | ¥901m | 121.2% | 53.4% | [沐曦股份首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-12-11/1224867078.PDF) |
+| FY2025 | ¥1.64bn | −¥789m | ¥1.03bn | 62.5% | 56.5% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225036092.PDF) |
+| Jan–Sep 2025 | ¥1.24bn | −¥346m | ¥695m | 56.2% | 55.8% | [沐曦股份首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-12-11/1224867078.PDF) |
+| Jan–Sep 2026 | ¥2.82bn | ¥639m | ¥828m | 29.3% | 55.0% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225649991.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [华泰联合证券关于沐曦集成电路（上海）股份有限公司首次公开发行股票并在科创板上市之上市保荐书 (上交所披露 via 东方财富)](https://pdf.dfcfw.com/pdf/H2_AN202510181764072252_1.pdf) (18 Oct 2025)

@@ -50,6 +50,8 @@ Cockpit and gateway automotive SoCs (X9/X10/G9), ASIL-D safety MCUs (E3), roboti
 - **Design completeness 4/5:** Multiple full product families (X9, G9, E3) taped out and in volume, but on 16-22nm rather than leading nodes.
 - **Market readiness 4/5:** Over 14 million chips shipped cumulatively and products in volume vehicles at Chinese and foreign OEMs; still private and unprofitable status undisclosed.
 
+
+
 ## Sources
 
 - [关于我们 (芯驰科技官网)](https://www.semidrive.com/aboutus)

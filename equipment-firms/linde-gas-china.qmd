@@ -49,6 +49,8 @@ Ultra-high-purity bulk gases (nitrogen, oxygen, argon, hydrogen, helium, CO2) an
 - **Linde air separation plant for HLMC** (Shanghai) — ASU supplying N2, high-purity O2, Ar; on-site N2 generators and CDA
 - **Linde UHP N2/O2 plant for Dalian 300mm fab** (Dalian) — Integrated UHP nitrogen and oxygen plant, hydrogen generator, Ar/He supply (customer unnamed)
 
+
+
 ## Sources
 
 - [Linde Starts Up New Plant in China to Supply GTA Semiconductor (Linde)](https://www.linde.com/news-and-media/2020/linde-starts-up-new-plant-in-china-to-supply-gta-semiconductor) (06 May 2020)

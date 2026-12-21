@@ -50,6 +50,8 @@ KA200 is a many-core chip that keeps memory next to each core and processes even
 - **Design completeness 3/5:** One commercial chip generation (KA200, about 250,000 neurons and 25 million synapses at about 12W) is in production and sold on several board and system products, but no successor chip has been publicly taped out.
 - **Market readiness 2/5:** Deployments are reported in pilots across transport, power inspection, ports and a telecom operator's computing centre, but no revenue, volumes or funding since 2021 have been disclosed.
 
+
+
 ## Sources
 
 - [类脑智算超节点站上风口，脑启社区携全栈成果亮相WAIC (潮新闻)](https://tidenews.com.cn/news.html?id=3507305) (21 Jul 2026)

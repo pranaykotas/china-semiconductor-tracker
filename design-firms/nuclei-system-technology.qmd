@@ -50,6 +50,8 @@ RISC-V processor cores licensed as IP: N/U and NX/UX general-purpose lines, NA c
 - **Design completeness 4/5:** A full range of cores from MCU to application class is licensed to listed chipmakers such as GigaDevice and Amlogic, and the NA900 core holds an ISO 26262 ASIL D product certificate (2023).
 - **Market readiness 3/5:** Over 300 licensed customers and projects, but revenue was only ¥8,294万 in 2025 with a net loss of ¥8,460万.
 
+
+
 ## Sources
 
 - [芯来科技启动北交所上市辅导 (投中网)](https://m.chinaventure.com.cn/news/114-20260915-393257.html) (15 Sep 2026)

@@ -50,6 +50,8 @@ Antoum, an inference processor built to exploit sparsity, sold on the S4, S30 an
 - **Design completeness 3/5:** One production chip generation (12nm Antoum, 2022) sold on three cards; the Antoum 2.0-based SparsePrime card was announced for 2026 but its tape-out is not confirmed.
 - **Market readiness 3/5:** Thousand-card inference clusters are deployed in several Chinese regions and an unnamed telecom operator uses its cards, but revenue has never been disclosed beyond a claim of several-fold Q3 2026 growth.
 
+
+
 ## Sources
 
 - [AI推理芯片再获大额融资 墨芯C+轮融了近10亿元 (科创板日报 / 财联社)](https://www.cls.cn/detail/2524290) (03 Nov 2026)

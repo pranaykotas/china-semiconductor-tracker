@@ -50,6 +50,23 @@ Appliance and industrial MCUs, BMICs and fuel gauges for batteries and tools, AM
 - **Design completeness 4/5:** Full MCU, BMIC and DDIC families taped out and in volume, though on mature nodes.
 - **Market readiness 4/5:** Domestic leader in appliance MCUs with ¥12.84亿 FY2025 revenue, 96% sold through distributors.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300327.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 14.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/sinowealth.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.30bn | ¥186m | ¥318m | 24.5% | 35.6% | [2023年年度报告（更正后）](https://static.cninfo.com.cn/finalpage/2024-04-03/1219515472.PDF) |
+| FY2024 | ¥1.34bn | ¥134m | ¥300m | 22.4% | 33.6% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-29/1222946810.PDF) |
+| FY2025 | ¥1.28bn | ¥60m | ¥299m | 23.3% | 31.5% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053286.PDF) |
+| Jan–Sep 2025 | ¥966m | ¥57m | ¥235m | 24.3% | 32.5% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-24/1224727410.PDF) |
+| Jan–Sep 2026 | ¥1.11bn | ¥97m | ¥226m | 20.4% | 31.0% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-23/1225616617.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [中颖电子2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053286.PDF) (31 Mar 2026)

@@ -50,6 +50,23 @@ Car-grade SRAM, DRAM and NOR Flash, MIPS/RISC-V AIoT and video SoCs, automotive 
 - **Design completeness 4/5:** Full product families taped out and in volume across memory, compute and analog lines, but on mature rather than leading nodes.
 - **Market readiness 5/5:** Revenue of ¥47.41亿 in FY2025 and ¥71.02亿 in 9M 2026; global automotive customer base with 82.67% revenue from outside mainland China.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300223.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 106.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/ingenic.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥4.53bn | ¥537m | ¥708m | 15.6% | 37.1% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-13/1219599649.PDF) |
+| FY2024 | ¥4.21bn | ¥366m | ¥681m | 16.2% | 36.7% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-19/1223154348.PDF) |
+| FY2025 | ¥4.74bn | ¥376m | ¥712m | 15.0% | 34.1% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-28/1225045085.PDF) |
+| Jan–Sep 2025 | ¥3.44bn | ¥256m | ¥526m | 15.3% | 34.2% | [2025年第三季度报告（更正后）](https://static.cninfo.com.cn/finalpage/2025-11-24/1224823836.PDF) |
+| Jan–Sep 2026 | ¥7.10bn | ¥2.62bn | ¥626m | 8.8% | 58.0% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-28/1225631045.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [北京君正2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-28/1225045085.PDF) (28 Mar 2026)

@@ -50,6 +50,8 @@ Mobile SoCs and cellular baseband for entry-level and mid-range smartphones, plu
 - **Design completeness 4/5:** Repeated full-SoC tape-outs, including the 6nm T8300 5G SoC, across phone, IoT and automotive families, though not at the leading 3–4nm nodes.
 - **Market readiness 5/5:** Fourth-largest smartphone SoC vendor by shipments (Counterpoint: 14% in Q1 2026), with more than a billion chips a year reported.
 
+
+
 ## Sources
 
 - [关于紫光展锐 (UNISOC official)](https://www.unisoc.com/cn/about)

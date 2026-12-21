@@ -50,6 +50,23 @@ Graphics/display processors for avionics and 信创 desktops, JM11 virtualisatio
 - **Design completeness 3/5:** Several GPU generations taped out and qualified, but at undisclosed mature nodes and without a general-purpose GPU yet taped out.
 - **Market readiness 3/5:** Raised from 2 to 3: JM-series chips have been in volume military supply for years (FY2025 revenue ¥7.20亿), but commercial JM11 and CH37 sales are still small-batch and the firm is loss-making.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300474.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 11.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/jingjia.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥713m | ¥60m | ¥331m | 46.4% | 59.5% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-25/1219794381.PDF) |
+| FY2024 | ¥466m | −¥165m | ¥281m | 60.2% | 43.7% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-24/1223239399.PDF) |
+| FY2025 | ¥720m | −¥165m | ¥428m | 59.4% | 47.4% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-24/1225166816.PDF) |
+| Jan–Sep 2025 | ¥495m | −¥72m | ¥232m | 46.8% | 45.7% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224749534.PDF) |
+| Jan–Sep 2026 | ¥552m | −¥185m | ¥442m | 79.9% | 51.7% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-28/1225629583.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [长沙景嘉微电子股份有限公司2025年年度报告 (深交所)](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/e31b7ece-8b7f-4e20-b168-f287eca56d5c.PDF) (24 Apr 2026)

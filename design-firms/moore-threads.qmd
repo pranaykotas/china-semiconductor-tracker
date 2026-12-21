@@ -50,6 +50,23 @@ Full-function GPUs for AI training and inference, graphics rendering and video, 
 - **Design completeness 4/5:** Several GPU generations taped out and shipping, from consumer cards to the S5000 data-centre part.
 - **Market readiness 4/5:** ¥3.3 billion revenue in nine months of 2026 and first quarterly profit show volume data-centre shipments, though scale is far below Nvidia's China peak.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688795.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 319.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/moore-threads.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥124m | −¥1.70bn | ¥1.33bn | 1076.1% | 25.9% | [摩尔线程首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-11-28/1224831699.PDF) |
+| FY2024 | ¥438m | −¥1.62bn | ¥1.36bn | 309.9% | 70.7% | [摩尔线程首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-11-28/1224831699.PDF) |
+| FY2025 | ¥1.51bn | −¥1.00bn | ¥1.30bn | 86.7% | 65.6% | [摩尔线程2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-27/1225197717.PDF) |
+| Jan–Sep 2025 | ¥785m | −¥724m | ¥861m | 109.7% | 61.9% | [摩尔线程首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2025-11-28/1224831699.PDF) |
+| Jan–Sep 2026 | ¥3.29bn | ¥38m | ¥1.34bn | 40.8% | 53.7% | [摩尔线程2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [摩尔线程2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-27/1225197717.PDF) (27 Apr 2026)

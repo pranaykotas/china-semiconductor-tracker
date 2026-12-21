@@ -50,6 +50,8 @@ Cloud AI training/inference XPU chips, cluster and supernode systems, and softwa
 - **Design completeness 4/5:** Three generations taped out and shipped (Kunlun 1, 2, P800) with M100 now launched; node unconfirmed.
 - **Market readiness 4/5:** About 116,000 cards shipped in 2025 (IDC via Reuters) and 30+ clusters sold, with external customers; revenue undisclosed pending IPO.
 
+
+
 ## Sources
 
 - [百度旗下昆仑芯启动科创板上市辅导，港股IPO进程仍正常推进 (界面新闻)](https://m.jiemian.com/article/14397232.html) (08 May 2026)

@@ -50,6 +50,23 @@ RF switches, LNAs, SAW/MAX-SAW filters and front-end modules (DiFEM, L-DiFEM, L-
 - **Design completeness 4/5:** Full discrete and module families taped out and shipping; L-PAMiD moved into large-scale delivery in 2025.
 - **Market readiness 4/5:** Volume production with material revenue (¥37.26亿 in FY2025) meets the tier-4 definition even though the fab build-out has made it loss-making.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300782.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was down 3.0% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/maxscend.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥4.38bn | ¥1.12bn | ¥629m | 14.4% | 46.4% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-29/1219868385.PDF) |
+| FY2024 | ¥4.49bn | ¥402m | ¥997m | 22.2% | 39.5% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-31/1222951276.PDF) |
+| FY2025 | ¥3.73bn | −¥293m | ¥867m | 23.3% | 25.7% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-28/1225220151.PDF) |
+| Jan–Sep 2025 | ¥2.77bn | −¥171m | ¥644m | 23.3% | 26.7% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224765705.PDF) |
+| Jan–Sep 2026 | ¥2.69bn | −¥768m | ¥644m | 24.0% | 12.7% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225644202.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [卓胜微2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225644202.PDF) (30 Oct 2026)

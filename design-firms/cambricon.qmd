@@ -50,6 +50,23 @@ AI accelerator chips (the MLU line) and boards for cloud servers, edge computing
 - **Design completeness 4/5:** Multiple generations of cloud and edge MLU chips taped out and shipping, but node and foundry details are undisclosed, so 5 is not confirmed.
 - **Market readiness 5/5:** ¥9.5 billion revenue and ¥3.7 billion profit in the first nine months of 2026 make it the largest listed domestic AI-chip vendor at volume.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688256.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 106.8% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/cambricon.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥709m | −¥848m | ¥1.12bn | 157.5% | 69.2% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-30/1219923837.PDF) |
+| FY2024 | ¥1.17bn | −¥452m | ¥1.22bn | 103.5% | 56.7% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-19/1223155683.PDF) |
+| FY2025 | ¥6.50bn | ¥2.06bn | ¥1.35bn | 20.8% | 55.2% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF) |
+| Jan–Sep 2025 | ¥4.61bn | ¥1.60bn | ¥843m | 18.3% | 55.3% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-18/1224719401.PDF) |
+| Jan–Sep 2026 | ¥9.53bn | ¥3.71bn | ¥1.23bn | 12.9% | 56.5% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [中科寒武纪科技股份有限公司2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF) (13 Mar 2026)

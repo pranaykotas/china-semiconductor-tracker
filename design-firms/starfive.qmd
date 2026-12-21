@@ -50,6 +50,8 @@ Licensable RISC-V CPU cores (Dubhe-70/80/90 and a server-class Dubhe-100), plus 
 - **Design completeness 3/5:** Several full-chip tape-outs (JH7100, JH7110 at 28nm, JH-B100, Lion Rock), but the 12nm PC-class JH8100 has not been shown in volume.
 - **Market readiness 3/5:** JH7110 boards sell to developers, its meter chip has shipped over 6 million units (界面) and JH-B100 entered mass production in November 2026, but revenue is undisclosed.
 
+
+
 ## Sources
 
 - [赛昉科技 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1679760891663113)

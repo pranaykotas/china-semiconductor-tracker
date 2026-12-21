@@ -50,6 +50,23 @@ Cloud AI training and inference chips, sold as AI accelerator cards/modules and 
 - **Design completeness 4/5:** Five cloud AI chips across four architecture generations taped out, with the fourth-generation L600 back from fab.
 - **Market readiness 4/5:** Revenue of ¥2.3 billion in nine months of 2026 shows volume shipment, but 84% dependence on Tencent and continued losses keep it at 4.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688801.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 331.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/enflame-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥301m | −¥1.66bn | ¥1.23bn | 408.0% | 23.0% | [燧原科技首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) |
+| FY2024 | ¥722m | −¥1.51bn | ¥1.31bn | 181.7% | 30.7% | [燧原科技首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) |
+| FY2025 | ¥990m | −¥1.16bn | ¥1.14bn | 114.6% | 31.9% | [燧原科技首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) |
+| Jan–Sep 2025 | ¥540m | −¥888m | ¥890m | 164.8% | 36.4% | [燧原科技首次公开发行股票并在科创板上市招股说明书](https://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) |
+| Jan–Sep 2026 | ¥2.33bn | −¥754m | ¥989m | 42.4% | 32.2% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225650150.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [燧原科技首次公开发行股票并在科创板上市招股说明书 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-09-08/1225552227.PDF) (08 Sep 2026)

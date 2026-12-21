@@ -50,6 +50,23 @@ Interconnect chips for servers and AI infrastructure: DDR5 memory interface chip
 - **Design completeness 5/5:** Complete DDR4 and DDR5 interface families plus retimer and CXL lines taped out and shipped across several generations.
 - **Market readiness 5/5:** World number one in memory interconnect chips (36.8%, Frost & Sullivan 2024) with ¥5.46 billion FY2025 revenue.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688008.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 33.4% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/montage-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.29bn | ¥451m | ¥682m | 29.8% | 58.9% | [澜起科技2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-10/1219553327.PDF) |
+| FY2024 | ¥3.64bn | ¥1.41bn | ¥764m | 21.0% | 58.1% | [澜起科技2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-11/1223058389.PDF) |
+| FY2025 | ¥5.46bn | ¥2.24bn | ¥915m | 16.8% | 62.2% | [澜起科技2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225057736.PDF) |
+| Jan–Sep 2025 | ¥4.06bn | ¥1.63bn | ¥533m | 13.1% | 61.5% | [澜起科技2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224775589.PDF) |
+| Jan–Sep 2026 | ¥5.41bn | ¥3.24bn | ¥639m | 11.8% | 66.2% | [澜起科技2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [澜起科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225057736.PDF) (31 Mar 2026)

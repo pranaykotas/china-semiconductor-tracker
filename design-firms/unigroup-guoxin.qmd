@@ -50,6 +50,23 @@ Radiation-tolerant and specialty processors, FPGAs, memory and analogue; SIM/eSI
 - **Design completeness 4/5:** 800+ shelf specialty parts and full SIM/eSIM families in volume production.
 - **Market readiness 5/5:** Profitable at scale (FY2025 revenue ¥61.46亿, net ¥14.37亿) and leading global SIM-chip supplier per its own annual report.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (002049.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was down 1.0% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/unigroup-guoxin.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥7.58bn | ¥2.53bn | ¥1.45bn | 19.2% | 61.0% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-18/1219653695.PDF) |
+| FY2024 | ¥5.51bn | ¥1.18bn | ¥1.22bn | 22.2% | 55.8% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-23/1223222891.PDF) |
+| FY2025 | ¥6.15bn | ¥1.44bn | ¥1.40bn | 22.8% | 55.6% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-21/1225133393.PDF) |
+| Jan–Sep 2025 | ¥4.90bn | ¥1.26bn | ¥949m | 19.4% | 56.6% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224746782.PDF) |
+| Jan–Sep 2026 | ¥4.86bn | ¥1.05bn | ¥924m | 19.0% | 53.9% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-27/1225625885.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [紫光国芯微电子股份有限公司2025年年度报告 (深交所)](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-21/4f2f2ee1-d0a8-4539-b324-4191f3bd9f5d.PDF) (21 Apr 2026)

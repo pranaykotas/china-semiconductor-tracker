@@ -50,6 +50,8 @@ Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), A
 - **Design completeness 5/5:** Repeated full-SoC tape-outs at China's most advanced available node (SMIC N+2), and a 3D-stacked Kirin 9050 series in volume phones in October 2026.
 - **Market readiness 4/5:** Kirin powers Huawei's whole Mate 90 line and Ascend runs large domestic clusters; scale is limited by foundry capacity under US controls, and HiSilicon had 4% of global smartphone SoC shipments in Q1 2026 (Counterpoint via IT之家).
 
+
+
 ## Sources
 
 - [Addition of Entities to the Entity List, 84 FR 22961 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm) (21 May 2019)

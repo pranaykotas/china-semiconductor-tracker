@@ -50,6 +50,23 @@ Reconfigurable logic (FPGA/FPSoC) for telecom, industrial, data-centre, automoti
 - **Design completeness 3/5:** Full FPGA families taped out at 55nm and domestic 28nm, plus first advanced-process high-performance parts in volume in 2025; the largest-scale advanced device is still in development.
 - **Market readiness 3/5:** Raised from 2 to 3: volume production with revenue doubling to ¥7.37亿 in 9M 2026, but still loss-making and a small share of the FPGA market.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688107.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 100.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/anlogic.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥701m | −¥197m | ¥384m | 54.8% | 38.4% | [安路科技2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219883727.PDF) |
+| FY2024 | ¥652m | −¥205m | ¥364m | 55.8% | 34.4% | [安路科技2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-26/1223327844.PDF) |
+| FY2025 | ¥520m | −¥272m | ¥345m | 66.3% | 43.0% | [安路科技2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225059258.PDF) |
+| Jan–Sep 2025 | ¥368m | −¥191m | ¥256m | 69.4% | 43.9% | [安路科技2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224750384.PDF) |
+| Jan–Sep 2026 | ¥737m | −¥112m | ¥260m | 35.3% | 34.9% | [安路科技2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225645334.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [安路科技2025年年度报告 (东方财富, mirror of 巨潮资讯 filing)](https://pdf.dfcfw.com/pdf/H2_AN202603301820869925_1.pdf) (30 Mar 2026)

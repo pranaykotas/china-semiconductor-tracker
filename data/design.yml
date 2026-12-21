@@ -101,6 +101,7 @@ design_firms:
     name_pinyin: "Lóngxīn Zhōngkē Jìshù Gǔfèn Yǒuxiàn Gōngsī"
     category: "State-Backed Design House"
     listing_stage: "Listed"
+    ticker: "688047.SH"
     founded: 2008
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.984, lon: 116.317}
     product_focus: "General-purpose CPUs for government, industrial, and (increasingly) consumer use"
@@ -148,6 +149,7 @@ design_firms:
     name_pinyin: "Zhōngkē Hánwǔjì Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688256.SH"
     founded: 2016
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.98, lon: 116.31}
     product_focus: "AI accelerator chips for cloud training/inference and edge devices"
@@ -190,6 +192,7 @@ design_firms:
     name_pinyin: "Shànghǎi Bìrèn Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "6082.HK"
     founded: 2019
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.03, lon: 121.38}
     product_focus: "General-purpose GPUs for AI training and inference (BR100 series)"
@@ -232,6 +235,7 @@ design_firms:
     name_pinyin: "Mó'ěr Xiànchéng Zhìnéng Kējì (Běijīng) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688795.SH"
     founded: 2020
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.92, lon: 116.46}
     product_focus: "Consumer and data-center GPUs"
@@ -279,6 +283,7 @@ design_firms:
     name_pinyin: "Shànghǎi Suìyuán Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688801.SH"
     founded: 2018
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.18, lon: 121.56}
     product_focus: "AI training and inference accelerators (GCU — general-purpose compute units)"
@@ -315,6 +320,7 @@ design_firms:
     name_pinyin: "Běijīng Dìpíngxiàn Jīqìrén Jìshù Yánfā Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "9660.HK"
     founded: 2015
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.95, lon: 116.35}
     product_focus: "Automotive-grade AI processors for intelligent driving and ADAS"
@@ -351,6 +357,7 @@ design_firms:
     name_pinyin: "Hēizhīma Zhìnéng Kējì Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "2533.HK"
     founded: 2016
     location: {city: "Wuhan", province: "Hubei", lat: 30.58, lon: 114.35}
     product_focus: "Automotive AI computing chips for self-driving and ADAS"
@@ -436,6 +443,7 @@ design_firms:
     name_pinyin: "Zhàoyì Chuàngxīn Kējì Jítuán Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "603986.SH"
     founded: 2005
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.07, lon: 116.23}
     product_focus: "NOR and SLC NAND flash, niche DRAM, microcontrollers (MCUs), sensors and analog chips"
@@ -481,6 +489,7 @@ design_firms:
     name_pinyin: "Ruìxīnwēi Diànzǐ Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "603893.SH"
     founded: 2001
     location: {city: "Fuzhou", province: "Fujian", lat: 26.11, lon: 119.27}
     product_focus: "AIoT application processor SoCs and AI co-processors for tablets, set-top boxes, vision, automotive, industrial and robotics devices"
@@ -523,6 +532,7 @@ design_firms:
     name_pinyin: "Zhūhǎi Quánzhì Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300458.SZ"
     founded: 2007
     location: {city: "Zhuhai", province: "Guangdong", lat: 22.37, lon: 113.58}
     product_focus: "Smart application processor SoCs, high-performance analog (power management) and wireless connectivity chips for AIoT, automotive, industrial and tablet devices"
@@ -561,6 +571,7 @@ design_firms:
     name_pinyin: "Lánqǐ Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688008.SH"
     founded: 2004
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.17, lon: 121.44}
     product_focus: "Memory interface chips (DDR5 RCD/DB, MRCD/MDB, CKD), PCIe/CXL retimers, CXL memory expansion controllers (MXC), clock chips and Jintide server CPUs"
@@ -603,6 +614,7 @@ design_firms:
     name_pinyin: "Háowēi Jíchéng Diànlù (Jítuán) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "603501.SH"
     founded: 2007
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.18, lon: 121.60}
     product_focus: "CMOS image sensors, analog and display solutions"
@@ -642,6 +654,7 @@ design_firms:
     name_pinyin: "Shēnzhèn Shì Huìdǐng Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "603160.SH"
     founded: 2002
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.57, lon: 114.04}
     product_focus: "Fingerprint (ultrasonic, optical in-display, capacitive), touch and display-driver, audio, security and Bluetooth LE chips"
@@ -680,6 +693,7 @@ design_firms:
     name_pinyin: "Xīnyuán Wēidiànzǐ (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī"
     category: "EDA & IP Provider"
     listing_stage: "Listed"
+    ticker: "688521.SH"
     founded: 2001
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.58}
     product_focus: "Semiconductor IP licensing and one-stop chip customization (ASIC/SoC design services)"
@@ -719,6 +733,7 @@ design_firms:
     name_pinyin: "Běijīng Huádà Jiǔtiān Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "EDA & IP Provider"
     listing_stage: "Listed"
+    ticker: "301269.SZ"
     founded: 2009
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.995, lon: 116.48}
     product_focus: "Electronic design automation (EDA) software"
@@ -769,6 +784,7 @@ design_firms:
     name_pinyin: "Gàilún Diànzǐ"
     category: "EDA & IP Provider"
     listing_stage: "Listed"
+    ticker: "688206.SH"
     founded: 2010
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.185, lon: 121.615}
     product_focus: "EDA for device-level design and characterization (SPICE modeling, TCAD, memory/compound-semiconductor flows) plus test/verification systems; since 2026, a large semiconductor-IP portfolio via the 锐成芯微 acquisition"
@@ -811,6 +827,7 @@ design_firms:
     name_pinyin: "Sītèwēi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688213.SH"
     founded: 2017
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.16, lon: 121.40}
     product_focus: "CMOS image sensors for security/AIoT, smartphone, automotive and machine vision"
@@ -855,6 +872,7 @@ design_firms:
     name_pinyin: "Gékēwēi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688728.SH"
     founded: 2003
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.60}
     product_focus: "High-volume CMOS image sensors (VGA–50MP) and display driver ICs"
@@ -897,6 +915,7 @@ design_firms:
     name_pinyin: "Zhuóshèngwēi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300782.SZ"
     founded: 2012
     location: {city: "Wuxi", province: "Jiangsu", lat: 31.52, lon: 120.18}
     product_focus: "Smartphone RF front-end: switches, LNAs, DiFEM/L-DiFEM modules, SAW/MAX-SAW filters, L-PAMiD, WiFi/BLE, satellite NTN front-ends"
@@ -941,6 +960,7 @@ design_firms:
     name_pinyin: "Shèngbāng"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300661.SZ"
     founded: 2007
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.93, lon: 116.32}
     product_focus: "Broadline analog: signal chain (amplifiers, comparators, ADC/DAC, interface), power management (LDO, DC-DC, AMOLED power, battery management), sensors and EEPROM; 7,200+ saleable parts in 38 categories, including 600+ automotive-grade parts"
@@ -983,6 +1003,7 @@ design_firms:
     name_pinyin: "Nánxīn"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688484.SH"
     founded: 2015
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
     product_focus: "Wired/wireless charging and power management: charge pumps, switch charging, AC-DC adapters, BMS, automotive PMIC, power MCUs"
@@ -1019,6 +1040,7 @@ design_firms:
     name_pinyin: "Nàxīnwēi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688052.SH"
     founded: 2013
     location: {city: "Suzhou", province: "Jiangsu", lat: 31.31, lon: 120.68}
     product_focus: "Automotive and industrial analog: sensor signal-chain ASICs, magnetic/pressure sensors, digital isolators, gate drivers, LED/motor drivers"
@@ -1060,6 +1082,7 @@ design_firms:
     name_pinyin: "Àiwéi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688798.SH"
     founded: 2008
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.15, lon: 121.38}
     product_focus: "Smartphone/IOE analog portfolio — audio amps, haptics, PMIC (charge pump/backlight/AMOLED), RF switches/LNA, LED/motor drivers"
@@ -1101,6 +1124,7 @@ design_firms:
     name_pinyin: "Sīruìpǔ"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688536.SH"
     founded: 2012
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.60}
     product_focus: "High-performance analog: precision/high-speed signal chain, ADC/DAC, RF PA-control and optical-module/server-power AFEs + power management (via 创芯微 acquisition)"
@@ -1134,6 +1158,7 @@ design_firms:
     name_pinyin: "Hǎiguāng Xìnxī"
     category: "State-Backed Design House"
     listing_stage: "Listed"
+    ticker: "688041.SH"
     founded: 2014
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.05, lon: 116.29}
     product_focus: "x86-licensed server/desktop CPUs (C86 3000/5000/7000; C86-4G/H announced December 2026) + DCU GPGPUs (8000 series, 深算三号 BW1000; 深算四号 DCU-4G sampling from December 2026), DeepSeek-compatible DTK stack"
@@ -1190,6 +1215,7 @@ design_firms:
     name_pinyin: "Mùxī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688802.SH"
     founded: 2020
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.59}
     product_focus: "Full-stack GPGPU: 曦云C training/inference (C500/C600, C700 in dev), 曦思N inference, 曦索X scientific compute, 曦彩G graphics"
@@ -1232,6 +1258,7 @@ design_firms:
     name_pinyin: "Tiānshù Zhìxīn"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "9903.HK"
     founded: 2015
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.50}
     product_focus: "General GPGPUs: 天垓 training series (天垓100/150, and 天垓300 new-architecture flagship launched at WAIC on 19 July 2026), 智铠 inference series, 彤央 edge products, AI computing solutions"
@@ -1355,6 +1382,7 @@ design_firms:
     name_pinyin: "Jǐngjiāwēi"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300474.SZ"
     founded: 2006
     location: {city: "Changsha", province: "Hunan", lat: 28.20, lon: 112.98}
     product_focus: "Military/avionics graphics processors (JM5400, JM7, JM9), JM11 GPUs for cloud desktop and GIS, 景宏 AI modules/servers; CH37 edge-AI SoC (64 TOPS INT8) via controlled subsidiary 无锡诚恒微电子"
@@ -1432,6 +1460,7 @@ design_firms:
     name_pinyin: "Fùdàn Wēidiàn"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688385.SH"
     founded: 1998
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.50}
     product_focus: "FPGA family (million-gate 28nm mainstream, billion-gate FinFET, RF-FPGA, PSoC, FPAI), security/ID chips, EEPROM/NOR/SLC NAND, metering MCUs; test via 华岭股份"
@@ -1471,6 +1500,7 @@ design_firms:
     name_pinyin: "Ānlù Kējì"
     category: "State-Backed Design House"
     listing_stage: "Listed"
+    ticker: "688107.SH"
     founded: 2011
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.40}
     product_focus: "FPGA/FPSoC (ELF, Eagle, Phoenix/Fenghuang lines) + in-house FPGA EDA toolchain"
@@ -1546,6 +1576,7 @@ design_firms:
     name_pinyin: "Zǐguāng Guówēi"
     category: "State-Backed Design House"
     listing_stage: "Listed"
+    ticker: "002049.SZ"
     founded: 2001
     location: {city: "Tangshan", province: "Hebei", lat: 39.887, lon: 117.738}
     product_focus: "Specialty (military/aerospace-grade) ICs: 800+ shelf parts across processors, programmable devices, memory, interfaces, analogue and AI vision, including aerospace FPGAs; smart-security chips (SIM/eSIM, bank-card, automotive security, MCUs); quartz frequency devices"
@@ -1590,6 +1621,7 @@ design_firms:
     name_pinyin: "Yuèxīn Kējì"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688018.SH"
     founded: 2008
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.23, lon: 121.47}
     product_focus: "Wi-Fi/Bluetooth/802.15.4 connectivity SoCs: ESP32 C, H, S, P and E series, from entry RISC-V MCUs to dual-band Wi-Fi 6 (ESP32-C5), tri-band Wi-Fi 6E co-processor (ESP32-E22) and the dual-core RISC-V ESP32-S31"
@@ -1631,6 +1663,7 @@ design_firms:
     name_pinyin: "Jīngchén Bàndǎotǐ"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688099.SH"
     founded: 2003
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.21, lon: 121.53}
     product_focus: "Smart set-top-box and smart-TV SoCs (S/T lines), AIoT, smart-vision (C line) and Wi-Fi/Bluetooth (W line); partnerships with nearly 270 operators worldwide"
@@ -1676,6 +1709,7 @@ design_firms:
     name_pinyin: "Běijīng Jūnzhèng"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300223.SZ"
     founded: 2005
     location: {city: "Beijing", province: "Beijing Municipality", lat: 40.05, lon: 116.30}
     product_focus: "Automotive/industrial memory via ISSI (storage line ¥29.11亿, 61.4% of 2025 revenue: SRAM, niche DRAM, NOR Flash), MIPS/RISC-V AIoT and video SoCs (compute ¥12.93亿), analog and interconnect chips (LED drivers, LIN/CAN; ¥5.06亿)"
@@ -1715,6 +1749,7 @@ design_firms:
     name_pinyin: "Pǔrǎn"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688766.SH"
     founded: 2016
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.199, lon: 121.604}
     product_focus: "NOR Flash (global #5 by 2024 sales per Web-Feet Research; cumulative shipments over 5.5bn units), EEPROM (global #6; major camera-module supplier), MCUs, VCM/OIS drivers; SLC NAND/eMMC/MCP via SkyHigh Memory (SHM)"
@@ -1760,6 +1795,7 @@ design_firms:
     name_pinyin: "Dōngxīn Gǔfèn"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688110.SH"
     founded: 2014
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.16, lon: 121.32}
     product_focus: "Niche small-capacity memory — SLC NAND (domestic leader), NOR, DDR3/LPDDR4x DRAM, MCP combos for phone/module platforms"
@@ -1843,6 +1879,7 @@ design_firms:
     name_pinyin: "Guómín Jìshù"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300077.SZ"
     founded: 2000
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.57, lon: 113.95}
     product_focus: "General-purpose and secure MCUs (N32 line, Arm Cortex-M4/M7 based), trusted-computing and security chips, BMS chips, RF chips; graphite anode materials arm"
@@ -1879,6 +1916,7 @@ design_firms:
     name_pinyin: "Xīnhǎi Kējī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "688595.SH"
     founded: 2003
     location: {city: "Shenzhen", province: "Guangdong", lat: 22.52, lon: 113.94}
     product_focus: "Precision ADC/AFE + MCU platform: health-sensing SoCs (BIA/PPG), force-touch HMI SoCs, PC embedded controllers (EC/SuperIO/PD, Thunderbolt), BMS, HarmonyOS ecosystem chips"
@@ -1950,6 +1988,7 @@ design_firms:
     name_pinyin: "Zhōngyǐng Diànzǐ"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "300327.SZ"
     founded: 1994
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.222, lon: 121.362}
     product_focus: "Industrial-grade MCUs for home appliances and industrial control (near 60% of revenue), lithium-battery management ICs (around 30%), AMOLED display drivers, early automotive MCUs"
@@ -2074,6 +2113,7 @@ design_firms:
     name_pinyin: "Běijīng Yìsīwěi Jìsuàn Jìshù Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "1256.HK"
     founded: 2019
     location: {city: "Beijing", province: "Beijing Municipality", lat: 39.79, lon: 116.51}
     product_focus: "Display driver and touch (human-machine interaction) chips for smartphones and panels, plus RISC-V SoCs for multimedia, interconnect, automotive MCUs and edge AI computing (EIC77 series)"
@@ -2268,6 +2308,7 @@ design_firms:
     name_pinyin: "Àixīn Yuánzhì Bàndǎotǐ Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "0600.HK"
     founded: 2019
     location: {city: "Ningbo", province: "Zhejiang", lat: 29.87, lon: 121.55}
     product_focus: "Edge AI SoCs: vision-terminal chips for cameras (AX620/AX630C 'Black Light' and AX520C series), ADAS chips for cars (M55H, M57, M76H; M97 and M95 sampling) and the 8850 edge-inference series"
@@ -2442,6 +2483,7 @@ design_firms:
     name_pinyin: "Shànghǎi Xīzhì Kējì Gǔfèn Yǒuxiàn Gōngsī"
     category: "Fabless"
     listing_stage: "Listed"
+    ticker: "1879.HK"
     founded: 2018
     location: {city: "Shanghai", province: "Shanghai Municipality", lat: 31.20, lon: 121.60}
     product_focus: "Optoelectronic computing: silicon-photonics optical interconnect for GPU scale-up clusters (LightSphere X optical circuit switching, NPO and CPO engines) and photonic matrix-multiply accelerators (PACE 2, PACE 3 in development)"

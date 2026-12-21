@@ -50,6 +50,23 @@ NOR flash and SLC NAND flash, niche DRAM (DDR4, DDR3L, LPDDR4 for consumer, indu
 - **Design completeness 4/5:** Broad product families in volume, but on mature nodes and with DRAM dependent on CXMT's process.
 - **Market readiness 5/5:** Second in global NOR flash by Frost & Sullivan and Omdia, with ¥9.2 billion FY2025 revenue.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (603986.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 197.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/gigadevice.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥5.76bn | ¥161m | ¥990m | 17.2% | 34.4% | [兆易创新2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-20/1219696457.PDF) |
+| FY2024 | ¥7.36bn | ¥1.10bn | ¥1.12bn | 15.3% | 38.0% | [兆易创新2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-26/1223305062.PDF) |
+| FY2025 | ¥9.20bn | ¥1.65bn | ¥1.12bn | 12.1% | 40.2% | [兆易创新2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225061352.PDF) |
+| Jan–Sep 2025 | ¥6.83bn | ¥1.08bn | ¥860m | 12.6% | 38.6% | [兆易创新2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224754267.PDF) |
+| Jan–Sep 2026 | ¥20.30bn | ¥11.07bn | ¥1.21bn | 5.9% | 66.2% | [兆易创新2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [兆易创新2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225061352.PDF) (31 Mar 2026)

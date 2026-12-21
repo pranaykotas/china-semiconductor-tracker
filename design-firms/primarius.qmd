@@ -50,6 +50,23 @@ EDA tools (device characterisation and compact modelling, SPICE simulation, memo
 - **Design completeness 3/5:** Point tools are strong but it does not offer a full design flow; the IP business adds blocks rather than full chips.
 - **Market readiness 3/5:** Small revenue base (¥4.84亿 in FY2025) and near break-even in 2026; adoption is real but narrow.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688206.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 32.8% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/primarius.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥329m | −¥56m | ¥234m | 71.1% | 82.5% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-13/1219598009.PDF) |
+| FY2024 | ¥419m | −¥96m | ¥272m | 64.8% | 86.2% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-30/1223424311.PDF) |
+| FY2025 | ¥484m | ¥34m | ¥308m | 63.6% | 86.9% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-16/1225108676.PDF) |
+| Jan–Sep 2025 | ¥315m | ¥42m | ¥195m | 62.0% | 89.1% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224778360.PDF) |
+| Jan–Sep 2026 | ¥418m | ¥1m | ¥223m | 53.4% | 80.9% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225648713.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [概伦电子2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225648713.PDF) (31 Oct 2026)

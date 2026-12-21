@@ -7,6 +7,7 @@ description: "48 Chinese chip design firms tracked: fabless vendors, state-backe
 
 ```{r setup, include=FALSE}
 source("R/helpers.R")
+fin <- load_financials()  # data/financials.yml, listed firms only
 library(leaflet)
 library(DT)
 library(sf)
@@ -126,6 +127,52 @@ ggplot(scored, aes(x = x_plot, y = y_plot)) +
 ```
 
 `r n_top <- sum(scored$ambition >= 3 & scored$progress >= 3); n_top` of `r nrow(scored)` scored Chinese chip designers sit in the *delivering hard chips* quadrant, and `r sum(scored$ambition >= 3 & scored$progress < 3)` in the shaded *big bets, yet to deliver* quadrant. Firms on a US designation list average an ambition score of `r round(mean(scored$ambition[scored$entity_list_flagged]), 1)`, against `r round(mean(scored$ambition[!scored$entity_list_flagged]), 1)` for firms that are not designated.
+
+## Listed Firms: R&D and Growth
+
+`r n_fin <- length(unique(fin$id[fin$tracker == "design"])); n_fin` of the tracked design firms are listed in Shanghai, Shenzhen or Hong Kong, so their filings show what the push for self-reliance costs and what it earns. Each listed firm's page has a table of revenue, net profit, R&D spending and gross margin for FY2023–FY2025 and the latest interim period, with a link to every filing.
+
+```{r rd-growth, echo=FALSE, warning=FALSE, message=FALSE, fig.height=7.5, fig.width=10}
+# One point per listed design firm:
+#   x = FY2025 R&D expense as a share of revenue (log scale: it ranges from ~7% to over 400%)
+#   y = revenue growth in the latest interim period on a year earlier (pseudo-log: handles
+#       declines and one very large rise from a small base)
+fin_des <- fin[fin$tracker == "design", ]
+pts <- do.call(rbind, lapply(split(fin_des, fin_des$id), function(f) {
+  fy <- f[f$period == "FY2025", ]
+  if (nrow(fy) == 0 || is.na(fy$rd_expense) || fy$revenue <= 0) return(NULL)
+  data.frame(id = f$id[1], rd_int = fy$rd_expense / fy$revenue * 100, growth = interim_growth(f))
+}))
+pts <- pts[!is.na(pts$growth), ]
+pts <- merge(pts, firms[, c("id", "name_en", "category")], by = "id")
+pts$short <- gsub(" \\(.*\\)| Technologies| Technology| Semiconductor| Microelectronics| Information Technology| Integrated Circuits| Systems| Electronic| Inc\\.| Co\\., Ltd\\.| Corp\\.|^Shanghai |^Changsha ", "", pts$name_en)
+
+# Colours validated for colour-blind separation; shape repeats the category so
+# identity never rests on colour alone.
+cat_cols   <- c("Fabless" = "#9b2463", "State-Backed Design House" = "#2f8a5a", "EDA & IP Provider" = "#b8860b")
+cat_shapes <- c("Fabless" = 16, "State-Backed Design House" = 17, "EDA & IP Provider" = 15)
+
+ggplot(pts, aes(x = rd_int, y = growth)) +
+  geom_hline(yintercept = 0, colour = "#8C8480", linewidth = 0.4) +
+  geom_vline(xintercept = median(pts$rd_int), colour = "#cfc8c3", linewidth = 0.4, linetype = "dashed") +
+  annotate("text", x = median(pts$rd_int), y = max(pts$growth), label = "median R&D intensity",
+           hjust = -0.05, vjust = 1, size = 3.1, colour = "#8C8480", fontface = "italic") +
+  geom_point(aes(colour = category, shape = category), size = 3.2, alpha = 0.9) +
+  geom_text_repel(aes(label = short), size = 3.1, colour = "#2b2b2b", seed = 7,
+                  max.overlaps = Inf, min.segment.length = 0, box.padding = 0.45,
+                  force = 3, max.iter = 20000, segment.colour = "#9a918c") +
+  scale_colour_manual(values = cat_cols, name = NULL) +
+  scale_shape_manual(values = cat_shapes, name = NULL) +
+  scale_x_log10("R&D spending as a share of revenue, FY2025 (log scale)",
+                breaks = c(5, 10, 25, 50, 100, 200, 400), labels = function(x) paste0(x, "%")) +
+  scale_y_continuous("Revenue growth, latest interim period vs a year earlier",
+                     trans = scales::pseudo_log_trans(sigma = 10, base = 10),
+                     breaks = c(-10, 0, 25, 50, 100, 200, 500, 2000), labels = function(x) paste0(x, "%")) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), legend.position = "top")
+```
+
+`r hi <- pts$rd_int >= 50; sum(hi)` listed designers spent half or more of their FY2025 revenue on R&D, nearly all of them AI-accelerator, CPU or EDA firms; their median revenue growth in the latest period was `r round(median(pts$growth[hi]))`%, against `r round(median(pts$growth[!hi]))`% for the other `r sum(!hi)`. Most of the high spenders still make losses, which their listings now fund. Figures are from company filings; R&D is the amount expensed, and the latest interim period is January–September for A shares and January–June for Hong Kong listings.
 
 ## All Design Firms
 

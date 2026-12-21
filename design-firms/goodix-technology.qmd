@@ -50,6 +50,23 @@ Fingerprint sensors (in-house ultrasonic sensors on a CMOS sensor architecture w
 - **Design completeness 5/5:** Full product families across fingerprint, touch, audio and BLE taped out and shipped repeatedly.
 - **Market readiness 4/5:** Volume supplier with ¥4.74 billion FY2025 revenue, but revenue is now shrinking and no current third-party ranking found for 'market leader'.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (603160.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was down 11.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/goodix-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥4.41bn | ¥165m | ¥1.05bn | 23.8% | 40.5% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-11/1219564359.PDF) |
+| FY2024 | ¥4.37bn | ¥604m | ¥950m | 21.7% | 41.8% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-21/1222858307.PDF) |
+| FY2025 | ¥4.74bn | ¥837m | ¥1.10bn | 23.2% | 42.2% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225035507.PDF) |
+| Jan–Sep 2025 | ¥3.52bn | ¥677m | ¥838m | 23.8% | 42.9% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-24/1224729588.PDF) |
+| Jan–Sep 2026 | ¥3.11bn | ¥357m | ¥825m | 26.5% | 39.9% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-23/1225615269.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [汇顶科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-27/1225035507.PDF) (27 Mar 2026)

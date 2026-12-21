@@ -50,6 +50,23 @@ Automotive-grade AI SoCs (the Journey series, with its own BPU neural-processing
 - **Design completeness 4/5:** Multiple Journey generations taped out and in volume (Journey 6 family shipping; Journey 7 tape-out due early Q2 2027).
 - **Market readiness 5/5:** 2.2 million chip sets shipped in H1 2026, close to 500 model design wins and No. 2 city-NOA platform share among Chinese brands.
 
+## Financials
+
+Listed on the HKEX (9660.HK). Figures from the company's filings, in renminbi. Revenue for Jan–Jun 2026 was up 32.9% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/horizon-robotics.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.55bn | −¥6.74bn | ¥2.37bn | 152.5% | 70.5% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1016/2024101600024.htm) |
+| FY2024 | ¥2.38bn | ¥2.35bn | ¥3.16bn | 132.4% | 77.3% | [Annual Report 2024](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0421/2025042100203.pdf) |
+| FY2025 | ¥3.76bn | −¥10.47bn | ¥5.15bn | 137.1% | 64.5% | [Annual Report 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043001830.pdf) |
+| Jan–Jun 2025 | ¥1.55bn | −¥5.23bn | ¥2.26bn | 146.1% | 66.0% | [Interim Report 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0929/2025092901221.pdf) |
+| Jan–Jun 2026 | ¥2.06bn | ¥3.78bn | ¥2.75bn | 134.1% | 66.0% | [Interim Report 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000842.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [地平線截至2026年6月30日止六個月的中期業績公告 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101010_c.pdf) (31 Aug 2026)

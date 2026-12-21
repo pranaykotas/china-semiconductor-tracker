@@ -50,6 +50,8 @@ Photonic chips that perform matrix multiplication with light, storing weights in
 - **Design completeness 2/5:** Matrix-compute chips of 128x128 (June 2024) and 256x256 (July 2026) have been taped out, but these are test-scale photonic cores rather than complete product families.
 - **Market readiness 2/5:** It claims more than ten optical computing systems delivered, dozens of customers and orders and letters of intent worth hundreds of millions of yuan, but revenue is undisclosed and volume chip production has not begun.
 
+
+
 ## Sources
 
 - [光本位科技完成数十亿元融资 光计算系统已实现规模交付 (新华财经)](https://www.cnfin.com/gs-lb/detail/20260902/4463834_1.html) (02 Sep 2026)

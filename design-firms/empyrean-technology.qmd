@@ -50,6 +50,23 @@ EDA software for analog/mixed-signal, memory, flat-panel display, RF, digital an
 - **Design completeness 4/5:** Full analog/custom and FPD flows are in production use (FY2025 report: tools used by over 90% of domestic flat-panel makers), but the digital full flow still depends on acquired pieces.
 - **Market readiness 3/5:** Domestic leader with ¥13.25亿 FY2025 revenue, but thin profits and a small share of China's EDA market next to the US big three.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (301269.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 19.3% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/empyrean-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.01bn | ¥201m | ¥685m | 67.8% | 93.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-29/1219868169.PDF) |
+| FY2024 | ¥1.22bn | ¥110m | ¥868m | 71.0% | 93.3% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-28/1223320656.PDF) |
+| FY2025 | ¥1.32bn | ¥61m | ¥859m | 64.8% | 89.3% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-28/1225217315.PDF) |
+| Jan–Sep 2025 | ¥805m | ¥9m | ¥557m | 69.2% | 90.5% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224760885.PDF) |
+| Jan–Sep 2026 | ¥960m | ¥27m | ¥630m | 65.6% | 88.9% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [华大九天2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF) (30 Oct 2026)

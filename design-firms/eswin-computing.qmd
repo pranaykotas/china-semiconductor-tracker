@@ -50,6 +50,21 @@ AMOLED display-driver chips (EPD8828, used in Honor phones) and OLED touch contr
 - **Design completeness 4/5:** More than 150 hardware-software products shipped across display, multimedia, automotive MCU and computing lines, though not at leading-edge nodes.
 - **Market readiness 4/5:** ¥24.31亿 revenue in 2025 and an HKEX listing, but heavily dependent on BOE (76.8% of 2024 revenue) and still losing about ¥15亿 a year.
 
+## Financials
+
+Listed on the HKEX (1256.HK). Figures from the company's filings, in renminbi. 
+
+![Revenue and net profit](../images/financials/eswin-computing.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.75bn | −¥1.84bn | ¥1.44bn | 82.5% | 15.4% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092800035.pdf) |
+| FY2024 | ¥2.03bn | −¥1.55bn | ¥1.34bn | 66.0% | 17.7% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092800035.pdf) |
+| FY2025 | ¥2.43bn | −¥1.52bn | ¥1.04bn | 42.8% | 18.6% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092800035.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [北京奕斯伟计算技术股份有限公司在港交所主板挂牌上市 (北京经开区 via 国家科技创新中心网)](https://www.ncsti.gov.cn/kjdt/scyq/bjjjjskfq/jkdt/202610/t20261010_257989.html) (10 Oct 2026)

@@ -50,6 +50,23 @@ Licensable semiconductor IP (GPU, NPU, video, display and other processor IP) pl
 - **Design completeness 4/5:** Delivers full-chip tape-outs for customers (110 design projects in execution at 30 September 2026) but does not own complete branded product families.
 - **Market readiness 4/5:** Material revenue at scale (¥31.52亿 in FY2025; ¥31.81亿 in the first nine months of 2026) and a ¥185.69亿 backlog, but still loss-making.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688521.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 41.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/verisilicon.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.34bn | −¥296m | ¥947m | 40.5% | 44.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-30/1219464547.PDF) |
+| FY2024 | ¥2.32bn | −¥601m | ¥1.25bn | 53.7% | 39.9% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-26/1223311717.PDF) |
+| FY2025 | ¥3.15bn | −¥528m | ¥1.31bn | 41.6% | 34.2% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225060349.PDF) |
+| Jan–Sep 2025 | ¥2.25bn | −¥347m | ¥958m | 42.5% | 35.0% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224743301.PDF) |
+| Jan–Sep 2026 | ¥3.18bn | −¥869m | ¥1.34bn | 42.1% | 30.2% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225649712.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [芯原股份2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225649712.PDF) (31 Oct 2026)

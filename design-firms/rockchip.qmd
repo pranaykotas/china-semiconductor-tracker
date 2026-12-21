@@ -50,6 +50,23 @@ Arm-based AIoT application processors (RK3588, RK3576, RK3572 and the RV11 visio
 - **Design completeness 5/5:** Repeated full-SoC tape-outs across a flagship-to-entry range, three of them at 8nm.
 - **Market readiness 4/5:** Volume production with ¥4.4 billion FY2025 revenue, but no third-party ranking found to support 'market leader at scale'.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (603893.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 41.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/rockchip.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.13bn | ¥135m | ¥536m | 25.1% | 34.2% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-15/1219612040.PDF) |
+| FY2024 | ¥3.14bn | ¥595m | ¥564m | 18.0% | 37.6% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-23/1223218255.PDF) |
+| FY2025 | ¥4.40bn | ¥1.04bn | ¥684m | 15.5% | 41.9% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-15/1225103780.PDF) |
+| Jan–Sep 2025 | ¥3.14bn | ¥780m | ¥450m | 14.3% | 41.8% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224747103.PDF) |
+| Jan–Sep 2026 | ¥4.45bn | ¥1.33bn | ¥600m | 13.5% | 46.4% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-27/1225627336.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [瑞芯微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-15/1225103780.PDF) (15 Apr 2026)

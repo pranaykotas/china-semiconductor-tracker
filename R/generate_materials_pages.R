@@ -57,6 +57,8 @@ format:
 
 {sites_section}
 
+{financials_block}
+
 ## Sources
 
 {source_links}
@@ -70,6 +72,8 @@ Spotted something wrong or out of date? [**Open a GitHub issue**](https://github
 
 <a href="../equipment-materials.html" class="btn btn-primary">Back to Equipment & Materials</a>
 '
+
+fin <- load_financials()  # data/financials.yml (listed firms only)
 
 for (i in 1:nrow(firms)) {
   f <- firms[i, ]
@@ -109,7 +113,10 @@ for (i in 1:nrow(firms)) {
     }), collapse = "\n")
   } else "*No sources linked yet.*"
 
+  financials_block <- financials_md(fin, f$id, paste0("../images/financials/", f$id, ".png"))
+
   page_content <- glue(template,
+    financials_block = financials_block,
     title = yaml_safe(title),
     description = yaml_safe(social_description(f$significance)),
     image = paste0(SITE_URL, "/images/cards/material-", f$id, ".png"),

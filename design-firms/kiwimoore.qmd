@@ -50,6 +50,8 @@ Chiplets and IP that move data between AI accelerators: the Kiwi G2G IOD scale-u
 - **Design completeness 3/5:** A general-purpose 3D base die was taped out in 2023 and a 400G RDMA engine was demonstrated with Biren in July 2026, but no full product family is shown in volume.
 - **Market readiness 2/5:** Pre-volume: it has a 2023 co-development agreement with Houmo AI and a 2026 demonstration with Biren but no shipment figures or revenue have been disclosed.
 
+
+
 ## Sources
 
 - [奇异摩尔 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1835503407624071)

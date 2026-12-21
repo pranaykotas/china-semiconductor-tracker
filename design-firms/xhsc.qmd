@@ -50,6 +50,8 @@ General, motor-control, automotive and ultra-low-power 32-bit MCUs (HC32 lines, 
 - **Design completeness 4/5:** Multiple MCU families taped out and in volume since 2016, plus a new automotive XC series.
 - **Market readiness 4/5:** Volume shipments (HC32F460 alone over 10 million units in inverter air-conditioners), automotive parts AEC-Q100 qualified; no public revenue figures.
 
+
+
 ## Sources
 
 - [关于XHSC (小华半导体官网)](https://www.xhsc.com.cn/%e5%85%b3%e4%ba%8exhsc)

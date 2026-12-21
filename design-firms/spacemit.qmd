@@ -50,6 +50,8 @@ Octa-core RISC-V SoCs that pair general CPU cores with AI cores. The K1 uses eig
 - **Design completeness 3/5:** Two full SoC generations taped out and shipping (K1, then K3 in 2026); the cloud and server chips are still on the roadmap.
 - **Market readiness 3/5:** K1 has shipped about 150,000 units and K3 began volume delivery on 30 April 2026, but revenue was only about ¥20–30 million in its third year (36氪).
 
+
+
 ## Sources
 
 - [进迭时空 company profile: registration, shareholders and financing rounds (36氪)](https://pitchhub.36kr.com/project/1964022106723330)

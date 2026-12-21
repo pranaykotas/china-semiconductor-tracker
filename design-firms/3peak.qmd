@@ -50,6 +50,23 @@ Precision and high-speed analog/mixed-signal ICs (op-amps, ADC/DAC, interface, A
 - **Design completeness 4/5:** Broad signal-chain and power families taped out and shipping, on mature analog nodes.
 - **Market readiness 4/5:** Volume production with material revenue: ¥21.42亿 FY2025 and ¥26.92亿 in the first nine months of 2026.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688536.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 75.9% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/3peak.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.09bn | −¥35m | ¥554m | 50.7% | 51.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-30/1219466388.PDF) |
+| FY2024 | ¥1.22bn | −¥197m | ¥577m | 47.3% | 48.2% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223363024.PDF) |
+| FY2025 | ¥2.14bn | ¥173m | ¥588m | 27.5% | 46.6% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225060234.PDF) |
+| Jan–Sep 2025 | ¥1.53bn | ¥126m | ¥420m | 27.4% | 46.5% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224751680.PDF) |
+| Jan–Sep 2026 | ¥2.69bn | ¥610m | ¥559m | 20.8% | 50.3% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-28/1225631077.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [思瑞浦2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225060234.PDF) (31 Mar 2026)

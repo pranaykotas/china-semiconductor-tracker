@@ -50,6 +50,23 @@ A long-standing supplier of trusted-computing and security silicon that is now s
 - **Design completeness 4/5:** Full-chip MCU, security and BMS families taped out and in volume.
 - **Market readiness 4/5:** Chip revenue ¥4.35亿 in H1 2026 (+35%) from volume shipments; group profitable only marginally.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300077.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 58.5% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/nationz.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.04bn | −¥572m | ¥285m | 27.5% | 14.3% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-26/1219827367.PDF) |
+| FY2024 | ¥1.17bn | −¥235m | ¥187m | 16.0% | 20.9% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-17/1223110736.PDF) |
+| FY2025 | ¥1.36bn | −¥115m | ¥166m | 12.2% | 20.0% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225061567.PDF) |
+| Jan–Sep 2025 | ¥958m | −¥74m | ¥120m | 12.5% | 20.0% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224754046.PDF) |
+| Jan–Sep 2026 | ¥1.52bn | ¥9m | ¥153m | 10.1% | 21.9% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-27/1225625901.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [国民技术2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225061567.PDF) (31 Mar 2026)

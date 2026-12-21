@@ -50,6 +50,8 @@ Discrete GPUs and graphics cards. Tianjun 1 (2022) has 16GB GDDR6 and 4.8 TFLOPS
 - **Design completeness 3/5:** At least two GPUs (Tianjun 1 in 2022, Tianjun 2 in 2023) and Fuxi-generation parts are reported as taped out and produced, all at undisclosed nodes.
 - **Market readiness 2/5:** Claims batch card deliveries, but disclosed no revenue, nearly collapsed in 2024 with months of unpaid wages and frozen accounts, and is only now refinancing.
 
+
+
 ## Sources
 
 - [国产GPU独角兽象帝先否认全员解散，公司“重整”前景不明 (界面新闻)](https://www.jiemian.com/article/11659632.html) (02 Sep 2024)

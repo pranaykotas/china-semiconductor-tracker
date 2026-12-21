@@ -50,6 +50,23 @@ CMOS image sensors from 1MP to 200MP for security/AIoT, smartphones, automotive 
 - **Design completeness 4/5:** Full product families taped out and shipping across four end-markets (monthly CIS shipments reached 200 million units in December 2025, per the FY2025 report).
 - **Market readiness 5/5:** Global leader in security CIS by 2024 shipments (TSR) with ¥90.31亿 FY2025 revenue and ¥10.01亿 net profit.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688213.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 19.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/smartsens.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.86bn | ¥14m | ¥286m | 10.0% | 19.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219885247.PDF) |
+| FY2024 | ¥5.97bn | ¥393m | ¥447m | 7.5% | 21.1% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-19/1223155210.PDF) |
+| FY2025 | ¥9.03bn | ¥1.00bn | ¥618m | 6.8% | 23.7% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-28/1225047323.PDF) |
+| Jan–Sep 2025 | ¥6.32bn | ¥700m | ¥423m | 6.7% | 23.5% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224757484.PDF) |
+| Jan–Sep 2026 | ¥7.56bn | ¥840m | ¥522m | 6.9% | 24.9% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-28/1225631523.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [思特威2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-28/1225631523.PDF) (28 Oct 2026)

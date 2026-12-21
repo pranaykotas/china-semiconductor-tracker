@@ -50,6 +50,8 @@ ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses P
 - **Design completeness 4/5:** More than 20 chips in volume production across three CPU lines, but on domestic processes since 2020 rather than leading-edge nodes.
 - **Market readiness 4/5:** 15 million+ cumulative CPUs sold and repeated large state-sector deployments show volume production, though revenue is undisclosed.
 
+
+
 ## Sources
 
 - [Addition of Entities to the Entity List, 86 FR 18437 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2021-04-09/pdf/2021-07400.pdf) (09 Apr 2021)

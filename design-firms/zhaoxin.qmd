@@ -50,6 +50,8 @@ x86-compatible desktop, server and embedded CPUs, chipsets and ZX86 instruction-
 - **Design completeness 4/5:** Repeated full CPU tape-outs (KX-6000, KX-7000, KH-40000, KH-50000) with a shared CPU die across desktop and server.
 - **Market readiness 4/5:** Volume production with material revenue (¥11.11亿 FY2025, mostly desktop CPUs), though deeply loss-making and with server sales still small.
 
+
+
 ## Sources
 
 - [兆芯集成第二轮审核问询函回复 (巨潮资讯)](http://dataclouds.cninfo.com.cn/sjother2/documents/2026/20260506/b643291faa98423784e45df45dc6e74c.pdf) (06 May 2026)

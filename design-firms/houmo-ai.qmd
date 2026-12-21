@@ -50,6 +50,8 @@ The Manjie M50 (July 2025) is a digital SRAM compute-in-memory inference chip ra
 - **Design completeness 3/5:** At least two full SoCs taped out (H30 at 12nm in 2023, M50 in 2025) and a 3D CIM chip (A20) said to be in production, but no repeated leading-node families.
 - **Market readiness 3/5:** M50 entered mass production after its July 2025 launch and the company claims 150+ design wins and 100+ customers including Lenovo's Kaitian P7, but revenue is undisclosed.
 
+
+
 ## Sources
 
 - [资金密集涌入“存算一体”芯片 (36氪)](https://eu.36kr.com/zh/p/4056122878907529) (05 Nov 2026)

@@ -50,6 +50,8 @@ Compute-in-memory AI chips that store neural-network weights in flash cells and 
 - **Design completeness 3/5:** WTM2101 has been in mass production since January 2022 and the company claims 10+ tape-outs in three years, but its larger WTM-8 and LLM-oriented parts have little public evidence of volume.
 - **Market readiness 3/5:** Revenue first passed ¥100 million in 2024 per China Daily, with more than 30 customers served over three years, small against R&D spending the company puts above ¥1.5 billion over the same period.
 
+
+
 ## Sources
 
 - [三年15亿研发！知存科技押注芯片长跑 (中国日报网, via 同花顺)](https://news.10jqka.com.cn/20260527/c677022517.shtml) (27 May 2026)

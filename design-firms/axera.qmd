@@ -50,6 +50,23 @@ SoCs that run neural networks at the edge: camera chips with AI image processing
 - **Design completeness 4/5:** Dozens of SoC models across several generations in volume, and two new automotive chips (M97 in February, M95 in July 2026) back from the fab and lit up.
 - **Market readiness 4/5:** About 86 million SoCs shipped in 2025 and ¥5.62亿 revenue, rising 181.8% to ¥4.02亿 in H1 2026, but still loss-making and 85% dependent on camera chips.
 
+## Financials
+
+Listed on the HKEX (0600.HK). Figures from the company's filings, in renminbi. Revenue for Jan–Jun 2026 was up 181.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/axera.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥230m | −¥753m | ¥515m | 223.9% | 25.7% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013000009.pdf) |
+| FY2024 | ¥473m | −¥861m | ¥589m | 124.6% | 21.0% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013000009.pdf) |
+| FY2025 | ¥562m | −¥1.15bn | ¥596m | 106.2% | 21.6% | [2025 ANNUAL REPORT](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800542.pdf) |
+| Jan–Jun 2025 | ¥143m | −¥536m | ¥285m | 199.9% | 20.0% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013000009.pdf) |
+| Jan–Jun 2026 | ¥402m | −¥582m | ¥516m | 128.4% | 29.0% | [2026 Interim Report](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0916/2026091600268.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [爱芯元智半年度业绩解读：收入同比增181.8% (爱集微, based on the HKEX interim results announcement)](https://www.laoyaoba.com/n/1101089) (06 Sep 2026)

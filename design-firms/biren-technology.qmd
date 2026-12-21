@@ -50,6 +50,23 @@ General-purpose GPUs (GPGPU) and server/cluster systems for AI training and infe
 - **Design completeness 4/5:** BR100-family chips (BR106/BR166) taped out and in volume delivery, plus a chiplet-based next generation lit up in 2026.
 - **Market readiness 4/5:** ¥1.24 billion revenue in H1 2026 from internet and cluster customers marks volume shipment, but it is still loss-making and supply-constrained.
 
+## Financials
+
+Listed on the HKEX (6082.HK). Figures from the company's filings, in renminbi. Revenue for Jan–Jun 2026 was up 1997.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/biren-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥62m | −¥1.74bn | ¥886m | 1428.4% | 76.5% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1222/2025122200019.pdf) |
+| FY2024 | ¥337m | −¥1.54bn | ¥827m | 245.5% | 53.2% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1222/2025122200019.pdf) |
+| FY2025 | ¥1.03bn | −¥16.49bn | ¥1.48bn | 142.7% | 53.8% | [2025 Annual Report](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200045.pdf) |
+| Jan–Jun 2025 | ¥59m | −¥1.60bn | ¥572m | 970.5% | 31.9% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1222/2025122200019.pdf) |
+| Jan–Jun 2026 | ¥1.24bn | −¥377m | ¥804m | 65.1% | 42.7% | [2026 Interim Report](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700530.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [Shanghai Biren Technology Co., Ltd. Interim Results Announcement for the six months ended 30 June 2026 (HKEXnews)](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800453.pdf) (28 Aug 2026)

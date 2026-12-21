@@ -50,6 +50,23 @@ Server, desktop and new edge-side (海光1000 series) x86 CPUs, DCU AI accelerat
 - **Design completeness 5/5:** Repeated full-chip tape-outs across CPU (C86 3000/5000/7000) and DCU (8000 series, 深算三号) families at the most advanced nodes available to it.
 - **Market readiness 5/5:** Market leader at scale in domestic x86 servers: ¥143.77亿 FY2025 revenue and ¥149.55亿 in the first nine months of 2026.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688041.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 57.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/hygon.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥6.01bn | ¥1.26bn | ¥1.99bn | 33.1% | 59.7% | [海光信息技术股份有限公司2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-12/1219582015.PDF) |
+| FY2024 | ¥9.16bn | ¥1.93bn | ¥2.91bn | 31.8% | 63.7% | [海光信息技术股份有限公司2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-01/1222675682.PDF) |
+| FY2025 | ¥14.38bn | ¥2.54bn | ¥4.15bn | 28.8% | 57.8% | [海光信息技术股份有限公司2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-08/1225083088.PDF) |
+| Jan–Sep 2025 | ¥9.49bn | ¥1.96bn | ¥2.59bn | 27.2% | 60.1% | [海光信息技术股份有限公司2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-16/1224713921.PDF) |
+| Jan–Sep 2026 | ¥14.95bn | ¥2.85bn | ¥4.28bn | 28.6% | 56.6% | [海光信息技术股份有限公司2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [Addition of Entities to the Entity List, 84 FR 29371 (Federal Register via GovInfo)](https://www.govinfo.gov/content/pkg/FR-2019-06-24/html/2019-13245.htm) (24 Jun 2019)

@@ -50,6 +50,23 @@ General-purpose and application-specific analog/mixed-signal ICs for industrial 
 - **Design completeness 5/5:** Thousands of parts across 38 categories in volume, the broadest catalogue among Chinese analog firms.
 - **Market readiness 5/5:** First among domestic analog firms by 2025 revenue (Frost & Sullivan), with ¥43.04亿 revenue in the first nine months of 2026.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300661.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 53.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/sgmicro.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.62bn | ¥281m | ¥737m | 28.2% | 49.6% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219867965.PDF) |
+| FY2024 | ¥3.35bn | ¥500m | ¥871m | 26.0% | 51.5% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223374638.PDF) |
+| FY2025 | ¥3.90bn | ¥547m | ¥1.05bn | 26.8% | 50.9% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-28/1225045012.PDF) |
+| Jan–Sep 2025 | ¥2.80bn | ¥343m | ¥810m | 28.9% | 50.4% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-25/1224735677.PDF) |
+| Jan–Sep 2026 | ¥4.30bn | ¥739m | ¥967m | 22.5% | 51.8% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225644336.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [圣邦股份2026年三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225644336.PDF) (30 Oct 2026)

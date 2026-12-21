@@ -50,6 +50,23 @@ Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU 
 - **Design completeness 4/5:** Several photonic products taped out and shipping (PACE 2 since March 2025, OCS silicon-photonics PIC in mass production), with 3.2T NPO taped out and PACE 3 back from fab.
 - **Market readiness 3/5:** H1 2026 revenue of ¥79.78 million (+284%), three-quarters from optical interconnect, and an adjusted loss of ¥147 million show early commercial delivery rather than scale.
 
+## Financials
+
+Listed on the HKEX (1879.HK). Figures from the company's filings, in renminbi. Revenue for Jan–Jun 2026 was up 283.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/lightelligence.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥38m | −¥414m | ¥280m | 732.5% | 60.7% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042000021.pdf) |
+| FY2024 | ¥60m | −¥735m | ¥352m | 584.9% | 53.5% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042000021.pdf) |
+| FY2025 | ¥106m | −¥1.34bn | ¥479m | 450.2% | 39.0% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042000021.pdf) |
+| Jan–Jun 2025 | ¥21m | −¥346m | ¥154m | 742.8% | 39.9% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042000021.pdf) |
+| Jan–Jun 2026 | ¥80m | −¥3.26bn | ¥350m | 438.2% | 65.8% | [Interim Report 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400578.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [Shanghai Xizhi Technology Co., Ltd. Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100256.pdf) (21 Aug 2026)

@@ -50,6 +50,23 @@ General-purpose CPUs on its own LoongArch ISA and LA664 cores for government, st
 - **Design completeness 4/5:** Several full CPU families taped out, including multi-die 32- and 64-core server packages, but on mature rather than leading nodes.
 - **Market readiness 3/5:** Volume production for government and industrial buyers, but revenue stays small (¥635 million in FY2025) and losses persist.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688047.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 12.5% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/loongson.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥506m | −¥329m | ¥425m | 84.0% | 36.1% | [龙芯中科2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219882942.PDF) |
+| FY2024 | ¥504m | −¥625m | ¥430m | 85.3% | 31.0% | [龙芯中科2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223391254.PDF) |
+| FY2025 | ¥635m | −¥455m | ¥434m | 68.3% | 47.1% | [龙芯中科2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-29/1225234886.PDF) |
+| Jan–Sep 2025 | ¥351m | −¥394m | ¥322m | 91.8% | 42.4% | [龙芯中科2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224755127.PDF) |
+| Jan–Sep 2026 | ¥394m | −¥412m | ¥351m | 88.9% | 48.1% | [龙芯中科2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225640966.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [龙芯中科2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-29/1225234886.PDF) (29 Apr 2026)

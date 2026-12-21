@@ -48,6 +48,23 @@ Single-wafer and batch wet cleaning (SAPS, TEBO, Tahoe), electrochemical copper 
 - **ACM Shanghai Lingang R&D and Manufacturing Center** (Shanghai (Lingang New Area)) — Primary production centre for cleaning, ECP, furnace, PECVD, track tools; 138,000 m2 total, 40,000 m2 factory (bldg A in use, B reserved); opened Oct 2024
 - **ACM Shanghai Chuansha factory** (Shanghai (Chuansha, Pudong)) — Former main production site; main capacity being moved to Lingang by mid-2025
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688082.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 11.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/acm-research.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥3.89bn | ¥910m | ¥615m | 15.8% | 50.7% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-02-29/1219209620.PDF) |
+| FY2024 | ¥5.62bn | ¥1.15bn | ¥729m | 13.0% | 48.9% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-02-27/1222651596.PDF) |
+| FY2025 | ¥6.79bn | ¥1.40bn | ¥1.00bn | 14.8% | 48.3% | [2025年度报告全文](https://static.cninfo.com.cn/finalpage/2026-02-27/1224986438.PDF) |
+| Jan–Sep 2025 | ¥5.15bn | ¥1.27bn | ¥688m | 13.4% | 49.5% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224763095.PDF) |
+| Jan–Sep 2026 | ¥5.74bn | ¥1.07bn | ¥769m | 13.4% | 45.8% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [盛美半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-02-27/1224986438.PDF) (27 Feb 2026)

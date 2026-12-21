@@ -50,6 +50,23 @@ Smartphone, PC, IoT and automotive CMOS image sensors (up to 50MP in volume, 200
 - **Design completeness 4/5:** Full CIS and DDIC families taped out and shipping, now with its own fab and Jiashan packaging/test, though parts of production remain outsourced.
 - **Market readiness 4/5:** Volume leader (over 1.1 billion smartphone CIS in 2025, ¥77.82亿 revenue) but margins remain thin as the fab ramps.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688728.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 17.0% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/galaxycore.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥4.70bn | ¥48m | ¥795m | 16.9% | 29.6% | [格科微有限公司2023年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219887658.PDF) |
+| FY2024 | ¥6.38bn | ¥187m | ¥952m | 14.9% | 22.8% | [格科微有限公司2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223359800.PDF) |
+| FY2025 | ¥7.78bn | ¥50m | ¥974m | 12.5% | 19.5% | [格科微有限公司2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-28/1225210044.PDF) |
+| Jan–Sep 2025 | ¥5.72bn | ¥50m | ¥718m | 12.6% | 20.7% | [格科微有限公司2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224769362.PDF) |
+| Jan–Sep 2026 | ¥6.69bn | ¥117m | ¥742m | 11.1% | 21.5% | [格科微有限公司2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225648308.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [格科微2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-31/1225648308.PDF) (31 Oct 2026)

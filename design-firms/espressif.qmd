@@ -50,6 +50,23 @@ Wi-Fi/BLE/Thread/Zigbee connectivity SoCs and MCUs with self-designed RISC-V CPU
 - **Design completeness 5/5:** Many full SoC families taped out and in mass production each year (C5, C6, H2, H4, P4, E22, S31).
 - **Market readiness 5/5:** Global Wi-Fi MCU leader per TSR, ¥25.65亿 FY2025 revenue and record quarterly sales in 2026.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688018.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 23.9% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/espressif.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.43bn | ¥136m | ¥404m | 28.2% | 40.6% | [乐鑫科技2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-23/1219389313.PDF) |
+| FY2024 | ¥2.01bn | ¥339m | ¥490m | 24.4% | 43.9% | [乐鑫科技2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-22/1222869605.PDF) |
+| FY2025 | ¥2.57bn | ¥498m | ¥603m | 23.5% | 46.6% | [乐鑫科技2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-21/1225022455.PDF) |
+| Jan–Sep 2025 | ¥1.91bn | ¥377m | ¥423m | 22.1% | 46.2% | [乐鑫科技2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224744073.PDF) |
+| Jan–Sep 2026 | ¥2.37bn | ¥553m | ¥518m | 21.9% | 50.0% | [乐鑫科技2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-24/1225618637.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [乐鑫科技2025年年度报告摘要 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-21/1225022430.PDF) (21 Mar 2026)

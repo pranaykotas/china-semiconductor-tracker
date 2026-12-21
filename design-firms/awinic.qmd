@@ -50,6 +50,23 @@ Audio amplifiers, haptic drivers, power management, signal-chain and RF front-en
 - **Design completeness 4/5:** Full product families taped out and sold in volume (close to 5.7 billion units in 2025), all on mature nodes.
 - **Market readiness 4/5:** Volume production with material revenue (¥28.54亿 FY2025), though 2026 profit has fallen sharply.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688798.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was down 2.8% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/awinic.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥2.53bn | ¥51m | ¥507m | 20.0% | 24.8% | [艾为电子2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-10/1219555050.PDF) |
+| FY2024 | ¥2.93bn | ¥255m | ¥509m | 17.4% | 30.4% | [艾为电子2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-10/1223046125.PDF) |
+| FY2025 | ¥2.85bn | ¥317m | ¥568m | 19.9% | 35.4% | [艾为电子2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-10/1225090195.PDF) |
+| Jan–Sep 2025 | ¥2.18bn | ¥276m | ¥427m | 19.6% | 35.7% | [艾为电子2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224745351.PDF) |
+| Jan–Sep 2026 | ¥2.12bn | ¥107m | ¥451m | 21.3% | 30.4% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-28/1225631337.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [艾为电子2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-10/1225090195.PDF) (10 Apr 2026)

@@ -50,6 +50,23 @@ China's most globally embedded video-SoC designer: its chips run operator boxes 
 - **Design completeness 5/5:** Multiple product families taped out repeatedly, including 6nm parts in volume.
 - **Market readiness 5/5:** 174M chips shipped in 2025 and record quarterly revenue in 2026; global STB SoC leader per company and moving into Samsung TVs.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688099.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 40.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/amlogic.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥5.37bn | ¥498m | ¥1.28bn | 23.9% | 36.4% | [晶晨股份2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-12/1219582293.PDF) |
+| FY2024 | ¥5.93bn | ¥822m | ¥1.35bn | 22.8% | 36.5% | [晶晨股份2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-11/1223058176.PDF) |
+| FY2025 | ¥6.79bn | ¥873m | ¥1.55bn | 22.8% | 38.0% | [晶晨股份2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF) |
+| Jan–Sep 2025 | ¥5.07bn | ¥698m | ¥1.12bn | 22.0% | 37.1% | [晶晨股份2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224763553.PDF) |
+| Jan–Sep 2026 | ¥7.14bn | ¥1.29bn | ¥1.39bn | 19.5% | 41.9% | [晶晨股份2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225736668.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [晶晨股份2025年年度报告 (东方财富, mirror of 巨潮资讯 filing)](https://pdf.dfcfw.com/pdf/H2_AN202603301820869677_1.pdf) (30 Mar 2026)

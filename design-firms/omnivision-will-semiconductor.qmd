@@ -50,6 +50,23 @@ CMOS image sensors for smartphones, cars (the company claims the world's largest
 - **Design completeness 5/5:** Full CIS product families shipped across mobile, automotive, security and medical markets over many generations.
 - **Market readiness 5/5:** Volume leader with ¥21.2 billion FY2025 image-sensor revenue and a claimed top share in automotive CIS.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (603501.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 1.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/omnivision-will-semiconductor.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥21.02bn | ¥556m | ¥2.23bn | 10.6% | 21.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-27/1219880364.PDF) |
+| FY2024 | ¥25.73bn | ¥3.32bn | ¥2.62bn | 10.2% | 29.4% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-16/1223104428.pdf) |
+| FY2025 | ¥28.85bn | ¥4.05bn | ¥2.84bn | 9.9% | 30.6% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF) |
+| Jan–Sep 2025 | ¥21.78bn | ¥3.21bn | ¥2.10bn | 9.7% | 30.4% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224754045.PDF) |
+| Jan–Sep 2026 | ¥22.15bn | ¥2.30bn | ¥2.23bn | 10.1% | 29.2% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-29/1225637015.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [豪威集团2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF) (31 Mar 2026)

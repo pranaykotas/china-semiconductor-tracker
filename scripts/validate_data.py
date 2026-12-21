@@ -13,6 +13,7 @@ Run from the repo root:
 Exit code 0 = clean (warnings may still print), 1 = errors found.
 """
 
+import re
 import sys
 from datetime import date
 
@@ -239,11 +240,49 @@ def validate_materials(path: str = "data/materials.yml") -> int:
     return len(entries)
 
 
+TICKER_RE = re.compile(r"^\d{6}\.(SH|SZ|BJ)$|^\d{4,5}\.HK$")
+
+
+def validate_financials(path: str = "data/financials.yml") -> int:
+    """Tickers are well formed; every financials period has numbers and a filing source."""
+    tickers = {}
+    for fpath, top in (("data/design.yml", "design_firms"), ("data/materials.yml", "materials_firms")):
+        for e in yaml.safe_load(open(fpath, encoding="utf-8"))[top]:
+            if e.get("ticker"):
+                label = f"{fpath}:{e['id']}"
+                if not TICKER_RE.match(str(e["ticker"])):
+                    err(label, f"ticker '{e['ticker']}' should look like 688256.SH, 300782.SZ or 9660.HK")
+                if top == "design_firms" and e.get("listing_stage") != "Listed":
+                    warn(label, "has a ticker but listing_stage is not 'Listed'")
+                tickers[e["id"]] = e["ticker"]
+    try:
+        firms = (yaml.safe_load(open(path, encoding="utf-8")) or {}).get("firms") or {}
+    except FileNotFoundError:
+        return 0
+    for fid, f in firms.items():
+        label = f"financials.yml:{fid}"
+        if fid not in tickers:
+            warn(label, "no matching ticker in design.yml / materials.yml (re-run fetch_financials.py)")
+        for i, per in enumerate(f.get("periods") or []):
+            where = f"periods[{i}] {per.get('period')}"
+            if not isinstance(per.get("revenue"), (int, float)):
+                err(label, f"{where}: revenue missing")
+            src = per.get("source") or {}
+            if not str(src.get("url", "")).startswith("http"):
+                err(label, f"{where}: no filing source")
+            check_date(label, f"{where}.source.date", src.get("date"))
+            gm = per.get("gross_margin")
+            if gm is not None and not -100 <= gm <= 100:
+                err(label, f"{where}: gross_margin {gm} out of range")
+    return len(firms)
+
+
 def main() -> None:
     counts = {
         "facilities": validate_facilities(),
         "design firms": validate_design(),
         "equipment/materials firms": validate_materials(),
+        "firms with financials": validate_financials(),
     }
     print("Checked " + ", ".join(f"{n} {k}" for k, n in counts.items()) + ".")
 

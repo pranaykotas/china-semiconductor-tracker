@@ -50,6 +50,23 @@ China's largest domestic semiconductor silicon wafer producer, incorporated on 9
 - **Taiyuan Jinke (太原) 300mm wafer base** (Taiyuan, Shanxi) — 300mm crystal pulling 600k/month and slicing-grinding-polishing 200k/month (incl. heavily doped), RMB 9.1bn; in customer qualification/ramp, bulk prime sales started
 - **Simgui / Xin'ao (新傲) SOI and epi lines** (Shanghai) — 200mm-and-below epi wafers, SOI; 300mm SOI pilot line (~300k/yr via 新傲芯翼)
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688126.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 37.7% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/national-silicon-industry-group.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥3.19bn | ¥186m | ¥222m | 7.0% | 16.5% | [沪硅产业2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-13/1219596239.PDF) |
+| FY2024 | ¥3.39bn | −¥970m | ¥267m | 7.9% | -9.0% | [沪硅产业2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-24/1223237698.PDF) |
+| FY2025 | ¥3.72bn | −¥1.51bn | ¥354m | 9.5% | -17.1% | [沪硅产业2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-17/1225114274.PDF) |
+| Jan–Sep 2025 | ¥2.64bn | −¥631m | ¥253m | 9.6% | -14.7% | [沪硅产业2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224775311.PDF) |
+| Jan–Sep 2026 | ¥3.64bn | −¥728m | ¥394m | 10.8% | -6.4% | [沪硅产业2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225648934.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [上海硅产业集团股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-17/1225114274.PDF) (17 Apr 2026)

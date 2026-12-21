@@ -50,6 +50,23 @@ Charging and battery-management chains from adapter to cell (charge pumps, switc
 - **Design completeness 4/5:** Several full product families (charge pumps, chargers, AC-DC, wireless, automotive PMIC) are taped out and shipping in volume.
 - **Market readiness 4/5:** Volume supplier to Android phone makers with ¥32.61亿 FY2025 revenue, though now loss-making and dependent on consumer electronics.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688484.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 3.2% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/southchip.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.78bn | ¥261m | ¥292m | 16.4% | 42.3% | [南芯科技2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-20/1219348784.PDF) |
+| FY2024 | ¥2.57bn | ¥307m | ¥437m | 17.0% | 40.1% | [南芯科技2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223391931.PDF) |
+| FY2025 | ¥3.26bn | ¥239m | ¥647m | 19.8% | 37.7% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-30/1225265339.PDF) |
+| Jan–Sep 2025 | ¥2.38bn | ¥191m | ¥459m | 19.3% | 37.0% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224745206.PDF) |
+| Jan–Sep 2026 | ¥2.46bn | −¥89m | ¥616m | 25.1% | 35.5% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-29/1225635499.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [南芯科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-29/1225635499.PDF) (29 Oct 2026)

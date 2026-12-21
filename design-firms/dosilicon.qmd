@@ -50,6 +50,23 @@ SLC NAND, NOR Flash, niche DRAM and MCP combos; Wi-Fi 7 connectivity chips in de
 - **Design completeness 4/5:** Repeated full-chip tape-outs across SLC NAND (512Mb to 32Gb, down to 1xnm), NOR and DRAM families.
 - **Market readiness 4/5:** Volume shipments with 9M 2026 revenue of ¥32.92亿 (+475%) and net profit ¥14.89亿.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688110.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 475.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/dosilicon.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥531m | −¥306m | ¥182m | 34.3% | 11.7% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-20/1219703745.PDF) |
+| FY2024 | ¥641m | −¥167m | ¥213m | 33.3% | 14.0% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-23/1223220890.PDF) |
+| FY2025 | ¥921m | −¥195m | ¥216m | 23.4% | 24.5% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-23/1225153903.PDF) |
+| Jan–Sep 2025 | ¥572m | −¥146m | ¥162m | 28.4% | 21.9% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224755759.PDF) |
+| Jan–Sep 2026 | ¥3.29bn | ¥1.49bn | ¥288m | 8.8% | 74.0% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-27/1225626412.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [东芯股份2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-23/1225153903.PDF) (23 Apr 2026)

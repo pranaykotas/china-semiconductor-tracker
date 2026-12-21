@@ -53,6 +53,23 @@ Plasma etch systems (CCP and ICP, under the Primo and Nanova brands), thin-film 
 - **AMEC Chengdu R&D and production base (under construction)** (Chengdu (High-tech Zone)) — Thin-film deposition (CVD, ALD) equipment; phase I ~70,000 m2; production planned 2027
 - **AMEC Guangzhou base (under construction)** (Guangzhou) — R&D and production (details not disclosed)
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688012.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 28.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/amec.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥6.26bn | ¥1.79bn | ¥817m | 13.0% | 43.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-19/1219329946.PDF) |
+| FY2024 | ¥9.07bn | ¥1.62bn | ¥1.42bn | 15.6% | 41.1% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-18/1223127191.PDF) |
+| FY2025 | ¥12.38bn | ¥2.11bn | ¥2.48bn | 20.0% | 39.2% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF) |
+| Jan–Sep 2025 | ¥8.06bn | ¥1.21bn | ¥1.79bn | 22.3% | 39.1% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-30/1224763575.PDF) |
+| Jan–Sep 2026 | ¥10.33bn | ¥4.13bn | ¥2.03bn | 19.6% | 40.4% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225646685.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [中微半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF) (31 Mar 2026)

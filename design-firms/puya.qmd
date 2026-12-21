@@ -50,6 +50,23 @@ NOR Flash, EEPROM, SLC NAND, eMMC and MCP memory; general-purpose and motor-cont
 - **Design completeness 4/5:** Full memory and MCU families taped out and in volume, from 512Kbit to 128Mbit NOR plus SHM NAND products.
 - **Market readiness 5/5:** Global #5 NOR and #6 EEPROM vendor by 2024 sales (Web-Feet Research); 9M 2026 revenue ¥70.10亿.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688766.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 389.1% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/puya.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.13bn | −¥48m | ¥191m | 17.0% | 24.3% | [普冉半导体（上海）股份有限公司2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-16/1219621032.PDF) |
+| FY2024 | ¥1.80bn | ¥292m | ¥242m | 13.4% | 33.6% | [普冉半导体（上海）股份有限公司2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-31/1222962492.PDF) |
+| FY2025 | ¥2.32bn | ¥208m | ¥297m | 12.8% | 28.4% | [普冉半导体（上海）股份有限公司2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-21/1225023836.PDF) |
+| Jan–Sep 2025 | ¥1.43bn | ¥59m | ¥224m | 15.6% | 30.0% | [普冉半导体（上海）股份有限公司2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224775584.PDF) |
+| Jan–Sep 2026 | ¥7.01bn | ¥1.55bn | ¥360m | 5.1% | 52.9% | [普冉半导体（上海）股份有限公司2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225644653.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [普冉股份2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-21/1225023836.PDF) (21 Mar 2026)

@@ -53,6 +53,23 @@ TCL Zhonghuan (TCL中环, SZSE 002129) is primarily a solar silicon wafer compan
 - **Tianjin Zhonghuan Advanced Materials / Tianjin Huanou Semiconductor Materials** (Tianjin) — Semiconductor material (wafer) production; listed as production units with process wastewater
 - **Inner Mongolia Zhonghuan Advanced Semiconductor Materials** (Hohhot, Inner Mongolia) — Semiconductor materials subsidiary (likely crystal growth; products not stated)
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (002129.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 9.0% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/tcl-zhonghuan-shenzhen.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥59.15bn | ¥3.42bn | ¥2.12bn | 3.6% | 20.2% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-26/1219863251.PDF) |
+| FY2024 | ¥28.42bn | −¥9.82bn | ¥748m | 2.6% | -9.1% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-26/1223330188.PDF) |
+| FY2025 | ¥29.05bn | −¥9.26bn | ¥826m | 2.8% | -6.4% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-25/1225029362.PDF) |
+| Jan–Sep 2025 | ¥21.57bn | −¥5.78bn | ¥644m | 3.0% | -6.2% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224756929.PDF) |
+| Jan–Sep 2026 | ¥23.51bn | −¥4.56bn | ¥552m | 2.3% | -7.3% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225645511.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [TCL中环：关于子公司投资建设项目的公告 (2026-048) (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-07-18/1225430163.PDF) (18 Jul 2026)

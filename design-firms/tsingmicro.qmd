@@ -50,6 +50,8 @@ Reconfigurable processing units that rewire their compute arrays to fit each wor
 - **Design completeness 4/5:** Two product series with more than ten chips in volume production, including the TX81 data-centre part first powered on in early 2024, with a second-generation 3D chip close to tape-out.
 - **Market readiness 3/5:** Company reports more than 30,000 card orders and thousand-card deployments in over ten provinces, but no audited revenue has been published and it has not yet filed a prospectus.
 
+
+
 ## Sources
 
 - [AI芯片明星企业清微智能完成IPO辅导 (大河财立方, via 东方财富)](https://finance.eastmoney.com/a/202606163772890561.html) (16 Jun 2026)

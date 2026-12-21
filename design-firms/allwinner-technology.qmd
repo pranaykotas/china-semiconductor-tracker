@@ -50,6 +50,23 @@ Application processors built on licensed Arm cores (octa-core A55, A73+A53 and A
 - **Design completeness 4/5:** Many full SoC families taped out and in volume, but on mature rather than leading nodes.
 - **Market readiness 4/5:** Volume production with ¥2.84 billion FY2025 revenue; no third-party ranking found supporting market leadership.
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (300458.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 29.5% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/allwinner-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥1.67bn | ¥23m | ¥488m | 29.1% | 32.4% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-30/1219470716.PDF) |
+| FY2024 | ¥2.29bn | ¥167m | ¥533m | 23.3% | 31.2% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-28/1222928548.PDF) |
+| FY2025 | ¥2.84bn | ¥262m | ¥597m | 21.0% | 32.9% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF) |
+| Jan–Sep 2025 | ¥2.16bn | ¥278m | ¥422m | 19.5% | 32.9% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-28/1224743976.PDF) |
+| Jan–Sep 2026 | ¥2.80bn | ¥659m | ¥564m | 20.1% | 43.2% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-27/1225625341.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [全志科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF) (27 Mar 2026)

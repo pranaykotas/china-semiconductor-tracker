@@ -50,6 +50,8 @@ Interface IP cores (DDR/LPDDR/GDDR/HBM PHYs, PCIe, SerDes, UCIe, UALink), PCIe s
 - **Design completeness 4/5:** Repeated PHY tape-outs across 55nm-5nm processes plus several full-chip GPU and switch tape-outs; GPU nodes undisclosed.
 - **Market readiness 3/5:** IP licensing is commercial with named delivery milestones, but GPU and switch volumes are not disclosed and no audited financials are public.
 
+
+
 ## Sources
 
 - [全球首款120通道PCIe Gen5交换芯片在湖北武汉发布 (科技日报)](https://www.stdaily.com/web/gdxw/2026-02/27/content_477518.html) (27 Feb 2026)

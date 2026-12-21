@@ -10,6 +10,7 @@ materials_firms:
     name_zh: "北方华创科技集团股份有限公司"
     name_pinyin: "Běifāng Huáchuàng Kējì Jítuán Gǔfèn Yǒuxiàn Gōngsī"
     category: "Equipment"
+    ticker: "002371.SZ"
     segment: "Etch, Deposition (PVD, CVD, ALD, epi), Thermal processing, Cleaning, Ion implant, ECP, Track (via Kingsemi)"
     node_capability: "Filings no longer state a node. The 2019 placement filing said its 12-inch tools had completed 90-28nm process work and 14nm tools were at customers for qualification, with 5/7nm tools in R&D. Use on leading-edge (7nm-class and below) lines has not been confirmed by the company."
     founded: 2001
@@ -76,6 +77,7 @@ materials_firms:
     name_zh: "中微半导体设备（上海）股份有限公司"
     name_pinyin: "Zhōngwēi Bàndǎotǐ Shèbèi (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Equipment"
+    ticker: "688012.SH"
     segment: "Etch (CCP, ICP), Deposition (LPCVD, ALD, epi, MOCVD), metrology (early)"
     node_capability: "Company states its plasma etch tools are used from 65nm down to 3nm and more advanced nodes, including volume sales of CCP etch tools to overseas 3nm lines (customer not named) (2025 annual report)."
     founded: 2004
@@ -200,6 +202,7 @@ materials_firms:
     name_zh: "盛美半导体设备（上海）股份有限公司"
     name_pinyin: "Shèngměi Bàndǎotǐ Shèbèi (Shànghǎi) Gǔfèn Yǒuxiàn Gōngsī"
     category: "Equipment"
+    ticker: "688082.SH"
     segment: "Cleaning, ECP, Furnace (LPCVD/ALD), PECVD, Track, Advanced-packaging and panel-level tools"
     node_capability: "Company filings say SAPS cleaning is used at logic 28nm and DRAM 1x-nm nodes, TEBO cleaning at logic 28nm, and Ultra ECP map copper plating targets 28nm and below. No leading-edge (7nm-class) qualification disclosed."
     founded: 2005
@@ -258,6 +261,7 @@ materials_firms:
     name_zh: "上海硅产业集团股份有限公司"
     name_pinyin: "Shànghǎi Guī Chǎnyè Jítuán Gǔfèn Yǒuxiàn Gōngsī"
     category: "Wafer/Substrate"
+    ticker: "688126.SH"
     segment: "Wafers"
     node_capability: "300mm silicon wafers; not applicable in the process-node sense used for logic fabs"
     founded: 2015
@@ -421,6 +425,7 @@ materials_firms:
     name_zh: "深圳中环领先半导体材料有限公司"
     name_pinyin: "Shēnzhèn Zhōnghuán Lǐngxiān Bàndǎotǐ Cáiliào Yǒuxiàn Gōngsī"
     category: "Wafer/Substrate"
+    ticker: "002129.SZ"
     segment: "Wafers"
     node_capability: "Large-diameter (300mm-class) semiconductor-grade silicon wafers; exact node applicability not disclosed"
     founded: null

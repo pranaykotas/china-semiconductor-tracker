@@ -50,6 +50,23 @@ High-precision ADC/AFE, health-sensing (BIA/PPG) and haptic SoCs, PC embedded co
 - **Design completeness 4/5:** Multiple full-chip families (ADC, health SoC, EC, BMS) taped out and in volume on mature nodes.
 - **Market readiness 4/5:** Volume revenue of ¥8.49亿 in FY2025 with Lenovo/Honor PC wins, but still loss-making.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688595.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 8.0% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/chipsea.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥433m | −¥144m | ¥198m | 45.8% | 28.3% | [芯海科技2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-03-30/1219471789.PDF) |
+| FY2024 | ¥702m | −¥173m | ¥290m | 41.2% | 34.2% | [芯海科技（深圳）股份有限公司2024年度报告](https://static.cninfo.com.cn/finalpage/2025-03-29/1222948518.PDF) |
+| FY2025 | ¥849m | −¥105m | ¥278m | 32.8% | 35.2% | [芯海科技2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-31/1225064570.PDF) |
+| Jan–Sep 2025 | ¥615m | −¥63m | ¥194m | 31.6% | 35.5% | [芯海科技2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224778357.PDF) |
+| Jan–Sep 2026 | ¥664m | −¥75m | ¥187m | 28.2% | 30.4% | [芯海科技2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-31/1225649032.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [芯海科技2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-03-31/1225064570.PDF) (31 Mar 2026)

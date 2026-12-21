@@ -50,6 +50,23 @@ FPGAs, PSoCs, RF-FPGAs/RFSoCs and FPAI programmable-AI chips with in-house EDA; 
 - **Design completeness 4/5:** Full FPGA, PSoC, RFSoC and FPAI families shipped at 28nm and 1x-nm FinFET, but FinFET parts are a minority of volume.
 - **Market readiness 4/5:** Volume supplier with ¥39.82亿 FY2025 revenue and ¥11.96亿 FPGA revenue in 9M 2026; leading domestic FPGA position but small globally.
 
+## Financials
+
+Listed on the Shanghai Stock Exchange (688385.SH). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 17.8% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/fudan-micro.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥3.54bn | ¥720m | ¥1.01bn | 28.6% | 61.2% | [2023年年度报告全文](https://static.cninfo.com.cn/finalpage/2024-03-23/1219389553.PDF) |
+| FY2024 | ¥3.59bn | ¥573m | ¥1.03bn | 28.7% | 55.9% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-26/1222896404.PDF) |
+| FY2025 | ¥3.98bn | ¥232m | ¥1.22bn | 30.7% | 56.2% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-03-28/1225048638.PDF) |
+| Jan–Sep 2025 | ¥3.02bn | ¥330m | ¥946m | 31.3% | 58.5% | [2025年第三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-29/1224756712.PDF) |
+| Jan–Sep 2026 | ¥3.56bn | ¥1.06bn | ¥924m | 25.9% | 59.3% | [2026年第三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-29/1225636203.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [Additions and Revisions to the Entity List, 90 FR 44496 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17893.htm) (16 Sep 2025)

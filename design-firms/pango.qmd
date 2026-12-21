@@ -50,6 +50,8 @@ Communication, industrial and data-centre FPGAs (Logos, Titan, Kosmo, Titan-3), 
 - **Design completeness 3/5:** Several FPGA families in volume at 28nm-class; the FinFET Titan-3 has only just launched and volume is unproven.
 - **Market readiness 3/5:** Raised from 2 to 3: revenue passed ¥15亿 in 2022 per the company, in volume with telecom customers, but still loss-making (FY2025 -¥2.75亿).
 
+
+
 ## Sources
 
 - [紫光同创启动A股上市辅导，中信证券担任辅导机构 (DoNews, citing 芯东西 and CSRC)](https://www.donews.com/news/detail/1/5139983.html) (06 May 2025)

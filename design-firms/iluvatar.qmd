@@ -50,6 +50,23 @@ Cloud training/inference GPGPU chips and cards, edge AI products, AI servers/clu
 - **Design completeness 4/5:** Multiple GPGPU generations taped out and shipped (天垓100/150, 智铠), with the new-architecture 天垓300 launched in 2026.
 - **Market readiness 4/5:** Volume production with material revenue (¥9.46亿 in H1 2026) and 380+ customers, but the core business is still loss-making.
 
+## Financials
+
+Listed on the HKEX (9903.HK). Figures from the company's filings, in renminbi. Revenue for Jan–Jun 2026 was up 191.6% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/iluvatar.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥289m | −¥791m | ¥616m | 213.1% | 49.6% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000019.pdf) |
+| FY2024 | ¥540m | −¥892m | ¥773m | 143.2% | 49.1% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000019.pdf) |
+| FY2025 | ¥1.03bn | −¥1.00bn | ¥974m | 94.3% | 54.0% | [2025 ANNUAL REPORT](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042701284.pdf) |
+| Jan–Jun 2025 | ¥324m | −¥609m | ¥452m | 139.2% | 50.1% | [Prospectus: Global Offering](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000019.pdf) |
+| Jan–Jun 2026 | ¥946m | ¥106m | ¥559m | 59.1% | 17.2% | [2026 INTERIM REPORT](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900412.pdf) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Pre-listing years come from the IPO prospectus. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802626.pdf) (28 Aug 2026)

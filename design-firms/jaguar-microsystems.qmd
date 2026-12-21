@@ -50,6 +50,8 @@ DPUs: network-attached SoCs that sit in cloud servers and take over networking, 
 - **Design completeness 4/5:** Two 400Gbps DPU SoCs (Yunxiao 1.0 and Fengchi 2.0) taped out on 6nm and in or entering mass production, with 800Gbps parts in development.
 - **Market readiness 4/5:** H1 2026 revenue of ¥940 million and more than 130,000 DPU SoCs shipped by end-August 2026 show volume, but 97.86% of H1 revenue came from Tencent and losses continue.
 
+
+
 ## Sources
 
 - [云豹智能创业板IPO完成两轮问询，募资近六成用于补流和薪资 (凤凰网财经)](https://finance.ifeng.com/c/8xc3kV82e8U) (29 Oct 2026)

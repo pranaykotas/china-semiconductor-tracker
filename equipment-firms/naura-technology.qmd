@@ -48,6 +48,23 @@ A broad front-end tool platform: ICP and CCP etch, PVD, CVD and ALD deposition, 
 - **NAURA existing industrial base, Beijing E-Town (Yizhuang)** (Beijing (Beijing Economic-Technological Development Area)) — Sub-28nm IC equipment industrialisation; planned 30 etch, 30 PVD, 15 anneal, 30 ALD, 30 furnace, 30 cleaning tools/year (2019 project)
 - **Mafang precision electronic components base** (Beijing (Pinggu District, Mafang)) — High-precision electronic components (not semiconductor equipment)
 
+## Financials
+
+Listed on the Shenzhen Stock Exchange (002371.SZ). Figures from the company's filings, in renminbi. Revenue for Jan–Sep 2026 was up 15.3% on the same period a year earlier. 
+
+![Revenue and net profit](../images/financials/naura-technology.png){fig-alt="Bar chart of revenue and net profit by period"}
+
+| Period | Revenue | Net profit | R&D | R&D / revenue | Gross margin | Filing |
+|---|---|---|---|---|---|---|
+| FY2023 | ¥22.08bn | ¥3.90bn | ¥2.48bn | 11.2% | 40.8% | [2023年年度报告](https://static.cninfo.com.cn/finalpage/2024-04-30/1219908921.PDF) |
+| FY2024 | ¥30.07bn | ¥5.62bn | ¥3.70bn | 12.3% | 42.9% | [2024年年度报告](https://static.cninfo.com.cn/finalpage/2025-04-26/1223309278.PDF) |
+| FY2025 | ¥39.35bn | ¥5.52bn | ¥5.44bn | 13.8% | 40.1% | [2025年年度报告](https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF) |
+| Jan–Sep 2025 | ¥27.30bn | ¥5.13bn | ¥3.29bn | 12.0% | 41.4% | [2025年三季度报告](https://static.cninfo.com.cn/finalpage/2025-10-31/1224774311.PDF) |
+| Jan–Sep 2026 | ¥31.47bn | ¥5.39bn | ¥3.85bn | 12.2% | 39.4% | [2026年三季度报告](https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF) |
+
+<small>Net profit is attributable to shareholders of the parent. R&D is the amount expensed in the income statement (capitalised development costs are excluded). Interim figures are year-to-date. Figures are refreshed by `scripts/fetch_financials.py` after each reporting season.</small>
+
+
 ## Sources
 
 - [北方华创科技集团股份有限公司 2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF) (18 Apr 2026)
