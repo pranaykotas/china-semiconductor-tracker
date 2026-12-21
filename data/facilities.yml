@@ -651,18 +651,20 @@ facilities:
       what_it_makes: "Display driver ICs (DDIC) and CMOS image sensors (CIS) on 12-inch wafers — a foundry niche distinct from SMIC/Hua Hong's broader logic focus."
       why_it_matters: "Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-controlled entity through a JV structure, ahead of any Taiwan-specific tracker this project might build later. This entry covers existing operational capacity; the January 2026 fourth-phase expansion (¥35.5 billion, a new 55,000 wafer/month line) is tracked as its own entry, `nexchip-phase4`, since it is actively under construction rather than operational."
     milestones:
-      - date: '2015-04-27'
-        event: Hefei municipal government signs cooperation framework agreement with Powerchip Technology (力晶科技) for a wafer foundry
-      - date: '2015-05-19'
-        event: 合肥晶合集成电路有限公司 incorporated (Hefei City Construction and Investment Holding as founding shareholder); Powerchip signs equity-participation, management and technology-transfer agreements in October 2015
-      - date: '2023-05-05'
-        event: Lists on the Shanghai STAR Market (688249)
-      - date: '2026-01-01'
-        event: 'Phase 4 construction starts in Hefei Xinzhan zone: ¥35.5 billion, ~55,000 wafers/month 12-inch line for 40/28nm CIS, OLED driver and logic; equipment move-in and first production targeted for Q4 2026, full capacity Q2 2028 (tracked separately as nexchip-phase4)'
-      - date: '2026-07-10'
-        event: H shares list on the Hong Kong Stock Exchange at HK$32.3, making Nexchip the third mainland foundry with an A+H listing after SMIC and Hua Hong
-      - date: '2026-11-05'
-        event: Announces ¥9.1 billion capital increase into Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval
+      - date: "2015-04-27"
+        event: "Hefei municipal government signs cooperation framework agreement with Powerchip Technology (力晶科技) for a wafer foundry"
+      - date: "2015-05-19"
+        event: "合肥晶合集成电路有限公司 incorporated (Hefei City Construction and Investment Holding as founding shareholder); Powerchip signs equity-participation, management and technology-transfer agreements in October 2015"
+      - date: "2023-05-05"
+        event: "Lists on the Shanghai STAR Market (688249)"
+      - date: "2026-01-01"
+        event: "Phase 4 construction starts in Hefei Xinzhan zone: ¥35.5 billion, ~55,000 wafers/month 12-inch line for 40/28nm CIS, OLED driver and logic; equipment move-in and first production targeted for Q4 2026, full capacity Q2 2028 (tracked separately as nexchip-phase4)"
+      - date: "2026-07-10"
+        event: "H shares list on the Hong Kong Stock Exchange at HK$32.3, making Nexchip the third mainland foundry with an A+H listing after SMIC and Hua Hong"
+      - date: "2026-11-05"
+        event: "Announces ¥9.1 billion capital increase into Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval"
+      - date: "2026-12-16"
+        event: "Board approves a ¥150 million, 27.27% stake in a new ¥550 million joint venture, 合肥景芯集成电路有限公司, for 2.5D/3D heterogeneous integration (silicon interposers, silicon capacitors, hybrid bonding) for AI-compute and optical interconnect; co-investors include an employee platform, Chipone (集创北方), SmartSens (思特威) and Hefei state capital. Not consolidated; related-party deal pending shareholder approval"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -674,27 +676,30 @@ facilities:
       original_expected_completion: null
       date_completion: null
     sources:
-      - url: https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF
-        title: 合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书 (incorporated 2015-05-19; Powerchip agreements)
-        date: '2023-04-26'
-      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf
-        title: Nexchip Semiconductor Corporation — H Share Global Offering Prospectus (HKEX)
-        date: '2026-06-30'
-      - url: https://www.stcn.com/article/detail/3701412.html
-        title: 晶合集成：2025年净利润7.04亿元 同比增长32.16% (证券时报)
-        date: '2026-03-26'
-      - url: https://www.21jingji.com/article/20261026/herald/c4b5a4bcb78a2d72680c4a8aab89f94d.html
-        title: Q3利润剔除汇兑与浮亏后增长超130%！晶合集成发布三季报 (21世纪经济报道)
-        date: '2026-10-26'
-      - url: https://www.cls.cn/detail/2283293
-        title: 总投资355亿！晶合集成四期晶圆厂来了 拟Q4投产 (财联社)
-        date: '2026-02-06'
-      - url: https://www.cls.cn/detail/2526653
-        title: 晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)
-        date: '2026-11-05'
-      - url: https://www.36kr.com/p/3889553955093252
-        title: 800亿港元，最牛'风投之城'合肥又迎'A+H'企业 (直通IPO via 36氪; H-share listing 10 July 2026, Frost & Sullivan ranking)
-        date: '2026-07-10'
+      - url: "https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF"
+        title: "合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书 (incorporated 2015-05-19; Powerchip agreements)"
+        date: "2023-04-26"
+      - url: "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000123.pdf"
+        title: "Nexchip Semiconductor Corporation — H Share Global Offering Prospectus (HKEX)"
+        date: "2026-06-30"
+      - url: "https://www.stcn.com/article/detail/3701412.html"
+        title: "晶合集成：2025年净利润7.04亿元 同比增长32.16% (证券时报)"
+        date: "2026-03-26"
+      - url: "https://www.21jingji.com/article/20261026/herald/c4b5a4bcb78a2d72680c4a8aab89f94d.html"
+        title: "Q3利润剔除汇兑与浮亏后增长超130%！晶合集成发布三季报 (21世纪经济报道)"
+        date: "2026-10-26"
+      - url: "https://www.cls.cn/detail/2283293"
+        title: "总投资355亿！晶合集成四期晶圆厂来了 拟Q4投产 (财联社)"
+        date: "2026-02-06"
+      - url: "https://www.cls.cn/detail/2526653"
+        title: "晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)"
+        date: "2026-11-05"
+      - url: "https://www.36kr.com/p/3889553955093252"
+        title: "800亿港元，最牛'风投之城'合肥又迎'A+H'企业 (直通IPO via 36氪; H-share listing 10 July 2026, Frost & Sullivan ranking)"
+        date: "2026-07-10"
+      - url: "https://www.mrjjxw.com/articles/2026-12-16/4680259.html"
+        title: "晶合集成拟1.5亿元参设景芯集成 (每日经济新闻)"
+        date: "2026-12-16"
     last_verified: '2026-11-27'
 
   - id: jhicc-jinjiang
@@ -886,6 +891,8 @@ facilities:
         event: "Acquires Singapore's STATS ChipPAC, becoming one of the world's top-three OSAT firms by revenue"
       - date: "2026-07-01"
         event: "Reports H1 2026 non-GAAP net profit up 84.7% year-on-year, crediting advanced-packaging (chiplet, HBM, CPO) order growth"
+      - date: "2026-12-08"
+        event: "Files its 2026 private-placement prospectus (申报稿) with the SSE: up to ¥6.5 billion from no more than 35 investors including controlling shareholder 磐石润企 (China Resources), for HPC advanced-packaging expansion (¥1.5bn), power-module packaging (¥1.0bn), wafer-level packaging (¥1.1bn), high-capacity memory system-level packaging (¥1.0bn) and ¥1.9bn working capital/debt repayment (projects total ¥9.57bn). Already approved by the board, shareholders and SASAC (国资产权〔2026〕344号); still needs SSE review and CSRC registration"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -915,7 +922,9 @@ facilities:
       - url: "https://laoyaoba.com/html/share/news/844604?source=h5"
         title: "Chinese leading packaging company JCET starts mass production of its unique XDFOI Chiplet series"
         date: "2023-01-09"
-
+      - url: "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712862.PDF"
+        title: "江苏长电科技股份有限公司2026年度向特定对象发行A股股票募集说明书（申报稿）(SSE filing via cninfo)"
+        date: "2026-12-08"
   - id: tongfu-nantong
     name_en: "Tongfu Microelectronics Nantong"
     name_zh: "通富微电"
@@ -1035,8 +1044,12 @@ facilities:
     milestones:
       - date: "2003-12-25"
         event: "Founded as Tianshui Huatian Technology Co., Ltd."
+      - date: "2026-02-10"
+        event: "Announces purchase of 100% of power-device firm 华羿微电子 for ¥2.996 billion in shares and cash from 27 holders including its parent 天水华天电子集团 (related-party deal), plus matching funds; adds power-device packaging and own-brand power devices"
       - date: "2026-07-13"
         event: "Guides H1 2026 net profit to ¥750-850 million, up 231-275% year-on-year"
+      - date: "2026-12-17"
+        event: "100% of 华羿微电子 transferred and registered to Huatian; audited transition-period (1 Oct 2025 - 31 Oct 2026) net profit of the target ¥212.7 million accrues to Huatian"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -1066,7 +1079,12 @@ facilities:
       - url: "https://stock.10jqka.com.cn/20260821/c679173788.shtml"
         title: "华天科技:上半年净利润同比增长259% 存储器封装等业务规模扩大 (同花顺/财闻)"
         date: "2026-08-21"
-
+      - url: "https://finance.eastmoney.com/a/202602113647403140.html"
+        title: "华天科技：拟29.96亿元收购华羿微电100%股份 (财中社 via 东方财富)"
+        date: "2026-02-11"
+      - url: "https://static.weeklyonstock.com/26/1217/AKX26121719331469198.html"
+        title: "华天科技：收购华羿微电子100%股份过户完成，过渡期净利2.13亿元 (证券市场周刊)"
+        date: "2026-12-17"
   - id: samsung-xian
     name_en: "Samsung Xi'an"
     name_zh: "三星（中国）半导体有限公司"
@@ -1107,6 +1125,10 @@ facilities:
         event: "Reported to be advancing Xi'an to 236-layer (V8) NAND in mass production"
       - date: "2026-05-01"
         event: "Reported to begin cleanroom build-out for V9 NAND infrastructure following the V8 ramp and V6 phase-out"
+      - date: "2026-11-23"
+        event: "Seoul Economic Daily reports Samsung will lift V9 (286-layer) NAND capacity at Xi'an Fab 2 (X2) from ~10,000 to ~50,000 wafers/month, with tools for a new line in X2's unused cleanroom from about February 2027 and conversion done by November 2027; 20-30% of V6 lines to convert. Samsung has said the upgrade complies with US export rules and does not add capacity or new facilities"
+      - date: "2026-12-15"
+        event: "Herald Business reports the 2026 annual US equipment approval for Xi'an expires 31 December and the 2027 approval is still undecided; Samsung is negotiating with Washington, with coverage of upgrade tools the key question"
     complexity:
       technology_difficulty: 4
       foreign_dependence: 2
@@ -1127,7 +1149,12 @@ facilities:
       - url: "https://www.techtimes.com/articles/324568/20260815/samsung-shipped-127b-more-chips-china-us-h1-xi-fab-annual-us-license-deadline-looms.htm"
         title: "Samsung Shipped $12.7B More Chips to China Than US in H1; Xi'an Fab Annual US License Deadline Looms (Tech Times)"
         date: "2026-08-15"
-
+      - url: "https://www.trendforce.com/news/2026-11-24/news-samsung-reportedly-to-complete-xian-fab-upgrade-for-v9-nand-by-late-2027-amid-rising-ai-ssd-demand/"
+        title: "Samsung Reportedly to Complete Xi'an Fab Upgrade for V9 NAND by Late 2027 amid Rising AI SSD Demand (TrendForce, citing Seoul Economic Daily)"
+        date: "2026-11-24"
+      - url: "https://mbiz.heraldcorp.com/article/10969666"
+        title: "헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)"
+        date: "2026-12-15"
   - id: sk-hynix-wuxi
     name_en: "SK Hynix Wuxi"
     name_zh: "SK海力士半导体（中国）有限公司"
@@ -1166,6 +1193,8 @@ facilities:
     milestones:
       - date: "2026-01-16"
         event: "Reported to have completed the 1a DRAM process conversion at the Wuxi fab"
+      - date: "2026-12-15"
+        event: "Herald Business reports the 2026 annual US equipment approval for Wuxi expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington, with coverage of upgrade tools the key question"
     complexity:
       technology_difficulty: 4
       foreign_dependence: 2
@@ -1186,7 +1215,9 @@ facilities:
       - url: "https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china"
         title: "U.S. grants Samsung and SK hynix 2026 licenses for chipmaking tool shipments to China (Tom's Hardware)"
         date: "2026-09-28"
-
+      - url: "https://mbiz.heraldcorp.com/article/10969666"
+        title: "헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)"
+        date: "2026-12-15"
   - id: sk-hynix-dalian
     name_en: "SK Hynix Dalian (former Intel fab)"
     name_zh: "SK海力士半导体（大连）有限公司"
@@ -1232,8 +1263,14 @@ facilities:
     milestones:
       - date: "2021-01-01"
         event: "Intel completes the first phase of selling its NAND/SSD business and Dalian fab to SK Hynix (deal announced 2020)"
+      - date: "2026-08-12"
+        event: "Seoul Economic Daily (via TrendForce) reports Solidigm has resumed investment in Dalian Fab 2 (building finished, work paused ~4 years since 2022): ~50,000 wafers/month on top of Fab 1's ~100,000, tools from as early as November, mass production targeted 1H 2027"
       - date: "2026-09-01"
         event: "Entity formally renamed to reflect full SK Hynix ownership, ending Intel's fab presence in China"
+      - date: "2026-10-15"
+        event: "Reuters reports SK hynix plans to install equipment in the unused Mod B section of Dalian subject to US approval, while saying it is not seeking to expand capacity; the 2027 US authorisation had not been issued"
+      - date: "2026-12-15"
+        event: "Herald Business reports the 2026 annual US equipment approval for Dalian expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington"
     complexity:
       technology_difficulty: 3
       foreign_dependence: 2
@@ -1257,7 +1294,12 @@ facilities:
       - url: "https://www.trendforce.com/news/2026/08/12/news-sk-hynix-reportedly-restarts-dalian-fab-2-targets-1h27-mass-production-and-50-china-nand-capacity-boost/"
         title: "[News] SK hynix Reportedly Restarts Dalian Fab 2, Targets 1H27 Mass Production and 50% China NAND Capacity Boost"
         date: "2026-08-12"
-
+      - url: "https://asiatimes.com/2026/10/sk-hynix-needs-a-trump-2027-deal-to-expand-its-dalian-nand-fab/"
+        title: "SK Hynix needs a Trump 2027 deal to expand its Dalian NAND fab (Asia Times, citing Reuters 15 Oct 2026)"
+        date: "2026-10-17"
+      - url: "https://mbiz.heraldcorp.com/article/10969666"
+        title: "헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)"
+        date: "2026-12-15"
   - id: intel-chengdu
     name_en: "Intel Chengdu"
     name_zh: "英特尔产品（成都）有限公司"
@@ -1740,6 +1782,10 @@ facilities:
     milestones:
       - date: "2026-01-01"
         event: "Phase 4 launched: ¥35.5 billion investment in a new 55,000 wafer/month 12-inch line"
+      - date: "2026-11-05"
+        event: "Nexchip announces a ¥9.1 billion capital increase into the Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval"
+      - date: "2026-12-02"
+        event: "At its Q3 results briefing Nexchip says tool lead times have lengthened industry-wide but its own deliveries are 'overall controllable'; its November disclosure described Phase 4 as still in cleanroom fit-out"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -1754,7 +1800,12 @@ facilities:
       - url: "https://www.esmchina.com/marketnews/56518.html"
         title: "半导体扩产：晶合355亿四期项目开建、华虹官宣82亿收购 (国际电子商情)"
         date: "2026-09-28"
-
+      - url: "https://www.cls.cn/detail/2526653"
+        title: "晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)"
+        date: "2026-11-05"
+      - url: "https://finance.ifeng.com/c/8yumUP3Q0l6"
+        title: "晶合集成迈入新一轮扩产周期 前三季度经营净现金流超过去年全年 (新浪财经上市公司研究院 via 凤凰网; cites 2 Dec 2026 results briefing)"
+        date: "2026-12-16"
   - id: huahong-wuxi-phase3
     name_en: "Hua Hong Wuxi Phase 3"
     name_zh: "华虹无锡三期"
@@ -1799,6 +1850,8 @@ facilities:
         event: "Construction begins on a third Wuxi phase"
       - date: "2026-09-01"
         event: "Hua Hong Semiconductor formally announces the Wuxi Phase 3 joint venture: US$6.95 billion total (US$4.17B equity, US$2.78B debt), group share about US$2.127 billion, 55,000 wafers/month"
+      - date: "2026-12-04"
+        event: "Hua Hong's board secretary tells investors (SSE e-Interaction reply) that Fab 9B is still in equipment move-in and line commissioning; timing of transfer to fixed assets and production depends on commissioning progress and orders, with production expected in 2027"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 2
@@ -1819,7 +1872,9 @@ facilities:
       - url: "https://static.cninfo.com.cn/finalpage/2026-09-04/1225548867.PDF"
         title: "华虹宏力：(1)建议变更人民币股份发行所得款项用途；(2)建议对外投资无锡市合营企业III；及(3)股东特别大会通告 (HKEX circular)"
         date: "2026-09-04"
-
+      - url: "https://www.caiwennews.com/article/1735102.shtml"
+        title: "华虹宏力：无锡三期项目(FAB 9B)预计于2027年实现投产 (财闻, reporting the company's investor-platform reply)"
+        date: "2026-12-04"
   - id: innoscience-suzhou
     name_en: "Innoscience Suzhou"
     name_zh: "英诺赛科（苏州）科技股份有限公司"
@@ -1929,7 +1984,7 @@ facilities:
     narrative:
       significance: "Guangdong province's first and only scaled 12-inch wafer fab — the province that consumes an estimated ~40% of China's chips had no domestic 12-inch mass production before CanSemi. Phases 1–3 are in production at ~63,300 wafers/month realized versus 80,000 planned (end-2025), with a third fab (Phase 3, ¥16.25 billion) online since December 2024 and a ¥25.2 billion Phase 4 (third site, 480,000 wafers/year mixed-signal) started January 2026."
       what_it_makes: "Analog/power-management, fingerprint-sensor, display-driver, CIS and power chips on 12-inch wafers — plus, uniquely among mainland foundries, mass-production 12-inch silicon-photonics wafers (90nm platform feeding 400G/800G/1.6T optical modules)."
-      why_it_matters: "Its IPO cleared the ChiNext listing committee in June 2026 as the board's first pre-profit wafer-fab listing under Standard 3, with CSRC registration approved 28 August 2026 — a template for funding loss-making specialty fabs with public markets. Prospectus coverage shows revenues of ¥1.044/1.681/2.582 billion (2023-2025) against net losses of ¥1.917/2.253/2.346 billion, with earliest guided profitability in 2029 — how capital-hungry the model is."
+      why_it_matters: "Listed on ChiNext on 13 October 2026 (301660) as the board's first wafer fab and first pre-profit fab under Standard 3, raising about ¥6.16 billion before any over-allotment: a template for funding loss-making specialty fabs with public markets. Prospectus coverage shows revenues of ¥1.044/1.681/2.582 billion (2023-2025) against net losses of ¥1.917/2.253/2.346 billion, with earliest guided profitability in 2029 — how capital-hungry the model is."
     milestones:
       - date: "2019-09-01"
         event: "Phase 1 enters production, ~18 months after groundbreaking"
@@ -1941,6 +1996,10 @@ facilities:
         event: "ChiNext IPO approved by listing committee — first pre-profit wafer fab on the board"
       - date: "2026-08-28"
         event: "CSRC registration approval received for the IPO (planned raise ¥7.5 billion)"
+      - date: "2026-10-13"
+        event: "Lists on the Shenzhen ChiNext board (301660) at ¥12.01 a share, the board's first wafer-fab listing; 512.6 million new shares (about ¥6.16 billion gross before any over-allotment). Shares close the first day up 223%"
+      - date: "2026-12-15"
+        event: "Board approves a capital increase of up to ¥2.25 billion (¥1.55 billion from IPO proceeds) into the Phase 4 vehicle 广州粤芯四期 via its wholly owned subsidiary; with up to ¥4.9 billion from other shareholders (incl. the Guangdong IC fund and Guangzhou Industrial Investment), registered capital rises from ¥8.05 billion to up to ¥15.2 billion and CanSemi keeps control of at least 34.87%. Related-party deal; needs shareholder approval"
     complexity:
       technology_difficulty: 3
       foreign_dependence: 4
@@ -1961,7 +2020,15 @@ facilities:
       - url: "https://www.esmchina.com/news/14267.html"
         title: "粤芯半导体IPO过会 (国际电子商情)"
         date: "2026-06-16"
-
+      - url: "https://pdf.dfcfw.com/pdf/H2_AN202610111830335784_1.pdf"
+        title: "粤芯半导体首次公开发行股票并在创业板上市之上市公告书 (listing announcement; Eastmoney mirror of exchange filing)"
+        date: "2026-10-12"
+      - url: "https://finance.eastmoney.com/a/202610143894575550.html"
+        title: "广州“第一芯”上市 创业板迎来首家晶圆制造企业 (21世纪经济报道 via Eastmoney)"
+        date: "2026-10-14"
+      - url: "https://static.weeklyonstock.com/26/1215/AKX26121523521963017.html"
+        title: "粤芯半导体：拟通过全资子公司向粤芯四期增资不超22.5亿元 (证券市场周刊)"
+        date: "2026-12-15"
   - id: unitednova-shaoxing
     name_en: "United Nova Technology (Shaoxing)"
     name_zh: "芯联集成电路制造股份有限公司"
@@ -2139,6 +2206,8 @@ facilities:
         event: "Hua Hong announces acquisition of controlling stake in Huali Micro (Fab 5), fulfilling IPO commitment"
       - date: "2026-09-11"
         event: "Share transfer completed — Fab 5 becomes wholly within the listed Hua Hong company"
+      - date: "2026-12-03"
+        event: "Hua Hong completes the ¥7.556 billion matching placement for the Huali acquisition (59.0 million A-shares at ¥128.06, 24 subscribers); ¥3.295 billion earmarked for technology upgrade of Huali Micro (Fab 5) and ¥562 million for its specialty-process R&D"
     complexity:
       technology_difficulty: 4
       foreign_dependence: 4
@@ -2165,7 +2234,12 @@ facilities:
       - url: "https://technews.tw/?p=447689"
         title: "華力微繼中芯國際後宣布 2020 年量產 14 奈米，良率將是發展關鍵"
         date: "2019-03-22"
-
+      - url: "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688347&id=12742642"
+        title: "华虹宏力：发行股份购买资产并募集配套资金暨关联交易实施情况暨新增股份上市公告书"
+        date: "2026-12-04"
+      - url: "http://stock.10jqka.com.cn/20261204/c682572426.shtml"
+        title: "华虹宏力完成非公开发行5900.58万股人民币股份 募资净额约74.96亿元 (同花顺)"
+        date: "2026-12-04"
   - id: crmicro-chongqing
     name_en: "CR Micro Chongqing (Runxi 12-inch Power Line)"
     name_zh: "润西微电子（重庆）有限公司"
@@ -3615,6 +3689,8 @@ facilities:
         event: "Phase-2 completed; cumulative investment ~$1.2B"
       - date: "2026-08-01"
         event: "Stake-sale options reported (~$3B valuation); no decision confirmed"
+      - date: "2026-12-08"
+        event: "SK hynix says in a regulatory filing (reply to a Korea Exchange inquiry) it is not planning to sell a stake in the Chongqing facility; Bloomberg reports bids fell short of expectations"
     complexity:
       technology_difficulty: 2
       foreign_dependence: 1
@@ -3638,7 +3714,9 @@ facilities:
       - url: "https://chinaflashmarket.com/a/167031"
         title: "SK海力士重庆二期设备搬入，主攻封装，预计9月投产"
         date: "2019-07-15"
-
+      - url: "https://theedgemalaysia.com/node/829015"
+        title: "SK Hynix says it is not planning to sell stake in China plant (Bloomberg via The Edge Malaysia)"
+        date: "2026-12-09"
   - id: sanan-ic-xiamen
     name_en: "Sanan IC (Xiamen / Quanzhou compound fabs)"
     name_zh: "厦门市三安集成电路有限公司 / 泉州市三安集成电路有限公司"

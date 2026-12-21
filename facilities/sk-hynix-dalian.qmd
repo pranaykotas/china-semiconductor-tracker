@@ -43,7 +43,7 @@ A rare case in this tracker of a facility changing foreign owners entirely (Inte
 | **Current Node** | 144-layer 3D NAND (capable by 2023) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -57,7 +57,10 @@ A rare case in this tracker of a facility changing foreign owners entirely (Inte
 ## Project Timeline
 
 - **Jan 2021** — Intel completes the first phase of selling its NAND/SSD business and Dalian fab to SK Hynix (deal announced 2020)
+- **Aug 2026** — Seoul Economic Daily (via TrendForce) reports Solidigm has resumed investment in Dalian Fab 2 (building finished, work paused ~4 years since 2022): ~50,000 wafers/month on top of Fab 1's ~100,000, tools from as early as November, mass production targeted 1H 2027
 - **Sep 2026** — Entity formally renamed to reflect full SK Hynix ownership, ending Intel's fab presence in China
+- **Oct 2026** — Reuters reports SK hynix plans to install equipment in the unused Mod B section of Dalian subject to US approval, while saying it is not seeking to expand capacity; the 2027 US authorisation had not been issued
+- **Dec 2026** — Herald Business reports the 2026 annual US equipment approval for Dalian expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington
 
 ## Sources
 
@@ -65,6 +68,8 @@ A rare case in this tracker of a facility changing foreign owners entirely (Inte
 - [英特爾中國大連第 2 期 NAND Flash 工廠投產，將生產 96 層堆疊產品](https://finance.technews.tw/2018/09/25/intel-nand-flash/) (25 Sep 2018)
 - [SK hynix Will not Sell Chinese 3D NAND Flash Memory Factory Acquired by Intel](https://storagenewsletter.com/?p=265209) (25 Jul 2023)
 - [[News] SK hynix Reportedly Restarts Dalian Fab 2, Targets 1H27 Mass Production and 50% China NAND Capacity Boost](https://www.trendforce.com/news/2026/08/12/news-sk-hynix-reportedly-restarts-dalian-fab-2-targets-1h27-mass-production-and-50-china-nand-capacity-boost/) (12 Aug 2026)
+- [SK Hynix needs a Trump 2027 deal to expand its Dalian NAND fab (Asia Times, citing Reuters 15 Oct 2026)](https://asiatimes.com/2026/10/sk-hynix-needs-a-trump-2027-deal-to-expand-its-dalian-nand-fab/) (17 Oct 2026)
+- [헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)](https://mbiz.heraldcorp.com/article/10969666) (15 Dec 2026)
 
 ---
 

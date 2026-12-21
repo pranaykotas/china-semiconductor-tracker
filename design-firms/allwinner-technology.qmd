@@ -31,10 +31,10 @@ Application processors built on licensed Arm cores (octa-core A55, A73+A53 and A
 | **Founded** | 2007 |
 | **Location** | Zhuhai, Guangdong |
 | **Product Focus** | Smart application processor SoCs, high-performance analog (power management) and wireless connectivity chips for AIoT, automotive, industrial and tablet devices |
-| **Node Sophistication** | Mature nodes typical of consumer/IoT application processors |
+| **Node Sophistication** | 12nm products in volume production and a 6nm platform in development (investor-relations record, 10 December 2026); most of the range is on mature consumer/IoT nodes |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (3 sources) |
+| **Last Verified** | 21 Dec 2026 (4 sources) |
 
 ### Design Scores
 
@@ -55,6 +55,7 @@ Application processors built on licensed Arm cores (octa-core A55, A73+A53 and A
 - [全志科技2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF) (27 Mar 2026)
 - [全志科技2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-26/1225504258.PDF) (26 Aug 2026)
 - [全志科技2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-27/1225625341.PDF) (27 Oct 2026)
+- [全志科技获9家机构调研（投资者关系活动记录 via 同花顺）](https://news.10jqka.com.cn/20261210/c682760183.shtml) (10 Dec 2026)
 
 ---
 

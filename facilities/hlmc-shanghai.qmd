@@ -43,7 +43,7 @@ Consolidates China's #2 foundry group's 12-inch base at ~a sixth of national 12-
 | **Current Node** | 28nm HKC+ (mass production start; Fab 6 is the 28nm fab) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 4.4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -61,6 +61,7 @@ Consolidates China's #2 foundry group's 12-inch base at ~a sixth of national 12-
 - **Oct 2018** — Fab 6 (Huali 2, 28/22nm, Kangqiao) first wafers
 - **Aug 2025** — Hua Hong announces acquisition of controlling stake in Huali Micro (Fab 5), fulfilling IPO commitment
 - **Sep 2026** — Share transfer completed — Fab 5 becomes wholly within the listed Hua Hong company
+- **Dec 2026** — Hua Hong completes the ¥7.556 billion matching placement for the Huali acquisition (59.0 million A-shares at ¥128.06, 24 subscribers); ¥3.295 billion earmarked for technology upgrade of Huali Micro (Fab 5) and ¥562 million for its specialty-process R&D
 
 ## Sources
 
@@ -69,6 +70,8 @@ Consolidates China's #2 foundry group's 12-inch base at ~a sixth of national 12-
 - [发行股份购买华力微完成过户，华虹整合12英寸产能 (腾讯新闻)](https://news.qq.com/rain/a/20260911A0GGGQ00) (11 Sep 2026)
 - [华虹半导体有限公司发行股份购买资产并募集配套资金暨关联交易报告书（修订稿）](https://static.cninfo.com.cn/finalpage/2026-05-30/1225340255.PDF) (30 May 2026)
 - [華力微繼中芯國際後宣布 2020 年量產 14 奈米，良率將是發展關鍵](https://technews.tw/?p=447689) (22 Mar 2019)
+- [华虹宏力：发行股份购买资产并募集配套资金暨关联交易实施情况暨新增股份上市公告书](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688347&id=12742642) (04 Dec 2026)
+- [华虹宏力完成非公开发行5900.58万股人民币股份 募资净额约74.96亿元 (同花顺)](http://stock.10jqka.com.cn/20261204/c682572426.shtml) (04 Dec 2026)
 
 ---
 

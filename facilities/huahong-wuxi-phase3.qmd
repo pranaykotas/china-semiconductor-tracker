@@ -43,7 +43,7 @@ Alongside Nexchip Phase 4 and SMIC Lingang Phase 2, this is one of several concu
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.9/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -57,12 +57,14 @@ Alongside Nexchip Phase 4 and SMIC Lingang Phase 2, this is one of several concu
 
 - **Mar 2026** — Construction begins on a third Wuxi phase
 - **Sep 2026** — Hua Hong Semiconductor formally announces the Wuxi Phase 3 joint venture: US$6.95 billion total (US$4.17B equity, US$2.78B debt), group share about US$2.127 billion, 55,000 wafers/month
+- **Dec 2026** — Hua Hong's board secretary tells investors (SSE e-Interaction reply) that Fab 9B is still in equipment move-in and line commissioning; timing of transfer to fixed assets and production depends on commissioning progress and orders, with production expected in 2027
 
 ## Sources
 
 - [华虹宏力21亿美元增资无锡三期：月产5.5万片12英寸产线落地 (国际电子商情)](https://www.esmchina.com/news/14554.html) (01 Sep 2026)
 - [华虹宏力：有关合营投资协议及合营股东协议的须予披露交易 (HKEX announcement)](https://static.cninfo.com.cn/finalpage/2026-09-01/1225542762.PDF) (01 Sep 2026)
 - [华虹宏力：(1)建议变更人民币股份发行所得款项用途；(2)建议对外投资无锡市合营企业III；及(3)股东特别大会通告 (HKEX circular)](https://static.cninfo.com.cn/finalpage/2026-09-04/1225548867.PDF) (04 Sep 2026)
+- [华虹宏力：无锡三期项目(FAB 9B)预计于2027年实现投产 (财闻, reporting the company's investor-platform reply)](https://www.caiwennews.com/article/1735102.shtml) (04 Dec 2026)
 
 ---
 

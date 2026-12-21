@@ -43,7 +43,7 @@ Based in Gansu province — a notable geographic outlier among China's semicondu
 | **Current Node** | Not applicable (assembly & test) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -56,7 +56,9 @@ Based in Gansu province — a notable geographic outlier among China's semicondu
 ## Project Timeline
 
 - **Dec 2003** — Founded as Tianshui Huatian Technology Co., Ltd.
+- **Feb 2026** — Announces purchase of 100% of power-device firm 华羿微电子 for ¥2.996 billion in shares and cash from 27 holders including its parent 天水华天电子集团 (related-party deal), plus matching funds; adds power-device packaging and own-brand power devices
 - **Jul 2026** — Guides H1 2026 net profit to ¥750-850 million, up 231-275% year-on-year
+- **Dec 2026** — 100% of 华羿微电子 transferred and registered to Huatian; audited transition-period (1 Oct 2025 - 31 Oct 2026) net profit of the target ¥212.7 million accrues to Huatian
 
 ## Sources
 
@@ -66,6 +68,8 @@ Based in Gansu province — a notable geographic outlier among China's semicondu
 - [天风证券关于天水华天科技股份有限公司2024年度募集资金存放与使用情况的核查意见](https://static.cninfo.com.cn/finalpage/2025-04-01/1222975803.PDF) (01 Apr 2025)
 - [华天科技：4月10日接受机构调研，中粮资本参与](https://wap.stockstar.com/detail/RB2026041000028467) (10 Apr 2026)
 - [华天科技:上半年净利润同比增长259% 存储器封装等业务规模扩大 (同花顺/财闻)](https://stock.10jqka.com.cn/20260821/c679173788.shtml) (21 Aug 2026)
+- [华天科技：拟29.96亿元收购华羿微电100%股份 (财中社 via 东方财富)](https://finance.eastmoney.com/a/202602113647403140.html) (11 Feb 2026)
+- [华天科技：收购华羿微电子100%股份过户完成，过渡期净利2.13亿元 (证券市场周刊)](https://static.weeklyonstock.com/26/1217/AKX26121719331469198.html) (17 Dec 2026)
 
 ---
 

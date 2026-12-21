@@ -25,7 +25,7 @@ Analog/power-management, fingerprint-sensor, display-driver, CIS and power chips
 
 ## Why does it matter?
 
-Its IPO cleared the ChiNext listing committee in June 2026 as the board's first pre-profit wafer-fab listing under Standard 3, with CSRC registration approved 28 August 2026 — a template for funding loss-making specialty fabs with public markets. Prospectus coverage shows revenues of ¥1.044/1.681/2.582 billion (2023-2025) against net losses of ¥1.917/2.253/2.346 billion, with earliest guided profitability in 2029 — how capital-hungry the model is.
+Listed on ChiNext on 13 October 2026 (301660) as the board's first wafer fab and first pre-profit fab under Standard 3, raising about ¥6.16 billion before any over-allotment: a template for funding loss-making specialty fabs with public markets. Prospectus coverage shows revenues of ¥1.044/1.681/2.582 billion (2023-2025) against net losses of ¥1.917/2.253/2.346 billion, with earliest guided profitability in 2029 — how capital-hungry the model is.
 
 ## Key Facts
 
@@ -43,7 +43,7 @@ Its IPO cleared the ChiNext listing committee in June 2026 as the board's first 
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 3.9/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -60,12 +60,17 @@ Its IPO cleared the ChiNext listing committee in June 2026 as the board's first 
 - **Jan 2026** — Phase 4 (¥25.2 billion, 480,000 wafers/year mixed-signal, nodes roadmap to 65-22nm) formally started
 - **Jun 2026** — ChiNext IPO approved by listing committee — first pre-profit wafer fab on the board
 - **Aug 2026** — CSRC registration approval received for the IPO (planned raise ¥7.5 billion)
+- **Oct 2026** — Lists on the Shenzhen ChiNext board (301660) at ¥12.01 a share, the board's first wafer-fab listing; 512.6 million new shares (about ¥6.16 billion gross before any over-allotment). Shares close the first day up 223%
+- **Dec 2026** — Board approves a capital increase of up to ¥2.25 billion (¥1.55 billion from IPO proceeds) into the Phase 4 vehicle 广州粤芯四期 via its wholly owned subsidiary; with up to ¥4.9 billion from other shareholders (incl. the Guangdong IC fund and Guangzhou Industrial Investment), registered capital rises from ¥8.05 billion to up to ¥15.2 billion and CanSemi keeps control of at least 34.87%. Related-party deal; needs shareholder approval
 
 ## Sources
 
 - [总投资252亿元 粤芯半导体年产48万片晶圆生产线启动 (新华网)](http://www.news.cn/tech/20260123/1b1c540bf37b4e73b95e8a15dba491df/c.html) (23 Jan 2026)
 - [粤芯半导体取得IPO注册批文 (证券日报)](http://www.zqrb.cn/gscy/qiyexinxi/2026-08-28/A1787914927566.html) (28 Aug 2026)
 - [粤芯半导体IPO过会 (国际电子商情)](https://www.esmchina.com/news/14267.html) (16 Jun 2026)
+- [粤芯半导体首次公开发行股票并在创业板上市之上市公告书 (listing announcement; Eastmoney mirror of exchange filing)](https://pdf.dfcfw.com/pdf/H2_AN202610111830335784_1.pdf) (12 Oct 2026)
+- [广州“第一芯”上市 创业板迎来首家晶圆制造企业 (21世纪经济报道 via Eastmoney)](https://finance.eastmoney.com/a/202610143894575550.html) (14 Oct 2026)
+- [粤芯半导体：拟通过全资子公司向粤芯四期增资不超22.5亿元 (证券市场周刊)](https://static.weeklyonstock.com/26/1215/AKX26121523521963017.html) (15 Dec 2026)
 
 ---
 

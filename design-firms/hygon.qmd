@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-China's main scaled x86 CPU plus GPGPU design house and an anchor of 信创 server supply. FY2025 revenue was ¥143.77亿 (+56.9%) with net profit ¥25.45亿. H1 2026 revenue was ¥90.99亿 (+66.5%), though operating cash flow turned negative as the company built inventory and prepaid for supply. Q3 2026 revenue was ¥58.56亿 (+45.5%) and net profit ¥10.48亿 (+37.9%), taking January–September revenue to ¥149.55亿 (+57.6%) and net profit to ¥28.47亿 (+45.1%). Growth slowed in Q3 because HBM and advanced-node foundry capacity limit DCU output; receivables rose 49% and prepayments roughly doubled in the year to September. The 深算三号 BW1000 is the current DCU; the board secretary said on 29 September that 深算四号 development was 'progressing smoothly', with no launch announced by late November. The planned absorption of 中科曙光 (announced May 2025) was terminated on 9 December 2025.
+China's main scaled x86 CPU plus GPGPU design house and an anchor of 信创 server supply. FY2025 revenue was ¥143.77亿 (+56.9%) with net profit ¥25.45亿. H1 2026 revenue was ¥90.99亿 (+66.5%), though operating cash flow turned negative as the company built inventory and prepaid for supply. Q3 2026 revenue was ¥58.56亿 (+45.5%) and net profit ¥10.48亿 (+37.9%), taking January–September revenue to ¥149.55亿 (+57.6%) and net profit to ¥28.47亿 (+45.1%). Growth slowed in Q3 because HBM and advanced-node foundry capacity limit DCU output; receivables rose 49% and prepayments roughly doubled in the year to September. On 15 December 2026, at its HAIC 2026 conference in Beijing, Hygon launched the 深算四号 (DCU-4G): a multi-chiplet accelerator with 288GB of HBM3E at 7.2TB/s, native FP16/FP8 plus new MXFP4/NVFP4 support, no FP64, and a reported 3,000W TDP, alongside a C86-4G/H CPU and the HySwitch 2.0 interconnect switch (192 chips in one tier, about 18,000 in two, per press reports). Its voluntary disclosure of 14 December (2026-051) says the chip is at the customer-sampling and ecosystem-adaptation stage and has not yet produced scaled sales revenue; no market-launch date has been given. Chairman Li Jun said domestic process technology still lags the leaders by two or more generations. The planned absorption of 中科曙光 (announced May 2025) was terminated on 9 December 2025.
 :::
 
 ## What does this firm design?
@@ -30,11 +30,11 @@ Server, desktop and new edge-side (海光1000 series) x86 CPUs, DCU AI accelerat
 | **Category** | State-Backed Design House |
 | **Founded** | 2014 |
 | **Location** | Beijing, Beijing Municipality |
-| **Product Focus** | x86-licensed server/desktop CPUs (C86 3000/5000/7000) + DCU GPGPUs (8000 series, DeepSeek-compatible DTK stack) |
-| **Node Sophistication** | GF 14nm-class licensed lineage; 深算三号 DCU entering domestic first tier ('Hopper-class' claim not officially made — not verified) |
+| **Product Focus** | x86-licensed server/desktop CPUs (C86 3000/5000/7000; C86-4G/H announced December 2026) + DCU GPGPUs (8000 series, 深算三号 BW1000; 深算四号 DCU-4G sampling from December 2026), DeepSeek-compatible DTK stack |
+| **Node Sophistication** | GF 14nm-class licensed lineage; 深算四号 (DCU-4G, December 2026) is a multi-chiplet design in single-, dual- and quad-chiplet versions reported as made on a domestic process (node not disclosed); 'Hopper-class' claims are not officially made and not verified |
 | **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | 26 Nov 2026 (6 sources) |
+| **Last Verified** | 21 Dec 2026 (10 sources) |
 
 ### Design Scores
 
@@ -58,6 +58,10 @@ Server, desktop and new edge-side (海光1000 series) x86 CPUs, DCU AI accelerat
 - [海光信息：前三季度净利润同比增长45.12% (财联社)](https://m.cls.cn/detail/2508785) (19 Oct 2026)
 - [海光信息(688041)：收入延续高增 新一代CPU和DCU正式进入商业化落地阶段 (中信建投研报 via 格隆汇)](https://m.gelonghui.com/news/5346743) (06 Nov 2026)
 - [海光信息终止吸收合并中科曙光 (财新)](https://companies.caixin.com/2025-12-09/102391672.html) (09 Dec 2025)
+- [海光信息关于自愿披露公司发布新产品的公告 (2026-051, company announcement via 东方财富)](https://pdf.dfcfw.com/pdf/H2_AN202612141832701065_1.pdf) (14 Dec 2026)
+- [海光信息：“深算四号”处于客户送样及生态适配阶段 (中国证券报 via 东方财富)](https://wap.eastmoney.com/a/202612143954873490.html) (14 Dec 2026)
+- [海光发布深算四号 (新京报)](https://www.bjnews.com.cn/detail/1797333437129166.html) (15 Dec 2026)
+- [海光信息新款AI芯片已向客户送样，性能对标海外先进产品 (南方都市报 via 同花顺)](https://stock.10jqka.com.cn/20261216/c682928569.shtml) (16 Dec 2026)
 
 ---
 

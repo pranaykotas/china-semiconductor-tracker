@@ -64,6 +64,7 @@ Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-c
 - **Jan 2026** — Phase 4 construction starts in Hefei Xinzhan zone: ¥35.5 billion, ~55,000 wafers/month 12-inch line for 40/28nm CIS, OLED driver and logic; equipment move-in and first production targeted for Q4 2026, full capacity Q2 2028 (tracked separately as nexchip-phase4)
 - **Jul 2026** — H shares list on the Hong Kong Stock Exchange at HK$32.3, making Nexchip the third mainland foundry with an A+H listing after SMIC and Hua Hong
 - **Nov 2026** — Announces ¥9.1 billion capital increase into Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval
+- **Dec 2026** — Board approves a ¥150 million, 27.27% stake in a new ¥550 million joint venture, 合肥景芯集成电路有限公司, for 2.5D/3D heterogeneous integration (silicon interposers, silicon capacitors, hybrid bonding) for AI-compute and optical interconnect; co-investors include an employee platform, Chipone (集创北方), SmartSens (思特威) and Hefei state capital. Not consolidated; related-party deal pending shareholder approval
 
 ## Sources
 
@@ -74,6 +75,7 @@ Shows Taiwanese foundry know-how transferring into a mainland-listed, mainland-c
 - [总投资355亿！晶合集成四期晶圆厂来了 拟Q4投产 (财联社)](https://www.cls.cn/detail/2283293) (06 Feb 2026)
 - [晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)](https://www.cls.cn/detail/2526653) (05 Nov 2026)
 - [800亿港元，最牛'风投之城'合肥又迎'A+H'企业 (直通IPO via 36氪; H-share listing 10 July 2026, Frost & Sullivan ranking)](https://www.36kr.com/p/3889553955093252) (10 Jul 2026)
+- [晶合集成拟1.5亿元参设景芯集成 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-12-16/4680259.html) (16 Dec 2026)
 
 ---
 

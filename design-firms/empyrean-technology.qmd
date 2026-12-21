@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-ChiNext-listed (301269) Beijing EDA vendor and the largest listed Chinese EDA company by revenue (FY2025 ¥13.25亿, against ¥4.84亿 for Primarius). US export controls on Synopsys, Cadence and Siemens EDA tools give a domestic full-flow supplier more room, but its growth has been modest. FY2025 revenue was ¥13.25亿 (+8.4%) and net profit ¥0.61亿 (-44.3%). For January–September 2026, revenue was ¥9.60亿 (+19.3%) and net profit ¥0.27亿, after a first-half loss of ¥0.45亿. It is buying its way into the parts of the digital flow it lacks. On 30 September 2026 it agreed to pay ¥1.49亿 for 6.90% of place-and-route developer 芯行纪. On 30 October its board approved up to ¥2.2亿 for up to 51% of logic-optimisation EDA developer 奇捷科技 (Easy-Logic), which would raise its holding to about 73.9% and make Easy-Logic a subsidiary. Its FY2025 report calls it the only domestic supplier of a full 3DIC design-and-verification flow and records the launch of the Argus 3DIC physical-verification platform in 2025 (company claims). The registered address is moving within Chaoyang district, Beijing (board approval 12 October 2026).
+ChiNext-listed (301269) Beijing EDA vendor and the largest listed Chinese EDA company by revenue (FY2025 ¥13.25亿, against ¥4.84亿 for Primarius). US export controls on Synopsys, Cadence and Siemens EDA tools give a domestic full-flow supplier more room, but its growth has been modest. FY2025 revenue was ¥13.25亿 (+8.4%) and net profit ¥0.61亿 (-44.3%). For January–September 2026, revenue was ¥9.60亿 (+19.3%) and net profit ¥0.27亿, after a first-half loss of ¥0.45亿. It is buying its way into the parts of the digital flow it lacks. On 30 September 2026 it agreed to pay ¥1.49亿 for 6.90% of place-and-route developer 芯行纪. On 30 October its board approved up to ¥2.2亿 for up to 51% of logic-optimisation EDA developer 奇捷科技 (Easy-Logic), which would raise its holding to about 73.9% and make Easy-Logic a subsidiary. Its FY2025 report calls it the only domestic supplier of a full 3DIC design-and-verification flow and records the launch of the Argus 3DIC physical-verification platform in 2025 (company claims). The registered address is moving within Chaoyang district, Beijing (board approval 12 October 2026). The Big Fund (国家集成电路产业投资基金) completed a pre-announced sale of about 5.48 million shares (1.00%) between 2 November and 15 December 2026 at an average ¥94.03, cutting its stake from 6.97% to 5.97%; on 11 December the board agreed to extend by one year, at 1.50%, a ¥2.5亿 entrusted loan of central state-capital budget funds from controller China Electronics (中国电子), originally due 28 December 2026.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ EDA software for analog/mixed-signal, memory, flat-panel display, RF, digital an
 | **Node Sophistication** | Not applicable — an EDA software vendor |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (6 sources) |
+| **Last Verified** | 21 Dec 2026 (8 sources) |
 
 ### Design Scores
 
@@ -58,6 +58,8 @@ EDA software for analog/mixed-signal, memory, flat-panel display, RF, digital an
 - [华大九天关于对外投资暨参股芯行纪科技股份有限公司的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-08/1225597712.PDF) (08 Oct 2026)
 - [华大九天关于对外投资暨收购奇捷科技（深圳）有限公司控制权的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF) (02 Nov 2026)
 - [华大九天关于变更注册资本、注册地址及修订《公司章程》的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-13/1225602075.PDF) (13 Oct 2026)
+- [大基金减持华大九天收官：547.87万股、套现约5.15亿元，持股降至5.97% (每日经济新闻 via 同花顺)](https://news.10jqka.com.cn/20261215/c682916041.shtml) (15 Dec 2026)
+- [华大九天：实控人中国电子2.5亿元委托贷款展期一年 (weeklyonstock summary of company announcement)](https://static.weeklyonstock.com/26/1212/AKX26121216102632391.html) (12 Dec 2026)
 
 ---
 

@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A leading domestic challenger to ADI and TI in automotive and energy-infrastructure analog, where qualification and certification matter more than lithography. FY2025 revenue was ¥33.68亿 (+71.8%), with automotive electronics 35.2% and pan-energy 52.9% of sales; the 2025 purchase of magnetic-sensor maker 麦歌恩 (MagnTek) widened the sensor line. Growth accelerated in 2026: H1 revenue ¥25.40亿 (+66.7%) with net profit ¥6,759万 and pan-energy up to 58.0% of revenue, then Q3 revenue ¥16.86亿 (+100.3% year on year). For January–September revenue reached ¥42.26亿 (+78.7%) and attributable net profit ¥0.84亿, but profit excluding non-recurring items was still about -¥0.35亿, so the core business is near break-even rather than solidly profitable. Founders Wang Shengyang and Sheng Yun are ex-ADI engineers (annual report biographies).
+A leading domestic challenger to ADI and TI in automotive and energy-infrastructure analog, where qualification and certification matter more than lithography. FY2025 revenue was ¥33.68亿 (+71.8%), with automotive electronics 35.2% and pan-energy 52.9% of sales; the 2025 purchase of magnetic-sensor maker 麦歌恩 (MagnTek) widened the sensor line. Growth accelerated in 2026: H1 revenue ¥25.40亿 (+66.7%) with net profit ¥6,759万 and pan-energy up to 58.0% of revenue, then Q3 revenue ¥16.86亿 (+100.3% year on year). For January–September revenue reached ¥42.26亿 (+78.7%) and attributable net profit ¥0.84亿, but profit excluding non-recurring items was still about -¥0.35亿, so the core business is near break-even rather than solidly profitable. On 16 November 2026 it agreed to pay ¥4.87亿 in cash for 78.15% of 宁波隔空智能科技, a loss-making radar-sensing chip designer whose 77GHz millimetre-wave radar SoC is not yet in mass production; sellers include an Intel subsidiary (7.12%) and a Xiaomi-linked fund (6.13%), and there is no performance guarantee. The deal adds the radar chips its automotive line lacked. Founders Wang Shengyang and Sheng Yun are ex-ADI engineers (annual report biographies).
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Sensor signal conditioning and magnetic/pressure sensors, digital isolators and 
 | **Node Sophistication** | Specialty analog/BCD and isolation processes, nodes undisclosed; AEC-Q100 automotive parts and an ISO 26262 functional-safety flow; 3,900+ orderable part numbers at end-2025 (FY2025 annual report); third-generation capacitive isolation parts in packages 50–70% smaller launched 10 October 2026 |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (4 sources) |
+| **Last Verified** | 21 Dec 2026 (5 sources) |
 
 ### Design Scores
 
@@ -56,6 +56,7 @@ Sensor signal conditioning and magnetic/pressure sensors, digital isolators and 
 - [纳芯微上半年泛能源业务收入占比上升 多款AI服务器电源芯片实现批量供货 (证券日报 via 同花顺)](https://stock.10jqka.com.cn/20260904/c679601957.shtml) (04 Sep 2026)
 - [纳芯微(688052)：下游需求旺盛 三季度收入同环比持续高增 (长江证券研报 via 格隆汇)](https://m.gelonghui.com/news/5345572) (05 Nov 2026)
 - [纳芯微推出小型化封装的数字隔离器和隔离接口 (人民财讯/证券时报 via 同花顺)](https://news.10jqka.com.cn/20261010/c680546366.shtml) (10 Oct 2026)
+- [小米、英特尔退出！纳芯微4.87亿元接盘隔空智能，标的公司芯片尚未量产 (时代周报 via 同花顺)](https://news.10jqka.com.cn/20261117/c681923620.shtml) (17 Nov 2026)
 
 ---
 

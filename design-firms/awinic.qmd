@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price. FY2025 revenue was ¥28.54亿 (-2.7%), but attributable net profit rose 24.4% as gross margin improved about 5 points on mix. 2026 has been harder: H1 profit fell sharply as memory-driven smartphone cost inflation hit customers, and for January–September revenue was ¥21.17亿 with attributable net profit ¥1.07亿 (Q3: revenue ¥7.66亿, net profit ¥1,243万). The ¥19.01亿 convertible bond issued on 22 January 2026 funds the move into automotive and industrial parts; in August the board declined to reset the conversion price after the downward-revision clause triggered. On 9 November 2026 the company announced it is planning to buy a controlling stake in power-management IC maker 钰泰半导体 through new shares plus cash, with matching fund-raising, and suspended its shares and bonds from 10 November; no restructuring plan had been seen as of 26 November.
+A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price. FY2025 revenue was ¥28.54亿 (-2.7%), but attributable net profit rose 24.4% as gross margin improved about 5 points on mix. 2026 has been harder: H1 profit fell sharply as memory-driven smartphone cost inflation hit customers, and for January–September revenue was ¥21.17亿 with attributable net profit ¥1.07亿 (Q3: revenue ¥7.66亿, net profit ¥1,243万). The ¥19.01亿 convertible bond issued on 22 January 2026 funds the move into automotive and industrial parts; in August the board declined to reset the conversion price after the downward-revision clause triggered. On 23 November 2026 the board approved a restructuring plan (预案) to buy 100% of power-management IC maker 钰泰半导体 from 34 holders, SGMicro among them, for new shares (issue price ¥43.69) plus cash, with matching fund-raising from up to 35 investors; audit and valuation are unfinished, so the price is not set, and 2026–28 performance commitments are still to be agreed. Trading resumed on 24 November. The deal would fill Awinic's gap in power management; 钰泰 has more than 700 parts on sale.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Audio amplifiers, haptic drivers, power management, signal-chain and RF front-en
 | **Node Sophistication** | Mature BCD/analog nodes; no advanced-node dependency |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (3 sources) |
+| **Last Verified** | 21 Dec 2026 (5 sources) |
 
 ### Design Scores
 
@@ -55,6 +55,8 @@ Audio amplifiers, haptic drivers, power management, signal-chain and RF front-en
 - [艾为电子2025年年度报告 (巨潮资讯)](https://static.cninfo.com.cn/finalpage/2026-04-10/1225090195.PDF) (10 Apr 2026)
 - [艾为电子前三季度实现营业收入21.17亿元 归母净利润1.07亿元 (中国证券报 via 同花顺)](https://stock.10jqka.com.cn/20261027/c681156154.shtml) (27 Oct 2026)
 - [明日停牌！688798公告：拟重大资产重组 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-11-09/4643060.html) (09 Nov 2026)
+- [艾为电子披露发行股份及支付现金购买钰泰半导体100%股权预案，11月24日复牌 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-11-23/4656377.html) (23 Nov 2026)
+- [圣邦股份关于签署附条件生效的《发行股份及支付现金购买资产协议》的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-23/1225684628.PDF) (23 Nov 2026)
 
 ---
 

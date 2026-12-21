@@ -43,7 +43,7 @@ As of August 2026 SK Hynix is reportedly weighing options incl. selling a stake 
 | **Current Node** | Not applicable (assembly & test) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -60,6 +60,7 @@ As of August 2026 SK Hynix is reportedly weighing options incl. selling a stake 
 - **Sep 2014** — Mass production begins (~$250-300M phase 1)
 - **Sep 2019** — Phase-2 completed; cumulative investment ~$1.2B
 - **Aug 2026** — Stake-sale options reported (~$3B valuation); no decision confirmed
+- **Dec 2026** — SK hynix says in a regulatory filing (reply to a Korea Exchange inquiry) it is not planning to sell a stake in the Chongqing facility; Bloomberg reports bids fell short of expectations
 
 ## Sources
 
@@ -67,6 +68,7 @@ As of August 2026 SK Hynix is reportedly weighing options incl. selling a stake 
 - [SK hynix Considers Selling Stake in Chongqing Plant in China, Among Other Options (EDAILY)](https://en.edaily.co.kr/news/eda202608095040) (09 Aug 2026)
 - [SK 海力士重慶封測廠投產、估明年銷售上看 6 億美元](https://technews.tw/2014/09/29/sk-hynix-chongqinggo-into-operation/) (29 Sep 2014)
 - [SK海力士重庆二期设备搬入，主攻封装，预计9月投产](https://chinaflashmarket.com/a/167031) (15 Jul 2019)
+- [SK Hynix says it is not planning to sell stake in China plant (Bloomberg via The Edge Malaysia)](https://theedgemalaysia.com/node/829015) (09 Dec 2026)
 
 ---
 

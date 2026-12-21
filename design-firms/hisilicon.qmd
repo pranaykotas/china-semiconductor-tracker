@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Huawei's chip design arm and the centre of China's most watched export-control test case. HiSilicon Technologies was added to the US Entity List with its parent and 67 other Huawei affiliates effective 16 May 2019; TechInsights later found the Kirin 9000S in the August 2023 Mate 60 Pro was made by SMIC on a 7nm-class (N+2) process. Its parent, Huawei, is also on the DoD 1260H list; HiSilicon is not named separately there. On 25 May 2026, at the IEEE ISCAS conference in Shanghai, Huawei semiconductor business president He Tingbo set out the 'τ law' (韬定律), which favours 'time scaling' over geometric scaling. Huawei says it has designed and mass-produced 381 chips on this approach over six years and expects high-end chips to match 1.4nm-class transistor density by 2031 (Xinhua). The Mate 90 series launched on 1 October 2026: the base model uses the Kirin 9030, the Pro the Kirin 9035, and the Pro Max the Kirin 9050 Pro. Science and Technology Daily (13 October 2026) called the Kirin 9050 series the first product use of logic folding. At Huawei Connect on 17 September 2026, Huawei unveiled the Atlas 960E SuperPoD (up to 4,096 NPUs, 8 EFLOPS FP8, near-packaged optics) and brought its Ascend roadmap forward: 960DT in Q1 2027, 960PR in Q3 2027, 970 in 2028 and 980 in 2029. HiSilicon does not publish separate financial results.
+Huawei's chip design arm and the centre of China's most watched export-control test case. HiSilicon Technologies was added to the US Entity List with its parent and 67 other Huawei affiliates effective 16 May 2019; TechInsights later found the Kirin 9000S in the August 2023 Mate 60 Pro was made by SMIC on a 7nm-class (N+2) process. Its parent, Huawei, is also on the DoD 1260H list; HiSilicon is not named separately there. On 25 May 2026, at the IEEE ISCAS conference in Shanghai, Huawei semiconductor business president He Tingbo set out the 'τ law' (韬定律), which favours 'time scaling' over geometric scaling. Huawei says it has designed and mass-produced 381 chips on this approach over six years and expects high-end chips to match 1.4nm-class transistor density by 2031 (Xinhua). The Mate 90 series launched on 1 October 2026: the base model uses the Kirin 9030, the Pro the Kirin 9035, and the Pro Max the Kirin 9050 Pro. Science and Technology Daily (13 October 2026) called the Kirin 9050 series the first product use of logic folding. At Huawei Connect on 17 September 2026, Huawei unveiled the Atlas 960E SuperPoD (up to 4,096 NPUs, 8 EFLOPS FP8, near-packaged optics) and brought its Ascend roadmap forward: 960DT in Q1 2027, 960PR in Q3 2027, 970 in 2028 and 980 in 2029. At Huawei's supplier conference on 12 December 2026, rotating chairman Xu Zhijun said 2026 Ascend shipments had passed one million, ahead of early-year expectations, and that supply (materials, advanced process and equipment) is the main constraint; Huawei did not say which products or what counting basis the figure covers (Yicai, from Huawei's 心声社区 post). HiSilicon does not publish separate financial results.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), A
 | **Node Sophistication** | 7nm-class: TechInsights identified the Kirin 9000S (Mate 60 Pro, August 2023) as made on SMIC's 7nm N+2 process without EUV. The Kirin 9050 series (October 2026) is Huawei's first product use of 'logic folding' (two-layer vertically stacked logic), with a reported density of 238 MTr/mm²; no smaller lithography node is claimed |
 | **Listing Stage** | Unlisted |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | 26 Nov 2026 (7 sources) |
+| **Last Verified** | 21 Dec 2026 (8 sources) |
 
 ### Design Scores
 
@@ -59,6 +59,7 @@ Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), A
 - [麒麟9050系列首次实现逻辑折叠技术落地 (科技日报)](https://www.stdaily.com/web/gdxw/2026-10/13/content_595385.html) (13 Oct 2026)
 - [Huawei unveils Mate 90 series with flagship Tau chips adopting logic folding (Global Times)](https://www.globaltimes.cn/page/202610/1371635.shtml) (01 Oct 2026)
 - [HUAWEI CONNECT 2026 keynote: Atlas 960E SuperPoD and Ascend roadmap (Huawei official)](https://www.huawei.com/en/news/2026/9/hc-wang-keynote) (17 Sep 2026)
+- [华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长 (第一财经)](https://www.yicai.com/news/103479632.html) (12 Dec 2026)
 
 ---
 

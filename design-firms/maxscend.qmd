@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-ChiNext-listed (300782) RF front-end designer making China's boldest bet on in-house filter and RF process capacity, a field dominated by Murata, Broadcom, Qorvo and Skyworks. The cost shows in the accounts. FY2025 revenue fell 17.0% to ¥37.26亿, with its first annual net loss (¥2.93亿). For January–September 2026, revenue was ¥26.86亿 (-3.0%) and the net loss ¥7.68亿; Q3 revenue fell 17.7%, and a ¥2.41亿 asset-impairment charge, mostly inventory write-downs, hit the nine-month result. The manufacturing side is maturing. By mid-2026 the 6-inch filter line had 15,000 wafers/month of capacity and the 12-inch line 9,000 wafers/month, and cumulative investment in the 芯卓 project reached ¥94.21亿. Its L-PAMiD module, which it calls the industry's first with a fully domestic supply chain, moved from small batches into large-scale delivery during 2025. L-PAMiD shipment growth is the company-level condition of its 2026 restricted-stock plan, with graded 2026 targets of 216.5–374.8% growth over 2025. Murata has sued it for patent infringement in Seoul, Shanghai and Munich; the plaintiff withdrew three of the Chinese cases, and the rest are pending.
+ChiNext-listed (300782) RF front-end designer making China's boldest bet on in-house filter and RF process capacity, a field dominated by Murata, Broadcom, Qorvo and Skyworks. The cost shows in the accounts. FY2025 revenue fell 17.0% to ¥37.26亿, with its first annual net loss (¥2.93亿). For January–September 2026, revenue was ¥26.86亿 (-3.0%) and the net loss ¥7.68亿; Q3 revenue fell 17.7%, and a ¥2.41亿 asset-impairment charge, mostly inventory write-downs, hit the nine-month result. The manufacturing side is maturing. By mid-2026 the 6-inch filter line had 15,000 wafers/month of capacity and the 12-inch line 9,000 wafers/month, and cumulative investment in the 芯卓 project reached ¥94.21亿. Its L-PAMiD module, which it calls the industry's first with a fully domestic supply chain, moved from small batches into large-scale delivery during 2025. L-PAMiD shipment growth is the company-level condition of its 2026 restricted-stock plan, with graded 2026 targets of 216.5–374.8% growth over 2025. Murata has sued it for patent infringement in Seoul, Shanghai and Munich. Murata withdrew three of the Chinese cases. In Munich, the Regional Court I ruled at first instance (disclosed 31 October 2026) on two patents that Maxscend must stop offering the accused products in Germany, disclose information and pay damages (amount not set) and costs; the ruling is not final and Maxscend says it will appeal to the Munich Higher Regional Court, adding that the accused SAW part went to one customer model it no longer supplies. The Seoul case is pending.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ RF switches, LNAs, SAW/MAX-SAW filters and front-end modules (DiFEM, L-DiFEM, L-
 | **Node Sophistication** | 12-inch silicon RF platform (switches and LNAs on its second-generation platform in volume); 6-inch SAW/MAX-SAW filter process; L-PAMiD transmit module that the company calls the industry's first with a fully domestic supply chain |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (5 sources) |
+| **Last Verified** | 21 Dec 2026 (6 sources) |
 
 ### Design Scores
 
@@ -57,6 +57,7 @@ RF switches, LNAs, SAW/MAX-SAW filters and front-end modules (DiFEM, L-DiFEM, L-
 - [卓胜微2025年年度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-28/1225220151.PDF) (28 Apr 2026)
 - [卓胜微2026年限制性股票激励计划实施考核管理办法 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-04-30/1225267497.PDF) (30 Apr 2026)
 - [卓胜微半年报亏损3.71亿元 (央广网)](https://finance.cnr.cn/ycbd/20260826/t20260826_527792588.shtml) (26 Aug 2026)
+- [卓胜微：德国专利诉讼为一审判决 公司将依法提起上诉 (中国证券报 via 东方财富)](https://finance.eastmoney.com/a/202610313917616470.html) (31 Oct 2026)
 
 ---
 

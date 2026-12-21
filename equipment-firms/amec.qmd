@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive. AMEC is not on the US Commerce Entity List. It was placed on the Pentagon's 1260H list of 'Chinese military companies' in January 2024, sued, and was removed by a Federal Register notice dated 13 December 2024; it does not appear on the June 2026 1260H list. FY2025 revenue was ¥12.38 billion (+36.6%), of which etch tools ¥9.83 billion, with net profit of ¥2.11 billion (+30.7%). In the first nine months of 2026 revenue reached ¥10.33 billion (+28.1%) and net profit ¥4.13 billion (+241%); much of the profit jump came from fair-value and disposal gains on equity holdings, including the sale of part of its Piotech stake, while recurring net profit rose 83% to ¥1.62 billion.
+Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive. AMEC is not on the US Commerce Entity List. It was placed on the Pentagon's 1260H list of 'Chinese military companies' in January 2024, sued, and was removed by a Federal Register notice dated 13 December 2024; it does not appear on the June 2026 1260H list. FY2025 revenue was ¥12.38 billion (+36.6%), of which etch tools ¥9.83 billion, with net profit of ¥2.11 billion (+30.7%). In the first nine months of 2026 revenue reached ¥10.33 billion (+28.1%) and net profit ¥4.13 billion (+241%); much of the profit jump came from fair-value and disposal gains on equity holdings, including the sale of part of its Piotech stake, while recurring net profit rose 83% to ¥1.62 billion. Orders are running ahead of shipments: the company told investors in November 2026 that 2026 new orders were a record in both size and growth and that it expects strong order growth again in 2027; Nomura put nine-month new orders up more than 50%. It says tight parts supply (notably mass-flow controllers) is an industry-wide constraint and it is speeding up domestic parts adoption (界面新闻, 1 December 2026).
 :::
 
 ## What does this firm supply?
@@ -34,7 +34,7 @@ Plasma etch systems (CCP and ICP, under the Primo and Nanova brands), thin-film 
 | **HQ** | Shanghai |
 | **Capacity** | Not yet recorded |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 |
+| **Last Verified** | 21 Dec 2026 |
 
 ## Capability Trajectory
 
@@ -61,6 +61,8 @@ Plasma etch systems (CCP and ICP, under the Primo and Nanova brands), thin-film 
 - [Notice of Removal of Designated Chinese Military Companies (FR Doc 2024-30018), Department of Defense (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-30018.htm) (18 Dec 2024)
 - [Notice of Availability of Designation of Chinese Military Companies (FR Doc 2026-11571) (Federal Register)](https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies) (10 Jun 2026)
 - [中微公司：公司 12 英寸高端刻蚀设备已应用于 5nm 芯片生产线 (IT之家)](https://www.ithome.com/0/544/414.htm) (06 Apr 2021)
+- [688012,芯片龙头,订单创新高,拟大手笔回购利好 (同花顺, citing AMEC investor-relations record)](https://stock.10jqka.com.cn/20261108/c681580543.shtml) (08 Nov 2026)
+- [【独家】缺货、投产，中国半导体设备千亿订单等待国产核心零部件 (界面新闻)](https://m.jiemian.com/article/15387555.html) (01 Dec 2026)
 
 ---
 

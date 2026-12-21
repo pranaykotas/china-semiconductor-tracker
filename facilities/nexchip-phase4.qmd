@@ -43,7 +43,7 @@ Full capacity is targeted for end of 2028, a multi-year construction horizon typ
 | **Current Node** | Not yet researched |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.9/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -56,10 +56,14 @@ Full capacity is targeted for end of 2028, a multi-year construction horizon typ
 ## Project Timeline
 
 - **Jan 2026** — Phase 4 launched: ¥35.5 billion investment in a new 55,000 wafer/month 12-inch line
+- **Nov 2026** — Nexchip announces a ¥9.1 billion capital increase into the Phase 4 vehicle 晶奕集成 (Nexchip ¥5.1bn, Hefei Construction Investment ¥3bn, Huaqin-backed Hefei Qinhe ¥1bn); Nexchip's stake falls to 63.96%; subject to shareholder approval
+- **Dec 2026** — At its Q3 results briefing Nexchip says tool lead times have lengthened industry-wide but its own deliveries are 'overall controllable'; its November disclosure described Phase 4 as still in cleanroom fit-out
 
 ## Sources
 
 - [半导体扩产：晶合355亿四期项目开建、华虹官宣82亿收购 (国际电子商情)](https://www.esmchina.com/marketnews/56518.html) (28 Sep 2026)
+- [晶合集成四期增资91亿 合肥国资与华勤技术押注 (科创板日报/财联社)](https://www.cls.cn/detail/2526653) (05 Nov 2026)
+- [晶合集成迈入新一轮扩产周期 前三季度经营净现金流超过去年全年 (新浪财经上市公司研究院 via 凤凰网; cites 2 Dec 2026 results briefing)](https://finance.ifeng.com/c/8yumUP3Q0l6) (16 Dec 2026)
 
 ---
 

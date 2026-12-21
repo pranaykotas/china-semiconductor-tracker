@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The clearest case in this tracker of a design house built for instruction-set independence: it commercialises the Godson CPU line using its own LoongArch ISA rather than licensing Arm or x86. The company was incorporated in Beijing on 5 March 2008 as 北京龙芯中科技术服务中心有限公司, renamed 龙芯中科技术有限公司 in 2011, and converted to a joint-stock company in November 2020. It listed on the STAR Market (688047) after CSRC registration in March 2022. BIS added it to the Entity List effective 2 March 2023. It remains loss-making: FY2025 revenue was ¥635.3 million (+26.0%) with a net loss of ¥455.1 million. H1 2026 revenue was ¥271.9 million (+11.6%), the net loss was ¥223.9 million, and gross margin was 52.1% (+9.6 points). In Q3 2026 revenue was ¥122.5 million (+14.3%) and the net loss ¥188.6 million, taking January to September revenue to ¥394.4 million (+12.5%) and the net loss to ¥412.5 million. On 16 October 2026 it cut a planned private placement from ¥2.3 billion to at most ¥1.621 billion, for 'Xnm'-process informatisation chips, CPU and GPGPU R&D. The SSE found the application compliant on 11 November 2026 and it now awaits CSRC registration.
+The clearest case in this tracker of a design house built for instruction-set independence: it commercialises the Godson CPU line using its own LoongArch ISA rather than licensing Arm or x86. The company was incorporated in Beijing on 5 March 2008 as 北京龙芯中科技术服务中心有限公司, renamed 龙芯中科技术有限公司 in 2011, and converted to a joint-stock company in November 2020. It listed on the STAR Market (688047) after CSRC registration in March 2022. BIS added it to the Entity List effective 2 March 2023. It remains loss-making: FY2025 revenue was ¥635.3 million (+26.0%) with a net loss of ¥455.1 million. H1 2026 revenue was ¥271.9 million (+11.6%), the net loss was ¥223.9 million, and gross margin was 52.1% (+9.6 points). In Q3 2026 revenue was ¥122.5 million (+14.3%) and the net loss ¥188.6 million, taking January to September revenue to ¥394.4 million (+12.5%) and the net loss to ¥412.5 million. On 16 October 2026 it cut a planned private placement from ¥2.3 billion to at most ¥1.621 billion, for 'Xnm'-process informatisation chips, CPU and GPGPU R&D. The SSE found the application compliant on 11 November 2026, and on 8 December 2026 the company announced CSRC consent to registration, valid for 12 months; the shares had not yet been issued as of 21 December.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ General-purpose CPUs on its own LoongArch ISA and LA664 cores for government, st
 | **Node Sophistication** | Not confirmed at leading-edge nodes; primarily mature-node CPU production |
 | **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | 26 Nov 2026 (6 sources) |
+| **Last Verified** | 21 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -58,6 +58,7 @@ General-purpose CPUs on its own LoongArch ISA and LA664 cores for government, st
 - [龙芯中科2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-30/1225640966.PDF) (30 Oct 2026)
 - [龙芯中科关于2026年度向特定对象发行A股股票申请收到上海证券交易所审核意见通知的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-11-13/1225668776.PDF) (13 Nov 2026)
 - [Additions and Revisions of Entities to the Entity List, 88 FR 13673 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2023-03-06/html/2023-04558.htm) (06 Mar 2023)
+- [龙芯中科：向特定对象发行A股股票获证监会同意注册批复 (财闻)](https://www.caiwennews.com/article/1739605.shtml) (08 Dec 2026)
 
 ---
 

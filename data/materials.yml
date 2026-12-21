@@ -39,31 +39,37 @@ materials_firms:
         city: "Beijing (Pinggu District, Mafang)"
         what: "High-precision electronic components (not semiconductor equipment)"
     narrative:
-      significance: "China's largest listed semiconductor equipment maker by revenue, formed from the restructuring of Beijing Sevenstar Electronics (incorporated 2001) and North Microelectronics, and renamed NAURA in February 2017. Naura Technology Group and eight of its regional Naura subsidiaries were added to the US Entity List in the rule effective 2 December 2024. FY2025 revenue was ¥39.35 billion (+30.85%) with IC-equipment revenue up more than 50%, but net profit fell 1.77% to ¥5.52 billion as R&D expense rose 47%. Growth slowed in 2026: H1 revenue ¥20.16 billion (+24.9%, net profit ¥3.37 billion, +5.05%), and nine-month revenue ¥31.47 billion (+15.26%) with Q3 revenue up only 1.31% year-on-year (net profit ¥5.39 billion, +5.10%)."
+      significance: "China's largest listed semiconductor equipment maker by revenue, formed from the restructuring of Beijing Sevenstar Electronics (incorporated 2001) and North Microelectronics, and renamed NAURA in February 2017. Naura Technology Group and eight of its regional Naura subsidiaries were added to the US Entity List in the rule effective 2 December 2024. FY2025 revenue was ¥39.35 billion (+30.85%) with IC-equipment revenue up more than 50%, but net profit fell 1.77% to ¥5.52 billion as R&D expense rose 47%. Growth slowed in 2026: H1 revenue ¥20.16 billion (+24.9%, net profit ¥3.37 billion, +5.05%), and nine-month revenue ¥31.47 billion (+15.26%) with Q3 revenue up only 1.31% year-on-year (net profit ¥5.39 billion, +5.10%). The slowdown reflects a parts bottleneck, not weak demand: its Q3 report said shortages of certain materials were putting near-term deliveries under pressure. Nomura (cited by 界面新闻) put its new orders for the first nine months of 2026 up more than 60%, and 界面新闻 reported on 1 December 2026, citing an unnamed industry source, an order book of about ¥85 billion held up by shortages of mass-flow controllers (Japan's HORIBA has some lead times near 100 weeks), Daido specialty steel and sensors. The company has not disclosed an order-book figure; it says it is bringing in domestic suppliers."
       what_it_supplies: 'A broad front-end tool platform: ICP and CCP etch, PVD, CVD and ALD deposition, vertical furnaces and other thermal processing, epitaxy, wet cleaning, and since 2025 ion implanters, electroplating (ECP) and bonding tools. The 2025 acquisition of Kingsemi (芯源微) added coater/developer (track) tools. It also makes vacuum equipment for PV and lithium-battery production and precision electronic components.'
     sources:
-      - url: https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF
-        title: 北方华创科技集团股份有限公司 2025年年度报告 (巨潮资讯)
-        date: '2026-04-18'
-      - url: https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF
-        title: 北方华创 2026年半年度报告 (巨潮资讯)
-        date: '2026-08-26'
-      - url: https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF
-        title: 北方华创 2026年三季度报告 (巨潮资讯)
-        date: '2026-10-30'
-      - url: https://disc.static.szse.cn/disc/disk02/finalpage/2019-07-06/6d7b8829-3f4e-4f2a-8587-fc07f620ec19.PDF
-        title: 北方华创 非公开发行A股股票募集资金使用的可行性分析报告（修订稿） (深交所)
-        date: '2019-07-06'
-      - url: https://disc.static.szse.cn/disc/disk02/finalpage/2021-04-22/9da9c849-2973-46e8-a2a1-74e021fd40cd.PDF
-        title: 北方华创 非公开发行股票募集资金使用可行性分析报告 (深交所)
-        date: '2021-04-22'
-      - url: https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm
-        title: Additions and Modifications to the Entity List, 89 FR 96790 (FR Doc 2024-28267), effective 2 December 2024 (Federal Register)
-        date: '2024-12-05'
-      - url: https://www.ithome.com/0/625/385.htm
-        title: 不止晶圆代工，中芯国际捧出 10 个 IPO (IT之家, reprinting 芯东西)
-        date: '2022-06-20'
-    last_verified: '2026-11-26'
+      - url: "https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF"
+        title: "北方华创科技集团股份有限公司 2025年年度报告 (巨潮资讯)"
+        date: "2026-04-18"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF"
+        title: "北方华创 2026年半年度报告 (巨潮资讯)"
+        date: "2026-08-26"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF"
+        title: "北方华创 2026年三季度报告 (巨潮资讯)"
+        date: "2026-10-30"
+      - url: "https://disc.static.szse.cn/disc/disk02/finalpage/2019-07-06/6d7b8829-3f4e-4f2a-8587-fc07f620ec19.PDF"
+        title: "北方华创 非公开发行A股股票募集资金使用的可行性分析报告（修订稿） (深交所)"
+        date: "2019-07-06"
+      - url: "https://disc.static.szse.cn/disc/disk02/finalpage/2021-04-22/9da9c849-2973-46e8-a2a1-74e021fd40cd.PDF"
+        title: "北方华创 非公开发行股票募集资金使用可行性分析报告 (深交所)"
+        date: "2021-04-22"
+      - url: "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm"
+        title: "Additions and Modifications to the Entity List, 89 FR 96790 (FR Doc 2024-28267), effective 2 December 2024 (Federal Register)"
+        date: "2024-12-05"
+      - url: "https://www.ithome.com/0/625/385.htm"
+        title: "不止晶圆代工，中芯国际捧出 10 个 IPO (IT之家, reprinting 芯东西)"
+        date: "2022-06-20"
+      - url: "https://m.jiemian.com/article/15387555.html"
+        title: "【独家】缺货、投产，中国半导体设备千亿订单等待国产核心零部件 (界面新闻)"
+        date: "2026-12-01"
+      - url: "https://www.trendforce.com/news/2026/12/04/news-chinese-chip-tool-makers-order-visibility-reportedly-tops-80-weeks-but-parts-shortages-stall-deliveries/"
+        title: "Chinese Chip Tool Makers' Order Visibility Reportedly Tops 80 Weeks, but Parts Shortages Stall Deliveries (TrendForce)"
+        date: "2026-12-04"
+    last_verified: "2026-12-21"
 
   - id: amec
     name_en: "AMEC (Advanced Micro-Fabrication Equipment)"
@@ -104,28 +110,34 @@ materials_firms:
         city: "Guangzhou"
         what: "R&D and production (details not disclosed)"
     narrative:
-      significance: "Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive. AMEC is not on the US Commerce Entity List. It was placed on the Pentagon's 1260H list of 'Chinese military companies' in January 2024, sued, and was removed by a Federal Register notice dated 13 December 2024; it does not appear on the June 2026 1260H list. FY2025 revenue was ¥12.38 billion (+36.6%), of which etch tools ¥9.83 billion, with net profit of ¥2.11 billion (+30.7%). In the first nine months of 2026 revenue reached ¥10.33 billion (+28.1%) and net profit ¥4.13 billion (+241%); much of the profit jump came from fair-value and disposal gains on equity holdings, including the sale of part of its Piotech stake, while recurring net profit rose 83% to ¥1.62 billion."
+      significance: "Founded in Shanghai on 31 May 2004 by Gerald Yin (尹志尧), a former Applied Materials and Lam Research executive. AMEC is not on the US Commerce Entity List. It was placed on the Pentagon's 1260H list of 'Chinese military companies' in January 2024, sued, and was removed by a Federal Register notice dated 13 December 2024; it does not appear on the June 2026 1260H list. FY2025 revenue was ¥12.38 billion (+36.6%), of which etch tools ¥9.83 billion, with net profit of ¥2.11 billion (+30.7%). In the first nine months of 2026 revenue reached ¥10.33 billion (+28.1%) and net profit ¥4.13 billion (+241%); much of the profit jump came from fair-value and disposal gains on equity holdings, including the sale of part of its Piotech stake, while recurring net profit rose 83% to ¥1.62 billion. Orders are running ahead of shipments: the company told investors in November 2026 that 2026 new orders were a record in both size and growth and that it expects strong order growth again in 2027; Nomura put nine-month new orders up more than 50%. It says tight parts supply (notably mass-flow controllers) is an industry-wide constraint and it is speeding up domestic parts adoption (界面新闻, 1 December 2026)."
       what_it_supplies: "Plasma etch systems (CCP and ICP, under the Primo and Nanova brands), thin-film deposition tools (LPCVD, ALD, Si/SiGe epitaxy), MOCVD tools for GaN LED and power-device epitaxy (the largest MOCVD supplier for GaN-based LEDs since 2017, per the company), and early CMP and optical/e-beam metrology products. The company says it has developed 54 tool types."
     sources:
-      - url: https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF
-        title: 中微半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)
-        date: '2026-03-31'
-      - url: https://static.cninfo.com.cn/finalpage/2026-08-20/1225482884.PDF
-        title: 中微公司 2026年半年度报告 (巨潮资讯)
-        date: '2026-08-20'
-      - url: https://static.cninfo.com.cn/finalpage/2026-10-31/1225646685.PDF
-        title: 中微公司 2026年第三季度报告 (巨潮资讯)
-        date: '2026-10-31'
-      - url: https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-30018.htm
-        title: Notice of Removal of Designated Chinese Military Companies (FR Doc 2024-30018), Department of Defense (Federal Register)
-        date: '2024-12-18'
-      - url: https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies
-        title: Notice of Availability of Designation of Chinese Military Companies (FR Doc 2026-11571) (Federal Register)
-        date: '2026-06-10'
-      - url: https://www.ithome.com/0/544/414.htm
-        title: 中微公司：公司 12 英寸高端刻蚀设备已应用于 5nm 芯片生产线 (IT之家)
-        date: '2021-04-06'
-    last_verified: '2026-11-26'
+      - url: "https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF"
+        title: "中微半导体设备（上海）股份有限公司 2025年年度报告 (巨潮资讯)"
+        date: "2026-03-31"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482884.PDF"
+        title: "中微公司 2026年半年度报告 (巨潮资讯)"
+        date: "2026-08-20"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646685.PDF"
+        title: "中微公司 2026年第三季度报告 (巨潮资讯)"
+        date: "2026-10-31"
+      - url: "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-30018.htm"
+        title: "Notice of Removal of Designated Chinese Military Companies (FR Doc 2024-30018), Department of Defense (Federal Register)"
+        date: "2024-12-18"
+      - url: "https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies"
+        title: "Notice of Availability of Designation of Chinese Military Companies (FR Doc 2026-11571) (Federal Register)"
+        date: "2026-06-10"
+      - url: "https://www.ithome.com/0/544/414.htm"
+        title: "中微公司：公司 12 英寸高端刻蚀设备已应用于 5nm 芯片生产线 (IT之家)"
+        date: "2021-04-06"
+      - url: "https://stock.10jqka.com.cn/20261108/c681580543.shtml"
+        title: "688012,芯片龙头,订单创新高,拟大手笔回购利好 (同花顺, citing AMEC investor-relations record)"
+        date: "2026-11-08"
+      - url: "https://m.jiemian.com/article/15387555.html"
+        title: "【独家】缺货、投产，中国半导体设备千亿订单等待国产核心零部件 (界面新闻)"
+        date: "2026-12-01"
+    last_verified: "2026-12-21"
 
   - id: smee
     name_en: "SMEE (Shanghai Micro Electronics Equipment)"
@@ -448,28 +460,34 @@ materials_firms:
         city: "Hohhot, Inner Mongolia"
         what: "Semiconductor materials subsidiary (likely crystal growth; products not stated)"
     narrative:
-      significance: 'TCL Zhonghuan (TCL中环, SZSE 002129) is primarily a solar silicon wafer company (125.8GW of PV wafers shipped in 2024, which it says was the largest share globally) and is tracked here only for its separate semiconductor-wafer business, run through Zhonghuan Advanced (中环领先), a consolidated subsidiary in which it holds 32.72%. That business is growing while the parent loses money on solar: FY2025 semiconductor revenue was ¥5.71 billion (+21.75%) on shipments above 1,200 MSI, while the group posted a net loss of ¥9.26 billion. In the first nine months of 2026 Zhonghuan Advanced had revenue of ¥4.90 billion (+15%), shipped 1,101 MSI (+21%) and broke even overall, turning a Q3 profit of ¥80 million, against a group net loss of ¥4.56 billion. On 17 July 2026 the board approved a ¥11.96 billion 12-inch wafer project in Guangming, Shenzhen, under the new subsidiary Shenzhen Zhonghuan Advanced Semiconductor Materials, which lifts planned group 12-inch capacity to 2.1 million wafers/month.'
+      significance: "TCL Zhonghuan (TCL中环, SZSE 002129) is primarily a solar silicon wafer company (125.8GW of PV wafers shipped in 2024, which it says was the largest share globally) and is tracked here only for its separate semiconductor-wafer business, run through Zhonghuan Advanced (中环领先), a consolidated subsidiary in which it holds 32.72%. That business is growing while the parent loses money on solar: FY2025 semiconductor revenue was ¥5.71 billion (+21.75%) on shipments above 1,200 MSI, while the group posted a net loss of ¥9.26 billion. In the first nine months of 2026 Zhonghuan Advanced had revenue of ¥4.90 billion (+15%), shipped 1,101 MSI (+21%) and broke even overall, turning a Q3 profit of ¥80 million, against a group net loss of ¥4.56 billion. On 17 July 2026 the board approved a ¥11.96 billion 12-inch wafer project in Guangming, Shenzhen, under the new subsidiary Shenzhen Zhonghuan Advanced Semiconductor Materials, which lifts planned group 12-inch capacity to 2.1 million wafers/month. On 13 November 2026 TCL Zhonghuan published a restructuring plan (预案) to buy a further 65.80% of Zhonghuan Advanced from 50 holders, including 无锡产发, TCL Technology and 国投集新, by issuing shares at ¥7.59 each, plus a matching fundraising mainly for the wafer project; its stake would rise to 98.52%. The price is not yet set and the deal still needs shareholder approval, SZSE review and CSRC registration."
       what_it_supplies: "6-, 8- and 12-inch semiconductor-grade silicon wafers (polished, epitaxial and test wafers) for logic, memory and power chips. Current production runs at Zhonghuan Advanced sites in Yixing and Xuzhou (Jiangsu), Tianjin and Hohhot, with 12-inch capacity of 700,000 wafers/month at end-2024. The Shenzhen 'IC Semiconductor Large Silicon Wafer Project' (planned 700,000 12-inch polished, epi and test wafers/month; 18 months from piling to first-phase trial production, 60 months in all) is a planned expansion, not yet a producing site, and still needs environmental and planning approvals."
     sources:
-      - url: https://static.cninfo.com.cn/finalpage/2026-07-18/1225430163.PDF
-        title: TCL中环：关于子公司投资建设项目的公告 (2026-048) (巨潮资讯)
-        date: '2026-07-18'
-      - url: https://static.cninfo.com.cn/finalpage/2026-03-25/1225029362.PDF
-        title: TCL中环新能源科技股份有限公司 2025年年度报告 (巨潮资讯)
-        date: '2026-03-25'
-      - url: https://static.cninfo.com.cn/finalpage/2026-08-27/1225514850.PDF
-        title: TCL中环 2026年半年度报告 (巨潮资讯)
-        date: '2026-08-27'
-      - url: https://static.cninfo.com.cn/finalpage/2026-10-30/1225645511.PDF
-        title: TCL中环 2026年三季度报告 (巨潮资讯)
-        date: '2026-10-30'
-      - url: https://static.cninfo.com.cn/finalpage/2025-04-26/1223330188.PDF
-        title: TCL中环新能源科技股份有限公司 2024年年度报告 (巨潮资讯)
-        date: '2025-04-26'
-      - url: https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-25/4c538f5a-f179-4253-a8b6-7b0332a6621d.PDF
-        title: TCL中环新能源科技股份有限公司 2022年半年度报告 (深交所)
-        date: '2022-08-25'
-      - url: https://www.cls.cn/detail/1247179
-        title: 半导体领域重磅并购！TCL中环拟77亿出手鑫芯半导体 (财联社)
-        date: '2023-01-20'
-    last_verified: '2026-11-26'
+      - url: "https://static.cninfo.com.cn/finalpage/2026-07-18/1225430163.PDF"
+        title: "TCL中环：关于子公司投资建设项目的公告 (2026-048) (巨潮资讯)"
+        date: "2026-07-18"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-03-25/1225029362.PDF"
+        title: "TCL中环新能源科技股份有限公司 2025年年度报告 (巨潮资讯)"
+        date: "2026-03-25"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514850.PDF"
+        title: "TCL中环 2026年半年度报告 (巨潮资讯)"
+        date: "2026-08-27"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645511.PDF"
+        title: "TCL中环 2026年三季度报告 (巨潮资讯)"
+        date: "2026-10-30"
+      - url: "https://static.cninfo.com.cn/finalpage/2025-04-26/1223330188.PDF"
+        title: "TCL中环新能源科技股份有限公司 2024年年度报告 (巨潮资讯)"
+        date: "2025-04-26"
+      - url: "https://disc.static.szse.cn/disc/disk03/finalpage/2022-08-25/4c538f5a-f179-4253-a8b6-7b0332a6621d.PDF"
+        title: "TCL中环新能源科技股份有限公司 2022年半年度报告 (深交所)"
+        date: "2022-08-25"
+      - url: "https://www.cls.cn/detail/1247179"
+        title: "半导体领域重磅并购！TCL中环拟77亿出手鑫芯半导体 (财联社)"
+        date: "2023-01-20"
+      - url: "https://m.cls.cn/detail/2534124"
+        title: "TCL中环：拟购买中环领先65.8%股份 股票11月16日复牌 (财联社)"
+        date: "2026-11-13"
+      - url: "https://stock.10jqka.com.cn/20261113/c681820241.shtml"
+        title: "重大资产重组,下周一复牌!TCL中环拟收购半导体硅片龙头65.80%股权,持股升至98.52% (同花顺)"
+        date: "2026-11-13"
+    last_verified: "2026-12-21"

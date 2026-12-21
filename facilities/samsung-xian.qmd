@@ -43,7 +43,7 @@ A test case for how far US export controls reach into foreign multinationals' ow
 | **Current Node** | 236-layer 3D NAND (V8) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Aug 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 4.4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -57,12 +57,16 @@ A test case for how far US export controls reach into foreign multinationals' ow
 
 - **Mar 2026** — Reported to be advancing Xi'an to 236-layer (V8) NAND in mass production
 - **May 2026** — Reported to begin cleanroom build-out for V9 NAND infrastructure following the V8 ramp and V6 phase-out
+- **Nov 2026** — Seoul Economic Daily reports Samsung will lift V9 (286-layer) NAND capacity at Xi'an Fab 2 (X2) from ~10,000 to ~50,000 wafers/month, with tools for a new line in X2's unused cleanroom from about February 2027 and conversion done by November 2027; 20-30% of V6 lines to convert. Samsung has said the upgrade complies with US export rules and does not add capacity or new facilities
+- **Dec 2026** — Herald Business reports the 2026 annual US equipment approval for Xi'an expires 31 December and the 2027 approval is still undecided; Samsung is negotiating with Washington, with coverage of upgrade tools the key question
 
 ## Sources
 
 - [Samsung Reportedly Advances Xi'an to 236-Layer NAND; SK hynix Eyes Dalian Upgrade Amid Tight Supply (TrendForce)](https://www.trendforce.com/news/2026/03/30/news-samsung-reportedly-advances-xian-to-236-layer-nand-sk-hynix-eyes-dalian-upgrade-amid-tight-supply/) (30 Mar 2026)
 - [Memory Giants' China Investments Soar in 2025: Samsung Xi'an Up 67.5%, SK hynix Wuxi, Dalian Hit Trillion-Won (TrendForce)](https://www.trendforce.com/news/2026/03/27/news-memory-giants-china-investments-soar-in-2025-samsung-xian-up-67-5-sk-hynix-wuxi-dalian-hit-trillion-won/) (27 Mar 2026)
 - [Samsung Shipped $12.7B More Chips to China Than US in H1; Xi'an Fab Annual US License Deadline Looms (Tech Times)](https://www.techtimes.com/articles/324568/20260815/samsung-shipped-127b-more-chips-china-us-h1-xi-fab-annual-us-license-deadline-looms.htm) (15 Aug 2026)
+- [Samsung Reportedly to Complete Xi'an Fab Upgrade for V9 NAND by Late 2027 amid Rising AI SSD Demand (TrendForce, citing Seoul Economic Daily)](https://www.trendforce.com/news/2026-11-24/news-samsung-reportedly-to-complete-xian-fab-upgrade-for-v9-nand-by-late-2027-amid-rising-ai-ssd-demand/) (24 Nov 2026)
+- [헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)](https://mbiz.heraldcorp.com/article/10969666) (15 Dec 2026)
 
 ---
 

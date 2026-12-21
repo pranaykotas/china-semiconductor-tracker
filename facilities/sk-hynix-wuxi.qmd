@@ -43,7 +43,7 @@ Like Samsung Xi'an, operates under the same annual US tool-export licensing regi
 | **Current Node** | 1a-class DRAM |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 4.4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span>
@@ -56,12 +56,14 @@ Like Samsung Xi'an, operates under the same annual US tool-export licensing regi
 ## Project Timeline
 
 - **Jan 2026** — Reported to have completed the 1a DRAM process conversion at the Wuxi fab
+- **Dec 2026** — Herald Business reports the 2026 annual US equipment approval for Wuxi expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington, with coverage of upgrade tools the key question
 
 ## Sources
 
 - [SK Hynix reportedly completes 1a DRAM upgrade at Wuxi plant in China (Digitimes)](https://www.digitimes.com/news/a20260116VL202/sk-hynix-dram-plant-production-euv.html) (16 Jan 2026)
 - [SK hynix Reportedly to Double DRAM Capacity to 1M Monthly Wafers by 2030, Speeds Yongin Expansion (TrendForce)](https://www.trendforce.com/news/2026/06/05/news-sk-hynix-reportedly-to-double-dram-capacity-to-1m-monthly-wafers-by-2030-speeds-yongin-expansion/) (05 Jun 2026)
 - [U.S. grants Samsung and SK hynix 2026 licenses for chipmaking tool shipments to China (Tom's Hardware)](https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china) (28 Sep 2026)
+- [헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)](https://mbiz.heraldcorp.com/article/10969666) (15 Dec 2026)
 
 ---
 

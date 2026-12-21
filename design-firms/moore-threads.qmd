@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Incorporated in Beijing on 11 June 2020 and led by Zhang Jianzhong, formerly Nvidia's China general manager. BIS added three Moore Threads entities to the Entity List effective 17 October 2023 with a footnote 4 designation, in the same action as Biren. It listed on the STAR Market (688795) on 5 December 2025, issuing 70 million shares at ¥114.28. FY2025 revenue was ¥1.506 billion (+243%) with a net loss of ¥1.001 billion and R&D of ¥1.305 billion. Growth has since accelerated: January to September 2026 revenue was ¥3.289 billion (+319%), and the company swung to a net profit of ¥37.7 million (still a ¥130.7 million loss excluding non-recurring items). Q3 2026 revenue alone was ¥1.552 billion. On 7 August 2026 the board approved a plan to issue H shares and list on the HKEX Main Board. It still needs shareholder approval, a CSRC filing and HKEX review, and no HKEX application had been found as of 26 November 2026.
+Incorporated in Beijing on 11 June 2020 and led by Zhang Jianzhong, formerly Nvidia's China general manager. BIS added three Moore Threads entities to the Entity List effective 17 October 2023 with a footnote 4 designation, in the same action as Biren. It listed on the STAR Market (688795) on 5 December 2025, issuing 70 million shares at ¥114.28. FY2025 revenue was ¥1.506 billion (+243%) with a net loss of ¥1.001 billion and R&D of ¥1.305 billion. Growth has since accelerated: January to September 2026 revenue was ¥3.289 billion (+319%), and the company swung to a net profit of ¥37.7 million (still a ¥130.7 million loss excluding non-recurring items). Q3 2026 revenue alone was ¥1.552 billion. On 6 December 2026 it announced that 20,000 MTT S5000 cards for a single computing cluster, ordered by an unnamed end customer through OEM and distribution channels, had been delivered, racked and powered on, which it called the largest single-cluster batch delivery of full-function GPUs; it gave no contract value. On 7 December about 186 million IPO and strategic-placement shares (39.55% of the total) came off lock-up. On 7 August 2026 the board approved a plan to issue H shares and list on the HKEX Main Board; no HKEX application had been found as of 21 December 2026. Its MUSA developer conference on 29–30 December 2026 is billed to launch next-generation products.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Full-function GPUs for AI training and inference, graphics rendering and video, 
 | **Node Sophistication** | Designed for leading-edge nodes; fabrication access constrained by its Entity List status |
 | **Listing Stage** | Listed |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
-| **Last Verified** | 26 Nov 2026 (5 sources) |
+| **Last Verified** | 21 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -57,6 +57,8 @@ Full-function GPUs for AI training and inference, graphics rendering and video, 
 - [摩尔线程关于筹划发行H股股票并在香港联合交易所有限公司主板上市的提示性公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-10/1225465337.PDF) (10 Aug 2026)
 - [摩尔线程智能科技（北京）股份有限公司首次公开发行股票并在科创板上市招股说明书 (上交所)](https://static.sse.com.cn/stock/disclosure/announcement/c/202509/002098_20250919_IP6Z.pdf) (19 Sep 2025)
 - [Entity List Additions, 88 FR 71991 (Federal Register)](https://www.govinfo.gov/content/pkg/FR-2023-10-19/html/2023-23048.htm) (19 Oct 2023)
+- [摩尔线程：MTT S5000单体智算集群实现20000卡交付 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-12-06/4671273.html) (06 Dec 2026)
+- [摩尔线程MDC 2026定档12月29-30日，将揭晓下一代新产品 (东方财富)](https://wap.eastmoney.com/a/202611113928640062.html) (11 Nov 2026)
 
 ---
 

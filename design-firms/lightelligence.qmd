@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-The first Chinese photonic-computing start-up to list, and a test of whether optical computing can earn revenue. Its technology traces to a 2017 Nature Photonics paper by founder and chairman Shen Yichen, an MIT PhD; the Shanghai operating company was incorporated on 27 February 2018 and converted to a joint-stock company in July 2025. Backers before the IPO included 真格基金, 五源资本 and 百度风投 (2018 Series A), 经纬创投 and Tencent (2021), and Sequoia China, Tencent, Baidu, 中科创星 and China Mobile in a ¥1.265 billion Series C (March 2024), followed by Shanghai state-linked 浦东创投 in a ¥300 million C+ (April 2025), per IT桔子. It listed on the HKEX Main Board (1879) under Chapter 18C on 28 April 2026 at HK$183.2, raising HK$2.38 billion net, and closed up 383% on debut (China Daily). FY2025 revenue was about ¥106 million. H1 2026 revenue was ¥79.78 million (+284%), of which ¥60.70 million came from optical interconnect and ¥19.08 million from optical computing; the reported loss of ¥3.26 billion was mostly a non-cash preferred-share revaluation, and cash stood at ¥2.86 billion on 30 June 2026.
+The first Chinese photonic-computing start-up to list, and a test of whether optical computing can earn revenue. Its technology traces to a 2017 Nature Photonics paper by founder and chairman Shen Yichen, an MIT PhD; the Shanghai operating company was incorporated on 27 February 2018 and converted to a joint-stock company in July 2025. Backers before the IPO included 真格基金, 五源资本 and 百度风投 (2018 Series A), 经纬创投 and Tencent (2021), and Sequoia China, Tencent, Baidu, 中科创星 and China Mobile in a ¥1.265 billion Series C (March 2024), followed by Shanghai state-linked 浦东创投 in a ¥300 million C+ (April 2025), per IT桔子. It listed on the HKEX Main Board (1879) under Chapter 18C on 28 April 2026 at HK$183.2, raising HK$2.38 billion net, and closed up 383% on debut (China Daily). FY2025 revenue was about ¥106 million. H1 2026 revenue was ¥79.78 million (+284%), of which ¥60.70 million came from optical interconnect and ¥19.08 million from optical computing; the reported loss of ¥3.26 billion was mostly a non-cash preferred-share revaluation, and cash stood at ¥2.86 billion on 30 June 2026. On 2 December 2026 it announced a general-mandate placing of 4,000,050 new H shares at HK$198.5, for gross proceeds of about HK$794 million (net about HK$782 million), half of it earmarked for NPO, CPO and PACE 3 development; the company says NPO demand appeared from Q2 2026 and it is co-developing a 6.4T NPO product with a customer (中国证券报).
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU 
 | **Node Sophistication** | Undisclosed; photonic chips use silicon-photonics processes where geometry matters less than device design; PACE 3 PIC returned from fabrication in 2026, 3.2T NPO PIC taped out |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 27 Nov 2026 (3 sources) |
+| **Last Verified** | 21 Dec 2026 (4 sources) |
 
 ### Design Scores
 
@@ -55,6 +55,7 @@ Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU 
 - [Shanghai Xizhi Technology Co., Ltd. Interim Results Announcement for the six months ended June 30, 2026 (HKEXnews)](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100256.pdf) (21 Aug 2026)
 - [Lightelligence jumps 383% on Hong Kong debut (China Daily HK)](https://www.chinadailyhk.com/article/632699) (28 Apr 2026)
 - [六家追光者：中国光子计算创业的来时路与未竟局 (IT桔子, via 虎嗅)](https://www.huxiu.com/article/4861559.html) (26 May 2026)
+- [光电混合算力商业化驶入深水区 曦智科技配售新H股提前扩大布局 (中国证券报)](https://www.cs.com.cn/gppd/ggzx/2026/12/02/detail_2026120210056151.html) (02 Dec 2026)
 
 ---
 

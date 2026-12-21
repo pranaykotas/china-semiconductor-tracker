@@ -43,7 +43,7 @@ Advanced packaging (chiplets, heterogeneous integration) is one of the segments 
 | **Current Node** | Not applicable (assembly & test) |
 | **Entity List** | No |
 | **Equipment Origin** | Not yet assessed |
-| **Last Verified** | Not recorded (newest source dated Sep 2026) |
+| **Last Verified** | Not recorded (newest source dated Dec 2026) |
 
 ### Technical Complexity
 <span class="complexity-bar" title="Technical Complexity: 2.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span>
@@ -59,6 +59,7 @@ Advanced packaging (chiplets, heterogeneous integration) is one of the segments 
 
 - **Aug 2015** — Acquires Singapore's STATS ChipPAC, becoming one of the world's top-three OSAT firms by revenue
 - **Jul 2026** — Reports H1 2026 non-GAAP net profit up 84.7% year-on-year, crediting advanced-packaging (chiplet, HBM, CPO) order growth
+- **Dec 2026** — Files its 2026 private-placement prospectus (申报稿) with the SSE: up to ¥6.5 billion from no more than 35 investors including controlling shareholder 磐石润企 (China Resources), for HPC advanced-packaging expansion (¥1.5bn), power-module packaging (¥1.0bn), wafer-level packaging (¥1.1bn), high-capacity memory system-level packaging (¥1.0bn) and ¥1.9bn working capital/debt repayment (projects total ¥9.57bn). Already approved by the board, shareholders and SASAC (国资产权〔2026〕344号); still needs SSE review and CSRC registration
 
 ## Sources
 
@@ -68,6 +69,7 @@ Advanced packaging (chiplets, heterogeneous integration) is one of the segments 
 - [江苏长电科技股份有限公司2013年度非公开发行A股股票募集资金使用的可行性分析报告](https://www.jcetglobal.com/uploads/68ce55da2b334730.pdf) (27 Nov 2013)
 - [江苏长电科技股份有限公司2017年度非公开发行A股股票募集资金使用可行性分析报告（二次修订稿）](https://jcetglobal.com/uploads/5f4c3f12aeaec0eb.pdf) (13 Mar 2018)
 - [Chinese leading packaging company JCET starts mass production of its unique XDFOI Chiplet series](https://laoyaoba.com/html/share/news/844604?source=h5) (09 Jan 2023)
+- [江苏长电科技股份有限公司2026年度向特定对象发行A股股票募集说明书（申报稿）(SSE filing via cninfo)](https://static.cninfo.com.cn/finalpage/2026-12-08/1225712862.PDF) (08 Dec 2026)
 
 ---
 
