@@ -2,7 +2,7 @@
 title: "Chip Design in China: Fabless Firms & Design Houses"
 subtitle: "Tracking Chinese fabless companies and semiconductor design operations"
 date: last-modified
-description: "48 Chinese chip design firms tracked: fabless vendors, state-backed design houses and EDA/IP providers — earnings, nodes, listing status and Entity List records."
+description: "64 Chinese chip design firms tracked: fabless vendors, state-backed design houses and EDA/IP providers — earnings, nodes, listing status and Entity List records."
 ---
 
 ```{r setup, include=FALSE}
@@ -161,8 +161,8 @@ ggplot(pts, aes(x = rd_int, y = growth)) +
   geom_text_repel(aes(label = short), size = 3.1, colour = "#2b2b2b", seed = 7,
                   max.overlaps = Inf, min.segment.length = 0, box.padding = 0.45,
                   force = 3, max.iter = 20000, segment.colour = "#9a918c") +
-  scale_colour_manual(values = cat_cols, name = NULL) +
-  scale_shape_manual(values = cat_shapes, name = NULL) +
+  scale_colour_manual(values = cat_cols, breaks = names(cat_cols), name = NULL) +
+  scale_shape_manual(values = cat_shapes, breaks = names(cat_shapes), name = NULL) +
   scale_x_log10("R&D spending as a share of revenue, FY2025 (log scale)",
                 breaks = c(5, 10, 25, 50, 100, 200, 400), labels = function(x) paste0(x, "%")) +
   scale_y_continuous("Revenue growth, latest interim period vs a year earlier",
@@ -172,7 +172,7 @@ ggplot(pts, aes(x = rd_int, y = growth)) +
   theme(panel.grid.minor = element_blank(), legend.position = "top")
 ```
 
-`r hi <- pts$rd_int >= 50; sum(hi)` listed designers spent half or more of their FY2025 revenue on R&D, nearly all of them AI-accelerator, CPU or EDA firms; their median revenue growth in the latest period was `r round(median(pts$growth[hi]))`%, against `r round(median(pts$growth[!hi]))`% for the other `r sum(!hi)`. Most of the high spenders still make losses, which their listings now fund. Figures are from company filings; R&D is the amount expensed, and the latest interim period is January–September for A shares and January–June for Hong Kong listings.
+`r hi <- pts$rd_int >= 50; sum(hi)` listed designers spent half or more of their FY2025 revenue on R&D, nearly all of them makers of AI accelerators, GPUs, CPUs or FPGAs, or EDA vendors; their median revenue growth in the latest period was `r round(median(pts$growth[hi]))`%, against `r round(median(pts$growth[!hi]))`% for the other `r sum(!hi)`. `r sum(fin$net_profit[fin$tracker == "design" & fin$period == "FY2025" & fin$id %in% pts$id[hi]] < 0)` of them made a loss in FY2025, which their listings now fund. Figures are from company filings; R&D is the amount expensed, and the latest interim period is January–September for A shares and January–June for Hong Kong listings.
 
 ## All Design Firms
 

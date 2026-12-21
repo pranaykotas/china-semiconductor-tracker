@@ -61,6 +61,9 @@ jobs:
       - name: Generate facility pages
         run: Rscript R/generate_facility_pages.R
 
+      - name: Generate financials charts (from data/financials.yml)
+        run: Rscript R/generate_financial_charts.R
+
       - name: Generate design firm pages
         run: Rscript R/generate_design_pages.R
 
