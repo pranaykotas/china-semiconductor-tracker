@@ -60,6 +60,7 @@ A rare case in this tracker of a facility changing foreign owners entirely (Inte
 - **Aug 2026** — Seoul Economic Daily (via TrendForce) reports Solidigm has resumed investment in Dalian Fab 2 (building finished, work paused ~4 years since 2022): ~50,000 wafers/month on top of Fab 1's ~100,000, tools from as early as November, mass production targeted 1H 2027
 - **Sep 2026** — Entity formally renamed to reflect full SK Hynix ownership, ending Intel's fab presence in China
 - **Oct 2026** — Reuters reports SK hynix plans to install equipment in the unused Mod B section of Dalian subject to US approval, while saying it is not seeking to expand capacity; the 2027 US authorisation had not been issued
+- **Dec 2026** — Reuters reports Solidigm has dropped its planned ~$45 billion NAND fab project in New York, which it had made conditional on US approval of extra tools for Dalian; the extra Dalian licences had still not been granted (Solidigm says no decision on any specific course of action has been made)
 - **Dec 2026** — Herald Business reports the 2026 annual US equipment approval for Dalian expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington
 
 ## Sources
@@ -70,6 +71,7 @@ A rare case in this tracker of a facility changing foreign owners entirely (Inte
 - [[News] SK hynix Reportedly Restarts Dalian Fab 2, Targets 1H27 Mass Production and 50% China NAND Capacity Boost](https://www.trendforce.com/news/2026/08/12/news-sk-hynix-reportedly-restarts-dalian-fab-2-targets-1h27-mass-production-and-50-china-nand-capacity-boost/) (12 Aug 2026)
 - [SK Hynix needs a Trump 2027 deal to expand its Dalian NAND fab (Asia Times, citing Reuters 15 Oct 2026)](https://asiatimes.com/2026/10/sk-hynix-needs-a-trump-2027-deal-to-expand-its-dalian-nand-fab/) (17 Oct 2026)
 - [헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)](https://mbiz.heraldcorp.com/article/10969666) (15 Dec 2026)
+- [SK hynix drops $45 billion NAND factory plan in upstate New York, sources say (Reuters via The Korea Times)](https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-say) (04 Dec 2026)
 
 ---
 

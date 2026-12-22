@@ -25,9 +25,9 @@ design_firms:
       ip_ownership: "In-house Da Vinci NPU, Maliang GPU, Lingxi CPU cores and Balong modem, plus the logic-folding stacking method; Kunpeng stays on the Arm architecture."
       design_completeness: "Repeated full-SoC tape-outs at China's most advanced available node (SMIC N+2), and a 3D-stacked Kirin 9050 series in volume phones in October 2026."
       market_readiness: "Kirin powers Huawei's whole Mate 90 line and Ascend runs large domestic clusters; scale is limited by foundry capacity under US controls, and HiSilicon had 4% of global smartphone SoC shipments in Q1 2026 (Counterpoint via IT之家)."
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "Huawei's chip design arm and the centre of China's most watched export-control test case. HiSilicon Technologies was added to the US Entity List with its parent and 67 other Huawei affiliates effective 16 May 2019; TechInsights later found the Kirin 9000S in the August 2023 Mate 60 Pro was made by SMIC on a 7nm-class (N+2) process. Its parent, Huawei, is also on the DoD 1260H list; HiSilicon is not named separately there. On 25 May 2026, at the IEEE ISCAS conference in Shanghai, Huawei semiconductor business president He Tingbo set out the 'τ law' (韬定律), which favours 'time scaling' over geometric scaling. Huawei says it has designed and mass-produced 381 chips on this approach over six years and expects high-end chips to match 1.4nm-class transistor density by 2031 (Xinhua). The Mate 90 series launched on 1 October 2026: the base model uses the Kirin 9030, the Pro the Kirin 9035, and the Pro Max the Kirin 9050 Pro. Science and Technology Daily (13 October 2026) called the Kirin 9050 series the first product use of logic folding. At Huawei Connect on 17 September 2026, Huawei unveiled the Atlas 960E SuperPoD (up to 4,096 NPUs, 8 EFLOPS FP8, near-packaged optics) and brought its Ascend roadmap forward: 960DT in Q1 2027, 960PR in Q3 2027, 970 in 2028 and 980 in 2029. At Huawei's supplier conference on 12 December 2026, rotating chairman Xu Zhijun said 2026 Ascend shipments had passed one million, ahead of early-year expectations, and that supply (materials, advanced process and equipment) is the main constraint; Huawei did not say which products or what counting basis the figure covers (Yicai, from Huawei's 心声社区 post). HiSilicon does not publish separate financial results."
+      significance: "Huawei's chip design arm and the centre of China's most watched export-control test case. HiSilicon Technologies was added to the US Entity List with its parent and 67 other Huawei affiliates effective 16 May 2019; TechInsights later found the Kirin 9000S in the August 2023 Mate 60 Pro was made by SMIC on a 7nm-class (N+2) process. Its parent, Huawei, is also on the DoD 1260H list; HiSilicon is not named separately there. On 25 May 2026, at the IEEE ISCAS conference in Shanghai, Huawei semiconductor business president He Tingbo set out the 'τ law' (韬定律), which favours 'time scaling' over geometric scaling. Huawei says it has designed and mass-produced 381 chips on this approach over six years and expects high-end chips to match 1.4nm-class transistor density by 2031 (Xinhua). The Mate 90 series launched on 1 October 2026: the base model uses the Kirin 9030, the Pro the Kirin 9035, and the Pro Max the Kirin 9050 Pro. Science and Technology Daily (13 October 2026) called the Kirin 9050 series the first product use of logic folding. At Huawei Connect on 17 September 2026, Huawei unveiled the Atlas 960E SuperPoD (up to 4,096 NPUs, 8 EFLOPS FP8, near-packaged optics) and brought its Ascend roadmap forward: 960DT in Q1 2027, 960PR in Q3 2027, 970 in 2028 and 980 in 2029. At Huawei's supplier conference on 12 December 2026, rotating chairman Xu Zhijun said 2026 Ascend shipments had passed one million, ahead of early-year expectations, and that supply (materials, advanced process and equipment) is the main constraint; Huawei did not say which products or what counting basis the figure covers (Yicai, from Huawei's 心声社区 post). HiSilicon does not publish separate financial results. Counterpoint Research put HiSilicon's share of global smartphone application-processor shipments at 6% in Q3 2026, double its 3% a year earlier, in a quarter when total shipments fell 21% year on year; MediaTek (28%) and Qualcomm (23%) still led."
       what_it_designs: "Full SoCs for Huawei's smartphone (Kirin), server and PC (Kunpeng, Arm-based), AI accelerator (Ascend) and modem (Balong) lines. For outside customers it designs connectivity (cellular IoT, Wi-Fi/NearLink, power-line communication), smart-vision, media, MCU, sensing, analog and optical-module chips. Kirin 9050-series blocks include the Lingxi CPU, Maliang GPU, Da Vinci NPU and Balong AI modem."
     sources:
       - url: "https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm"
@@ -52,6 +52,9 @@ design_firms:
       - url: "https://www.yicai.com/news/103479632.html"
         title: "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长 (第一财经)"
         date: "2026-12-12"
+      - url: "https://www.counterpointresearch.com/en/insights/global-smartphone-apsoc-market-share-quarterly"
+        title: "Global Smartphone AP-SoC Market Share: Quarterly (Counterpoint Research)"
+        date: "2026-12-07"
   - id: unisoc
     name_en: "UNISOC"
     name_zh: "紫光展锐（上海）科技股份有限公司"
@@ -373,9 +376,9 @@ design_firms:
       ip_ownership: "CPU cores are licensed Arm Cortex-A78AE; the NPU, ISP and software/toolchain are in-house, so a mix rather than ISA-level ownership."
       design_completeness: "Several full-chip families taped out (A1000, C1200, 7nm A2000 in January 2025), but only one leading-node generation so far."
       market_readiness: "In volume production with ¥822 million FY2025 revenue and 6 million+ chips shipped in H1 2026, though still heavily loss-making."
-    last_verified: "2026-11-26"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "Black Sesame International Holding Limited was incorporated in the Cayman Islands on 15 July 2016 and runs its operations from Hongshan District, Wuhan. It listed on the Hong Kong Stock Exchange on 8 August 2024 (2533.HK, HK$28 a share, about HK$1.04 billion raised) and competes with Horizon Robotics in automotive AI chips. FY2025 revenue was ¥822.3 million (+73.4%), gross profit ¥337.1 million and the attributable loss ¥1.42 billion (adjusted net loss ¥1.08 billion), per the 2025 annual report. H1 2026 revenue rose 81.3% to ¥458.5 million, gross margin rose from 24.8% to 49.5% and chip shipments passed 6 million units, but the period loss was ¥770.3 million against ¥762.4 million a year earlier (interim results, 31 August 2026). Growth has not yet turned into profit."
+      significance: "Black Sesame International Holding Limited was incorporated in the Cayman Islands on 15 July 2016 and runs its operations from Hongshan District, Wuhan. It listed on the Hong Kong Stock Exchange on 8 August 2024 (2533.HK, HK$28 a share, about HK$1.04 billion raised) and competes with Horizon Robotics in automotive AI chips. FY2025 revenue was ¥822.3 million (+73.4%), gross profit ¥337.1 million and the attributable loss ¥1.42 billion (adjusted net loss ¥1.08 billion), per the 2025 annual report. H1 2026 revenue rose 81.3% to ¥458.5 million, gross margin rose from 24.8% to 49.5% and chip shipments passed 6 million units, but the period loss was ¥770.3 million against ¥762.4 million a year earlier (interim results, 31 August 2026). Growth has not yet turned into profit. After new US semiconductor export rules took effect on 19 November 2026, the company said (7 December 2026) that the Huashan A2000 had received a BIS CCATS classification ruling at the end of 2025 that allows global sales without an export licence, and that shipments and customer schedules were unaffected; this is the company's own account, not a BIS publication."
       what_it_designs: "Automotive-grade computing SoCs and the software stacks that go with them: the Huashan A1000 family for driver assistance (in volume at Dongfeng, FAW and BYD), the 7nm Huashan A2000 for L2+ to L3 driving (design wins at Dongfeng, Yutong and Chery; the interim report said mass production would begin in H2 2026), and the Wudang C1200 cockpit-driving fusion chip on Dongfeng's Tianyuan platform. The A2000 pairs licensed Arm Cortex-A78AE CPU cores with in-house NPU and image-processing IP. In July 2026 the group completed a ¥478 million purchase of 60% of Zhuhai edge-SoC maker 亿智电子 (Eeasy Technology), adding 0.5 TOPS-class low-power parts. Embodied-AI (robotics) revenue was ¥47.2 million in H1 2026."
     sources:
       - url: "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042701016.pdf"
@@ -394,6 +397,12 @@ design_firms:
         title: "黑芝麻智能(02533.HK)：完成亿智电子收购 (东吴证券研报，格隆汇)"
         date: "2026-07-16"
 
+      - url: "https://www.caiwennews.com/article/1738031.shtml"
+        title: "黑芝麻智能：华山A2000已取得美国BIS的CCATS分类裁定，正在加速客户项目的量产适配 (财闻)"
+        date: "2026-12-07"
+      - url: "https://auto.ifeng.com/c/8yfVoLmHJ5u"
+        title: "黑芝麻智能称华山A2000智驾芯片已获BIS分类裁定，出货及客户排期正常推进 (网通社/凤凰网汽车)"
+        date: "2026-12-07"
   - id: phytium
     name_en: "Phytium Technology"
     name_zh: "飞腾信息技术有限公司"
@@ -415,9 +424,9 @@ design_firms:
       ip_ownership: "Uses the ARM instruction set under licence but designs its own FTC-series cores and SoCs, not licensed Arm cores."
       design_completeness: "More than 20 chips in volume production across three CPU lines, but on domestic processes since 2020 rather than leading-edge nodes."
       market_readiness: "15 million+ cumulative CPUs sold and repeated large state-sector deployments show volume production, though revenue is undisclosed."
-    last_verified: "2026-11-26"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tianjin Binhai New Area government and the Tianjin Advanced Technology Research Institute; headquartered in the Binhai High-tech Zone. BIS added 'Tianjin Phytium Information Technology' to the Entity List effective 8 April 2021 (86 FR 18437, published 9 April 2021) for procuring US-origin items for activities contrary to US national security interests, alongside Sunway and four national supercomputing centres. The company had started moving its designs to domestic fabrication in 2018. It is unlisted and does not publish revenue; at its 12th-anniversary briefing (21 August 2026) it reported cumulative R&D spending above ¥6 billion, more than 20 chips in volume production and cumulative CPU sales above 15 million units (10 million took ten years, the next 5 million eighteen months). CNR reports a plan to list on the STAR Market, but no CSRC tutoring filing or exchange application was found."
+      significance: "Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tianjin Binhai New Area government and the Tianjin Advanced Technology Research Institute; headquartered in the Binhai High-tech Zone. BIS added 'Tianjin Phytium Information Technology' to the Entity List effective 8 April 2021 (86 FR 18437, published 9 April 2021) for procuring US-origin items for activities contrary to US national security interests, alongside Sunway and four national supercomputing centres. The company had started moving its designs to domestic fabrication in 2018. It is unlisted and does not publish revenue; at its 12th-anniversary briefing (21 August 2026) it reported cumulative R&D spending above ¥6 billion, more than 20 chips in volume production and cumulative CPU sales above 15 million units (10 million took ten years, the next 5 million eighteen months). CNR reports a plan to list on the STAR Market, but no CSRC tutoring filing or exchange application was found. In December 2026 Phytium announced that shipments of its Tengrui D3000M desktop/laptop CPU had passed one million, with more than 80 PC makers (including China Great Wall and Lenovo Kaitian) building machines on it for ministry procurement, according to CNR (17 December 2026)."
       what_it_designs: "ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses Phytium's FTC862 cores) for servers, desktops/laptops and embedded systems, sold mainly into government and state-sector systems. A China Telecom Cloud platform on the S5000C-E scored 168.2 on SPEC Cloud IaaS 2018 (Q2 2026 results, May 2026), reported by 经济参考报 as first in the world. The D3000M laptop CPU (first silicon November 2024, peak clock above 2.9GHz, integrated GPU/NPU/VPU) was named one of ten central-SOE digital technology achievements in 2026. Phytium chips also run departure-control and security systems at Ürümqi Tianshan International Airport (30 million+ passengers a year, launched February 2026). The first AI chip, the A1000, was unveiled in August 2026: 经济参考报 says it is in volume production, CNR says volume production is imminent."
     sources:
       - url: "https://www.govinfo.gov/content/pkg/FR-2021-04-09/pdf/2021-07400.pdf"
@@ -437,6 +446,9 @@ design_firms:
       - url: "https://ftp.spec.org/cloud_iaas2018/results/res2026q2"
         title: "Second Quarter 2026 SPEC Cloud IaaS 2018 Results (SPEC)"
 
+      - url: "http://news.10jqka.com.cn/20261217/c682993867.shtml"
+        title: "飞腾腾锐D3000M出货量突破100万片 (央广财经, via 同花顺)"
+        date: "2026-12-17"
   - id: gigadevice
     name_en: "GigaDevice Semiconductor"
     name_zh: "兆易创新科技集团股份有限公司"
@@ -630,9 +642,9 @@ design_firms:
       ip_ownership: "Owns OmniVision's CIS pixel and process technology portfolio and in-house analog designs, while relying on foundry partners for specialised sensor processes."
       design_completeness: "Full CIS product families shipped across mobile, automotive, security and medical markets over many generations."
       market_readiness: "Volume leader with ¥21.2 billion FY2025 image-sensor revenue and a claimed top share in automotive CIS."
-    last_verified: "2026-11-26"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501). It bought Beijing OmniVision, the Chinese consortium vehicle that had taken US-based OmniVision Technologies private in 2016, completing the deal in 2019. The company renamed itself 豪威集成电路（集团）股份有限公司 in June 2025 and listed H shares in Hong Kong on 12 January 2026 (0501.HK; 50.7 million shares at HK$104.80, about HK$5.32 billion gross). FY2025 revenue was ¥28.85 billion (+12.1%) and net profit ¥4.05 billion (+21.7%); image sensors brought in ¥21.2 billion, and about ¥4.9 billion came from low-margin chip distribution. 2026 has been weaker: H1 revenue was flat at ¥14.02 billion (+0.5%) with net profit down 39.9% to ¥1.22 billion, and January–September revenue was ¥22.15 billion (+1.7%) with net profit down 28.4% to ¥2.30 billion. Q3 showed some recovery (revenue ¥8.12 billion, +3.8%; net profit ¥1.08 billion, up 50.5% on Q2). Design-business revenue for the nine months fell 9.4% to ¥16.35 billion."
+      significance: "Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501). It bought Beijing OmniVision, the Chinese consortium vehicle that had taken US-based OmniVision Technologies private in 2016, completing the deal in 2019. The company renamed itself 豪威集成电路（集团）股份有限公司 in June 2025 and listed H shares in Hong Kong on 12 January 2026 (0501.HK; 50.7 million shares at HK$104.80, about HK$5.32 billion gross). FY2025 revenue was ¥28.85 billion (+12.1%) and net profit ¥4.05 billion (+21.7%); image sensors brought in ¥21.2 billion, and about ¥4.9 billion came from low-margin chip distribution. 2026 has been weaker: H1 revenue was flat at ¥14.02 billion (+0.5%) with net profit down 39.9% to ¥1.22 billion, and January–September revenue was ¥22.15 billion (+1.7%) with net profit down 28.4% to ¥2.30 billion. Q3 showed some recovery (revenue ¥8.12 billion, +3.8%; net profit ¥1.08 billion, up 50.5% on Q2). Design-business revenue for the nine months fell 9.4% to ¥16.35 billion. On 4 December 2026 the company agreed to buy 99.17% of 南京镭芯光电 (Nanjing Leixin Optoelectronics), an IDM maker of CW-DFB laser chips used as light sources in 800G and 1.6T silicon-photonics modules, for ¥8.43 billion in cash; the target had revenue of ¥141 million and a net loss of ¥14 million in January–September 2026. The Shanghai Stock Exchange sent an inquiry letter the same day about the price, the target's valuation (which rose about fivefold in 2026 funding rounds) and the cash burden, and on 19 December the company postponed its reply, saying the parties were revising the deal terms."
       what_it_designs: "CMOS image sensors for smartphones, cars (the company claims the world's largest share in automotive CIS), security, medical and machine vision, plus display driver and touch-display chips and analog/power chips."
     sources:
       - url: "http://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF"
@@ -648,6 +660,15 @@ design_firms:
         title: "上海韦尔半导体股份有限公司首次公开发行股票招股说明书（申报稿） (东方财富 filing mirror)"
         date: "2017-03-16"
 
+      - url: "http://static.cninfo.com.cn/finalpage/2026-12-05/1225708573.PDF"
+        title: "豪威集团关于拟收购南京镭芯光电股份有限公司的公告 (巨潮资讯)"
+        date: "2026-12-05"
+      - url: "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710264.PDF"
+        title: "豪威集团关于收到上海证券交易所关于购买资产相关事项的监管问询函的公告 (巨潮资讯)"
+        date: "2026-12-05"
+      - url: "http://static.cninfo.com.cn/finalpage/2026-12-19/1225733191.PDF"
+        title: "豪威集团关于延期回复上海证券交易所监管问询函的公告 (巨潮资讯)"
+        date: "2026-12-19"
   - id: goodix-technology
     name_en: "Goodix Technology"
     name_zh: "深圳市汇顶科技股份有限公司"
@@ -843,9 +864,9 @@ design_firms:
       ip_ownership: "Pixel, readout and LOFIC HDR technologies are in-house, with no licensed sensor cores."
       design_completeness: "Full product families taped out and shipping across four end-markets (monthly CIS shipments reached 200 million units in December 2025, per the FY2025 report)."
       market_readiness: "Global leader in security CIS by 2024 shipments (TSR) with ¥90.31亿 FY2025 revenue and ¥10.01亿 net profit."
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "STAR-listed (688213) fabless CIS designer. TSR data cited in its FY2025 report rank it first globally by security-camera CIS shipments in 2024, fifth in smartphone CIS and fourth in automotive CIS. FY2025 revenue was ¥90.31亿 (+51.3%) and net profit ¥10.01亿 (+154.9%); smartphone sales were ¥46.75亿 and automotive ¥11.22亿 (+113.0%). Growth slowed in 2026. In H1, smartphone revenue rose only 1.2% to ¥17.51亿, while security/AIoT grew 45.6% to ¥17.18亿 and automotive 28.6% to ¥6.36亿. For January–September 2026, revenue was ¥75.61亿 (+19.7%) and net profit ¥8.40亿 (+20.1%). In October 2026 it completed a ¥32.0亿 private placement (36,760,482 shares at ¥87.05), with the proceeds earmarked for high-performance CIS, automotive CIS and AI-vision/edge-ASIC projects, a bid to grow beyond sensors. On 22 November 2026 it announced a ¥15亿 cash injection, funded by long-term bank loans, for 5.588% of 武汉楚兴技术有限公司, a loss-making CIS wafer foundry still ramping capacity (H1 2026 revenue ¥2.87亿, net loss ¥14.44亿; pre-money valuation ¥253.43亿), to secure upstream foundry capacity; the agreement had not been signed at announcement. Shareholders approved a ¥5–10亿 buyback for cancellation on 18 December 2026."
+      significance: "STAR-listed (688213) fabless CIS designer. TSR data cited in its FY2025 report rank it first globally by security-camera CIS shipments in 2024, fifth in smartphone CIS and fourth in automotive CIS. FY2025 revenue was ¥90.31亿 (+51.3%) and net profit ¥10.01亿 (+154.9%); smartphone sales were ¥46.75亿 and automotive ¥11.22亿 (+113.0%). Growth slowed in 2026. In H1, smartphone revenue rose only 1.2% to ¥17.51亿, while security/AIoT grew 45.6% to ¥17.18亿 and automotive 28.6% to ¥6.36亿. For January–September 2026, revenue was ¥75.61亿 (+19.7%) and net profit ¥8.40亿 (+20.1%). In October 2026 it completed a ¥32.0亿 private placement (36,760,482 shares at ¥87.05), with the proceeds earmarked for high-performance CIS, automotive CIS and AI-vision/edge-ASIC projects, a bid to grow beyond sensors. On 22 November 2026 it announced a ¥15亿 cash injection, funded by long-term bank loans, for 5.588% of 武汉楚兴技术有限公司, a loss-making CIS wafer foundry still ramping capacity (H1 2026 revenue ¥2.87亿, net loss ¥14.44亿; pre-money valuation ¥253.43亿), to secure upstream foundry capacity; the agreement had not been signed at announcement. Shareholders approved a ¥5–10亿 buyback for cancellation on 18 December 2026. In December 2026 it said cumulative automotive CIS shipments had passed 100 million since its first car-grade sensor in 2021, citing TSR data that ranked it second globally by automotive CIS shipments in 2025."
       what_it_designs: "CMOS image sensors from 1MP to 200MP for security/AIoT, smartphones, automotive (1–8MP AT series), drones and machine vision, plus emerging AI-vision and edge-ASIC products."
     sources:
       - url: "http://static.cninfo.com.cn/finalpage/2026-10-28/1225631523.PDF"
@@ -866,6 +887,9 @@ design_firms:
       - url: "https://pdf.dfcfw.com/pdf/H2_AN202612181832879064_1.pdf"
         title: "思特威2026年第二次临时股东会决议公告 (2026-069, via 东方财富)"
         date: "2026-12-18"
+      - url: "https://www.smartsenstech.com/en/page?id=434"
+        title: "累计出货1亿颗！思特威车载CMOS图像传感器迎来里程碑式跨越 (SmartSens)"
+        date: "2026-12-17"
   - id: galaxycore
     name_en: "GalaxyCore Inc."
     name_zh: "格科微有限公司"
@@ -1098,9 +1122,9 @@ design_firms:
       ip_ownership: "Own analog and mixed-signal designs across 1,700+ models; no licensed compute cores central to the product line."
       design_completeness: "Full product families taped out and sold in volume (close to 5.7 billion units in 2025), all on mature nodes."
       market_readiness: "Volume production with material revenue (¥28.54亿 FY2025), though 2026 profit has fallen sharply."
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price. FY2025 revenue was ¥28.54亿 (-2.7%), but attributable net profit rose 24.4% as gross margin improved about 5 points on mix. 2026 has been harder: H1 profit fell sharply as memory-driven smartphone cost inflation hit customers, and for January–September revenue was ¥21.17亿 with attributable net profit ¥1.07亿 (Q3: revenue ¥7.66亿, net profit ¥1,243万). The ¥19.01亿 convertible bond issued on 22 January 2026 funds the move into automotive and industrial parts; in August the board declined to reset the conversion price after the downward-revision clause triggered. On 23 November 2026 the board approved a restructuring plan (预案) to buy 100% of power-management IC maker 钰泰半导体 from 34 holders, SGMicro among them, for new shares (issue price ¥43.69) plus cash, with matching fund-raising from up to 35 investors; audit and valuation are unfinished, so the price is not set, and 2026–28 performance commitments are still to be agreed. Trading resumed on 24 November. The deal would fill Awinic's gap in power management; 钰泰 has more than 700 parts on sale."
+      significance: "A volume-first Chinese consumer-analog house, where import substitution is largely done and the contest is now on price. FY2025 revenue was ¥28.54亿 (-2.7%), but attributable net profit rose 24.4% as gross margin improved about 5 points on mix. 2026 has been harder: H1 profit fell sharply as memory-driven smartphone cost inflation hit customers, and for January–September revenue was ¥21.17亿 with attributable net profit ¥1.07亿 (Q3: revenue ¥7.66亿, net profit ¥1,243万). The ¥19.01亿 convertible bond issued on 22 January 2026 funds the move into automotive and industrial parts; in August the board declined to reset the conversion price after the downward-revision clause triggered. On 23 November 2026 the board approved a restructuring plan (预案) to buy 100% of power-management IC maker 钰泰半导体 from 34 holders, SGMicro among them, for new shares (issue price ¥43.69) plus cash, with matching fund-raising from up to 35 investors; audit and valuation are unfinished, so the price is not set, and 2026–28 performance commitments are still to be agreed. Trading resumed on 24 November. The deal would fill Awinic's gap in power management; 钰泰 has more than 700 parts on sale. On 4 December 2026 it agreed to pay ¥1.07亿 for a further 30.71% of 合肥乘翎微电子, a loss-making start-up making DDR5 memory power chips and integrated voltage regulators (IVR) for AI processors. The deal lifts its stake to 53.52%, making 乘翎微 a consolidated subsidiary."
       what_it_designs: "Audio amplifiers, haptic drivers, power management, signal-chain and RF front-end analog for smartphones, AI glasses and wearables, with growing automotive (ambient-light LIN SoC, UWB switch) and industrial lines."
     sources:
       - url: "https://static.cninfo.com.cn/finalpage/2026-04-10/1225090195.PDF"
@@ -1118,6 +1142,9 @@ design_firms:
       - url: "http://static.cninfo.com.cn/finalpage/2026-11-23/1225684628.PDF"
         title: "圣邦股份关于签署附条件生效的《发行股份及支付现金购买资产协议》的公告 (巨潮资讯)"
         date: "2026-11-23"
+      - url: "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709355.PDF"
+        title: "艾为电子 关于购买合肥乘翎微电子有限公司部分股权的公告 (cninfo)"
+        date: "2026-12-04"
   - id: 3peak
     name_en: "3PEAK Inc."
     name_zh: "思瑞浦微电子科技（苏州）股份有限公司"
@@ -1231,9 +1258,9 @@ design_firms:
       ip_ownership: "Self-developed GPU architecture and MXMACA software stack; no licensed GPU cores reported."
       design_completeness: "Several full GPU products taped out and shipped (C500, C600 in mass production); next generation C700 not yet taped out."
       market_readiness: "Volume production with material revenue: ¥28.24亿 in the first nine months of 2026 and two consecutive quarters of ex-items profit."
-    last_verified: "2026-11-26"
+    last_verified: "2026-12-22"
     narrative:
-      significance: "One of the four domestic GPU start-ups that listed in the 2025–26 wave. Its STAR IPO on 17 December 2025 raised about ¥41.97亿 at ¥104.66 a share and the stock closed up 692.95% on day one. FY2025 revenue was ¥16.44亿 (+121.3%) with a net loss of ¥7.89亿. 2026 brought the turn: January–September revenue reached ¥28.24亿 (+128.5%) and attributable net profit ¥6.39亿, with profit excluding non-recurring items of ¥2.59亿. Q3 alone brought revenue of ¥15.0亿, more than all of H1, and ex-items profit of ¥3.08亿, the second straight quarter of ex-items profit (Q2: about ¥0.54亿). Earlier in the year headline profit had leaned on fair-value gains, so the Q3 ex-items figure is the more meaningful signal. A board resolution of 12 June 2026 approved a plan to issue up to 5% new H shares in Hong Kong; no HKEX filing had been found by late November."
+      significance: "One of the four domestic GPU start-ups that listed in the 2025–26 wave. Its STAR IPO on 17 December 2025 raised about ¥41.97亿 at ¥104.66 a share and the stock closed up 692.95% on day one. FY2025 revenue was ¥16.44亿 (+121.3%) with a net loss of ¥7.89亿. 2026 brought the turn: January–September revenue reached ¥28.24亿 (+128.5%) and attributable net profit ¥6.39亿, with profit excluding non-recurring items of ¥2.59亿. Q3 alone brought revenue of ¥15.0亿, more than all of H1, and ex-items profit of ¥3.08亿, the second straight quarter of ex-items profit (Q2: about ¥0.54亿). Earlier in the year headline profit had leaned on fair-value gains, so the Q3 ex-items figure is the more meaningful signal. A board resolution of 12 June 2026 approved a plan to issue up to 5% new H shares in Hong Kong; no HKEX filing had been found by late November. On 10 December 2026 the board approved a buyback of ¥1–2亿 at up to ¥668 a share for an employee share plan or equity incentives, backed by an ICBC commitment of up to ¥1.8亿 in special buyback loans; the chairman, 陈维良, had proposed it on 28 October."
       what_it_designs: "Data-centre GPGPU chips and cards (曦云C training/inference, 曦思N inference, 曦索X scientific compute), 曦景S supernode systems, MetaXLink interconnect and the MXMACA software stack. The 曦云C600, built on a fully domestic supply chain, entered mass production in May 2026; its successor C700 had core design and functional verification largely complete as of September 2026, with tape-out still ahead."
     sources:
       - url: "https://pdf.dfcfw.com/pdf/H2_AN202510181764072252_1.pdf"
@@ -1252,6 +1279,9 @@ design_firms:
         title: "沐曦股份前三季度营收翻倍扣非扭亏 系统级算力布局加速完善 (智通财经 via 同花顺)"
         date: "2026-10-30"
 
+      - url: "https://pdf.dfcfw.com/pdf/H2_AN202612161832793431_1.pdf"
+        title: "沐曦股份 关于以集中竞价交易方式回购股份的回购报告书 (公告编号 2026-054; SSE filing, eastmoney mirror)"
+        date: "2026-12-16"
   - id: iluvatar
     name_en: "Shanghai Iluvatar CoreX Semiconductor"
     name_zh: "上海天数智芯半导体股份有限公司"

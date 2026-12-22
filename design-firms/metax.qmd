@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-One of the four domestic GPU start-ups that listed in the 2025–26 wave. Its STAR IPO on 17 December 2025 raised about ¥41.97亿 at ¥104.66 a share and the stock closed up 692.95% on day one. FY2025 revenue was ¥16.44亿 (+121.3%) with a net loss of ¥7.89亿. 2026 brought the turn: January–September revenue reached ¥28.24亿 (+128.5%) and attributable net profit ¥6.39亿, with profit excluding non-recurring items of ¥2.59亿. Q3 alone brought revenue of ¥15.0亿, more than all of H1, and ex-items profit of ¥3.08亿, the second straight quarter of ex-items profit (Q2: about ¥0.54亿). Earlier in the year headline profit had leaned on fair-value gains, so the Q3 ex-items figure is the more meaningful signal. A board resolution of 12 June 2026 approved a plan to issue up to 5% new H shares in Hong Kong; no HKEX filing had been found by late November.
+One of the four domestic GPU start-ups that listed in the 2025–26 wave. Its STAR IPO on 17 December 2025 raised about ¥41.97亿 at ¥104.66 a share and the stock closed up 692.95% on day one. FY2025 revenue was ¥16.44亿 (+121.3%) with a net loss of ¥7.89亿. 2026 brought the turn: January–September revenue reached ¥28.24亿 (+128.5%) and attributable net profit ¥6.39亿, with profit excluding non-recurring items of ¥2.59亿. Q3 alone brought revenue of ¥15.0亿, more than all of H1, and ex-items profit of ¥3.08亿, the second straight quarter of ex-items profit (Q2: about ¥0.54亿). Earlier in the year headline profit had leaned on fair-value gains, so the Q3 ex-items figure is the more meaningful signal. A board resolution of 12 June 2026 approved a plan to issue up to 5% new H shares in Hong Kong; no HKEX filing had been found by late November. On 10 December 2026 the board approved a buyback of ¥1–2亿 at up to ¥668 a share for an employee share plan or equity incentives, backed by an ICBC commitment of up to ¥1.8亿 in special buyback loans; the chairman, 陈维良, had proposed it on 28 October.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Data-centre GPGPU chips and cards (曦云C training/inference, 曦思N inference
 | **Node Sophistication** | C500 N7-equivalent + HBM2e; C600 domestic advanced node + HBM; C700 targeting ~H100-level (per company statements relayed by 21经济, exact node undisclosed) |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (5 sources) |
+| **Last Verified** | 22 Dec 2026 (6 sources) |
 
 ### Design Scores
 
@@ -74,6 +74,7 @@ Listed on the Shanghai Stock Exchange (688802.SH). Figures from the company's fi
 - [沐曦股份上市后首份年报：营收与GPU销量翻倍增长下 净亏损收窄至7.89亿元 (财联社)](https://www.cls.cn/detail/2326549) (27 Mar 2026)
 - [沐曦股份商业化拐点初现 (经济参考报 via 同花顺)](https://stock.10jqka.com.cn/20260921/c680106722.shtml) (21 Sep 2026)
 - [沐曦股份前三季度营收翻倍扣非扭亏 系统级算力布局加速完善 (智通财经 via 同花顺)](https://news.10jqka.com.cn/20261030/c681306253.shtml) (30 Oct 2026)
+- [沐曦股份 关于以集中竞价交易方式回购股份的回购报告书 (公告编号 2026-054; SSE filing, eastmoney mirror)](https://pdf.dfcfw.com/pdf/H2_AN202612161832793431_1.pdf) (16 Dec 2026)
 
 ---
 

@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-STAR-listed (688213) fabless CIS designer. TSR data cited in its FY2025 report rank it first globally by security-camera CIS shipments in 2024, fifth in smartphone CIS and fourth in automotive CIS. FY2025 revenue was ¥90.31亿 (+51.3%) and net profit ¥10.01亿 (+154.9%); smartphone sales were ¥46.75亿 and automotive ¥11.22亿 (+113.0%). Growth slowed in 2026. In H1, smartphone revenue rose only 1.2% to ¥17.51亿, while security/AIoT grew 45.6% to ¥17.18亿 and automotive 28.6% to ¥6.36亿. For January–September 2026, revenue was ¥75.61亿 (+19.7%) and net profit ¥8.40亿 (+20.1%). In October 2026 it completed a ¥32.0亿 private placement (36,760,482 shares at ¥87.05), with the proceeds earmarked for high-performance CIS, automotive CIS and AI-vision/edge-ASIC projects, a bid to grow beyond sensors. On 22 November 2026 it announced a ¥15亿 cash injection, funded by long-term bank loans, for 5.588% of 武汉楚兴技术有限公司, a loss-making CIS wafer foundry still ramping capacity (H1 2026 revenue ¥2.87亿, net loss ¥14.44亿; pre-money valuation ¥253.43亿), to secure upstream foundry capacity; the agreement had not been signed at announcement. Shareholders approved a ¥5–10亿 buyback for cancellation on 18 December 2026.
+STAR-listed (688213) fabless CIS designer. TSR data cited in its FY2025 report rank it first globally by security-camera CIS shipments in 2024, fifth in smartphone CIS and fourth in automotive CIS. FY2025 revenue was ¥90.31亿 (+51.3%) and net profit ¥10.01亿 (+154.9%); smartphone sales were ¥46.75亿 and automotive ¥11.22亿 (+113.0%). Growth slowed in 2026. In H1, smartphone revenue rose only 1.2% to ¥17.51亿, while security/AIoT grew 45.6% to ¥17.18亿 and automotive 28.6% to ¥6.36亿. For January–September 2026, revenue was ¥75.61亿 (+19.7%) and net profit ¥8.40亿 (+20.1%). In October 2026 it completed a ¥32.0亿 private placement (36,760,482 shares at ¥87.05), with the proceeds earmarked for high-performance CIS, automotive CIS and AI-vision/edge-ASIC projects, a bid to grow beyond sensors. On 22 November 2026 it announced a ¥15亿 cash injection, funded by long-term bank loans, for 5.588% of 武汉楚兴技术有限公司, a loss-making CIS wafer foundry still ramping capacity (H1 2026 revenue ¥2.87亿, net loss ¥14.44亿; pre-money valuation ¥253.43亿), to secure upstream foundry capacity; the agreement had not been signed at announcement. Shareholders approved a ¥5–10亿 buyback for cancellation on 18 December 2026. In December 2026 it said cumulative automotive CIS shipments had passed 100 million since its first car-grade sensor in 2021, citing TSR data that ranked it second globally by automotive CIS shipments in 2025.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ CMOS image sensors from 1MP to 200MP for security/AIoT, smartphones, automotive 
 | **Node Sophistication** | Specialty CIS processes including stacked BSI; 50MP flagship sensors (SC585XS/SC595XS/SC5A5XS, pixels up to 1.6µm), a 200MP 0.61µm sensor (SCC80XS, October 2025) and the SCC62HS 200MP sensor on its domestic stacked-BSI platform (H1 2026); the company says its high-end products have a fully domestic production flow; nm not disclosed |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 21 Dec 2026 (6 sources) |
+| **Last Verified** | 22 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -75,6 +75,7 @@ Listed on the Shanghai Stock Exchange (688213.SH). Figures from the company's fi
 - [思特威关于2026年度向特定对象发行股票发行结果暨股本变动公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-14/1225603719.PDF) (14 Oct 2026)
 - [思特威拟15亿元增资武汉楚兴 (每日经济新闻)](https://www.mrjjxw.com/articles/2026-11-22/4655184.html) (22 Nov 2026)
 - [思特威2026年第二次临时股东会决议公告 (2026-069, via 东方财富)](https://pdf.dfcfw.com/pdf/H2_AN202612181832879064_1.pdf) (18 Dec 2026)
+- [累计出货1亿颗！思特威车载CMOS图像传感器迎来里程碑式跨越 (SmartSens)](https://www.smartsenstech.com/en/page?id=434) (17 Dec 2026)
 
 ---
 

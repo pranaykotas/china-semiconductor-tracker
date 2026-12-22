@@ -57,7 +57,7 @@ Listed on ChiNext on 13 October 2026 (301660) as the board's first wafer fab and
 
 - **Sep 2019** — Phase 1 enters production, ~18 months after groundbreaking
 - **Dec 2024** — Phase 3 (second fab, ¥16.25 billion, +40,000 wafers/month) line activated
-- **Jan 2026** — Phase 4 (¥25.2 billion, 480,000 wafers/year mixed-signal, nodes roadmap to 65-22nm) formally started
+- **Jan 2026** — Phase 4 (¥25.2 billion, 480,000 wafers/year mixed-signal, nodes roadmap to 65-22nm) formally started; completion targeted for end-2029
 - **Jun 2026** — ChiNext IPO approved by listing committee — first pre-profit wafer fab on the board
 - **Aug 2026** — CSRC registration approval received for the IPO (planned raise ¥7.5 billion)
 - **Oct 2026** — Lists on the Shenzhen ChiNext board (301660) at ¥12.01 a share, the board's first wafer-fab listing; 512.6 million new shares (about ¥6.16 billion gross before any over-allotment). Shares close the first day up 223%
@@ -71,6 +71,7 @@ Listed on ChiNext on 13 October 2026 (301660) as the board's first wafer fab and
 - [粤芯半导体首次公开发行股票并在创业板上市之上市公告书 (listing announcement; Eastmoney mirror of exchange filing)](https://pdf.dfcfw.com/pdf/H2_AN202610111830335784_1.pdf) (12 Oct 2026)
 - [广州“第一芯”上市 创业板迎来首家晶圆制造企业 (21世纪经济报道 via Eastmoney)](https://finance.eastmoney.com/a/202610143894575550.html) (14 Oct 2026)
 - [粤芯半导体：拟通过全资子公司向粤芯四期增资不超22.5亿元 (证券市场周刊)](https://static.weeklyonstock.com/26/1215/AKX26121523521963017.html) (15 Dec 2026)
+- [总投资252亿元 粤芯半导体四期项目启动 (证券时报)](https://stcn.com/article/detail/3606648.html) (22 Jan 2026)
 
 ---
 

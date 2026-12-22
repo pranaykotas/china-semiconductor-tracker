@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tianjin Binhai New Area government and the Tianjin Advanced Technology Research Institute; headquartered in the Binhai High-tech Zone. BIS added 'Tianjin Phytium Information Technology' to the Entity List effective 8 April 2021 (86 FR 18437, published 9 April 2021) for procuring US-origin items for activities contrary to US national security interests, alongside Sunway and four national supercomputing centres. The company had started moving its designs to domestic fabrication in 2018. It is unlisted and does not publish revenue; at its 12th-anniversary briefing (21 August 2026) it reported cumulative R&D spending above ¥6 billion, more than 20 chips in volume production and cumulative CPU sales above 15 million units (10 million took ten years, the next 5 million eighteen months). CNR reports a plan to list on the STAR Market, but no CSRC tutoring filing or exchange application was found.
+Registered on 21 August 2014 in Tianjin as 天津飞腾信息技术有限公司 (renamed 飞腾信息技术有限公司 in April 2021), with backing from China Electronics Corporation (CEC), the Tianjin Binhai New Area government and the Tianjin Advanced Technology Research Institute; headquartered in the Binhai High-tech Zone. BIS added 'Tianjin Phytium Information Technology' to the Entity List effective 8 April 2021 (86 FR 18437, published 9 April 2021) for procuring US-origin items for activities contrary to US national security interests, alongside Sunway and four national supercomputing centres. The company had started moving its designs to domestic fabrication in 2018. It is unlisted and does not publish revenue; at its 12th-anniversary briefing (21 August 2026) it reported cumulative R&D spending above ¥6 billion, more than 20 chips in volume production and cumulative CPU sales above 15 million units (10 million took ten years, the next 5 million eighteen months). CNR reports a plan to list on the STAR Market, but no CSRC tutoring filing or exchange application was found. In December 2026 Phytium announced that shipments of its Tengrui D3000M desktop/laptop CPU had passed one million, with more than 80 PC makers (including China Great Wall and Lenovo Kaitian) building machines on it for ministry procurement, according to CNR (17 December 2026).
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses P
 | **Node Sophistication** | Not disclosed; since 2018 Phytium has designed for domestic (境内) processes: the D2000 desktop CPU (volume from end-2020) and the S5000C server CPU (July 2023) are described as fully domestically manufactured |
 | **Listing Stage** | Unlisted |
 | **Entity List** | Yes — US Commerce BIS |
-| **Last Verified** | 26 Nov 2026 (6 sources) |
+| **Last Verified** | 22 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -60,6 +60,7 @@ ARM-compatible CPUs built on in-house cores (the 80-core Tengyun S5000C-E uses P
 - [十二载'芯长征'突围：飞腾跑出国产算力市场加速度 (央广财经, via 东方财富)](https://finance.eastmoney.com/a/202608223850208834.html) (22 Aug 2026)
 - [国产芯片由'可用'迈向'好用' 飞腾腾锐D3000M走进千行百业 (科技日报)](https://www.stdaily.com/web/gdxw/2026-10/12/content_594301.html) (12 Oct 2026)
 - [Second Quarter 2026 SPEC Cloud IaaS 2018 Results (SPEC)](https://ftp.spec.org/cloud_iaas2018/results/res2026q2)
+- [飞腾腾锐D3000M出货量突破100万片 (央广财经, via 同花顺)](http://news.10jqka.com.cn/20261217/c682993867.shtml) (17 Dec 2026)
 
 ---
 

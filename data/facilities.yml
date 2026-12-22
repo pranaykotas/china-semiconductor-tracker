@@ -1269,6 +1269,8 @@ facilities:
         event: "Entity formally renamed to reflect full SK Hynix ownership, ending Intel's fab presence in China"
       - date: "2026-10-15"
         event: "Reuters reports SK hynix plans to install equipment in the unused Mod B section of Dalian subject to US approval, while saying it is not seeking to expand capacity; the 2027 US authorisation had not been issued"
+      - date: "2026-12-04"
+        event: "Reuters reports Solidigm has dropped its planned ~$45 billion NAND fab project in New York, which it had made conditional on US approval of extra tools for Dalian; the extra Dalian licences had still not been granted (Solidigm says no decision on any specific course of action has been made)"
       - date: "2026-12-15"
         event: "Herald Business reports the 2026 annual US equipment approval for Dalian expires 31 December and the 2027 approval is still undecided; SK hynix is negotiating with Washington"
     complexity:
@@ -1300,6 +1302,9 @@ facilities:
       - url: "https://mbiz.heraldcorp.com/article/10969666"
         title: "헤럴드경제 (Herald Business) report on 2027 US equipment approvals for Samsung and SK hynix China fabs (title paraphrased; Korean original)"
         date: "2026-12-15"
+      - url: "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-say"
+        title: "SK hynix drops $45 billion NAND factory plan in upstate New York, sources say (Reuters via The Korea Times)"
+        date: "2026-12-04"
   - id: intel-chengdu
     name_en: "Intel Chengdu"
     name_zh: "英特尔产品（成都）有限公司"
@@ -1991,7 +1996,7 @@ facilities:
       - date: "2024-12-28"
         event: "Phase 3 (second fab, ¥16.25 billion, +40,000 wafers/month) line activated"
       - date: "2026-01-22"
-        event: "Phase 4 (¥25.2 billion, 480,000 wafers/year mixed-signal, nodes roadmap to 65-22nm) formally started"
+        event: "Phase 4 (¥25.2 billion, 480,000 wafers/year mixed-signal, nodes roadmap to 65-22nm) formally started; completion targeted for end-2029"
       - date: "2026-06-15"
         event: "ChiNext IPO approved by listing committee — first pre-profit wafer fab on the board"
       - date: "2026-08-28"
@@ -2029,6 +2034,9 @@ facilities:
       - url: "https://static.weeklyonstock.com/26/1215/AKX26121523521963017.html"
         title: "粤芯半导体：拟通过全资子公司向粤芯四期增资不超22.5亿元 (证券市场周刊)"
         date: "2026-12-15"
+      - url: "https://stcn.com/article/detail/3606648.html"
+        title: "总投资252亿元 粤芯半导体四期项目启动 (证券时报)"
+        date: "2026-01-22"
   - id: unitednova-shaoxing
     name_en: "United Nova Technology (Shaoxing)"
     name_zh: "芯联集成电路制造股份有限公司"

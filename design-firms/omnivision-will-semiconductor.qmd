@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501). It bought Beijing OmniVision, the Chinese consortium vehicle that had taken US-based OmniVision Technologies private in 2016, completing the deal in 2019. The company renamed itself 豪威集成电路（集团）股份有限公司 in June 2025 and listed H shares in Hong Kong on 12 January 2026 (0501.HK; 50.7 million shares at HK$104.80, about HK$5.32 billion gross). FY2025 revenue was ¥28.85 billion (+12.1%) and net profit ¥4.05 billion (+21.7%); image sensors brought in ¥21.2 billion, and about ¥4.9 billion came from low-margin chip distribution. 2026 has been weaker: H1 revenue was flat at ¥14.02 billion (+0.5%) with net profit down 39.9% to ¥1.22 billion, and January–September revenue was ¥22.15 billion (+1.7%) with net profit down 28.4% to ¥2.30 billion. Q3 showed some recovery (revenue ¥8.12 billion, +3.8%; net profit ¥1.08 billion, up 50.5% on Q2). Design-business revenue for the nine months fell 9.4% to ¥16.35 billion.
+Founded on 15 May 2007 in Shanghai as 上海韦尔半导体股份有限公司 (Will Semiconductor) by Yu Renrong and Ma Jianqiu, listed in Shanghai on 4 May 2017 (603501). It bought Beijing OmniVision, the Chinese consortium vehicle that had taken US-based OmniVision Technologies private in 2016, completing the deal in 2019. The company renamed itself 豪威集成电路（集团）股份有限公司 in June 2025 and listed H shares in Hong Kong on 12 January 2026 (0501.HK; 50.7 million shares at HK$104.80, about HK$5.32 billion gross). FY2025 revenue was ¥28.85 billion (+12.1%) and net profit ¥4.05 billion (+21.7%); image sensors brought in ¥21.2 billion, and about ¥4.9 billion came from low-margin chip distribution. 2026 has been weaker: H1 revenue was flat at ¥14.02 billion (+0.5%) with net profit down 39.9% to ¥1.22 billion, and January–September revenue was ¥22.15 billion (+1.7%) with net profit down 28.4% to ¥2.30 billion. Q3 showed some recovery (revenue ¥8.12 billion, +3.8%; net profit ¥1.08 billion, up 50.5% on Q2). Design-business revenue for the nine months fell 9.4% to ¥16.35 billion. On 4 December 2026 the company agreed to buy 99.17% of 南京镭芯光电 (Nanjing Leixin Optoelectronics), an IDM maker of CW-DFB laser chips used as light sources in 800G and 1.6T silicon-photonics modules, for ¥8.43 billion in cash; the target had revenue of ¥141 million and a net loss of ¥14 million in January–September 2026. The Shanghai Stock Exchange sent an inquiry letter the same day about the price, the target's valuation (which rose about fivefold in 2026 funding rounds) and the cash burden, and on 19 December the company postponed its reply, saying the parties were revising the deal terms.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ CMOS image sensors for smartphones, cars (the company claims the world's largest
 | **Node Sophistication** | Not disclosed |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (4 sources) |
+| **Last Verified** | 22 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -73,6 +73,9 @@ Listed on the Shanghai Stock Exchange (603501.SH). Figures from the company's fi
 - [豪威集团2026年半年度报告摘要 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-08-25/1225498539.PDF) (25 Aug 2026)
 - [豪威集团2026年第三季度报告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-10-29/1225637015.PDF) (29 Oct 2026)
 - [上海韦尔半导体股份有限公司首次公开发行股票招股说明书（申报稿） (东方财富 filing mirror)](https://pdf.dfcfw.com/pdf/H2_AN201703160412950988_1.PDF) (16 Mar 2017)
+- [豪威集团关于拟收购南京镭芯光电股份有限公司的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-12-05/1225708573.PDF) (05 Dec 2026)
+- [豪威集团关于收到上海证券交易所关于购买资产相关事项的监管问询函的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-12-05/1225710264.PDF) (05 Dec 2026)
+- [豪威集团关于延期回复上海证券交易所监管问询函的公告 (巨潮资讯)](http://static.cninfo.com.cn/finalpage/2026-12-19/1225733191.PDF) (19 Dec 2026)
 
 ---
 

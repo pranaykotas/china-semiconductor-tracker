@@ -16,7 +16,7 @@ format:
 
 ::: {.callout-tip}
 ## Why This Matters
-Black Sesame International Holding Limited was incorporated in the Cayman Islands on 15 July 2016 and runs its operations from Hongshan District, Wuhan. It listed on the Hong Kong Stock Exchange on 8 August 2024 (2533.HK, HK$28 a share, about HK$1.04 billion raised) and competes with Horizon Robotics in automotive AI chips. FY2025 revenue was ¥822.3 million (+73.4%), gross profit ¥337.1 million and the attributable loss ¥1.42 billion (adjusted net loss ¥1.08 billion), per the 2025 annual report. H1 2026 revenue rose 81.3% to ¥458.5 million, gross margin rose from 24.8% to 49.5% and chip shipments passed 6 million units, but the period loss was ¥770.3 million against ¥762.4 million a year earlier (interim results, 31 August 2026). Growth has not yet turned into profit.
+Black Sesame International Holding Limited was incorporated in the Cayman Islands on 15 July 2016 and runs its operations from Hongshan District, Wuhan. It listed on the Hong Kong Stock Exchange on 8 August 2024 (2533.HK, HK$28 a share, about HK$1.04 billion raised) and competes with Horizon Robotics in automotive AI chips. FY2025 revenue was ¥822.3 million (+73.4%), gross profit ¥337.1 million and the attributable loss ¥1.42 billion (adjusted net loss ¥1.08 billion), per the 2025 annual report. H1 2026 revenue rose 81.3% to ¥458.5 million, gross margin rose from 24.8% to 49.5% and chip shipments passed 6 million units, but the period loss was ¥770.3 million against ¥762.4 million a year earlier (interim results, 31 August 2026). Growth has not yet turned into profit. After new US semiconductor export rules took effect on 19 November 2026, the company said (7 December 2026) that the Huashan A2000 had received a BIS CCATS classification ruling at the end of 2025 that allows global sales without an export licence, and that shipments and customer schedules were unaffected; this is the company's own account, not a BIS publication.
 :::
 
 ## What does this firm design?
@@ -34,7 +34,7 @@ Automotive-grade computing SoCs and the software stacks that go with them: the H
 | **Node Sophistication** | 7nm (Huashan A2000, taped out January 2025; cleared US Commerce/Defense review in January 2026 for global sale, per TrendForce citing ijiwei) |
 | **Listing Stage** | Listed |
 | **Entity List** | No |
-| **Last Verified** | 26 Nov 2026 (5 sources) |
+| **Last Verified** | 22 Dec 2026 (7 sources) |
 
 ### Design Scores
 
@@ -74,6 +74,8 @@ Listed on the HKEX (2533.HK). Figures from the company's filings, in renminbi. R
 - [智能车AI芯片第一股上市 (界面新闻)](https://www.jiemian.com/article/11531065.html) (08 Aug 2024)
 - [US reportedly clears China's Black Sesame Huashan A2000 auto chip for global launch (TrendForce)](https://www.trendforce.com/news/2026/01/06/news-us-reportedly-clears-chinas-black-sesame-huashan-a2000-auto-chip-for-global-launch/) (06 Jan 2026)
 - [黑芝麻智能(02533.HK)：完成亿智电子收购 (东吴证券研报，格隆汇)](https://m.gelonghui.com/news/5270621) (16 Jul 2026)
+- [黑芝麻智能：华山A2000已取得美国BIS的CCATS分类裁定，正在加速客户项目的量产适配 (财闻)](https://www.caiwennews.com/article/1738031.shtml) (07 Dec 2026)
+- [黑芝麻智能称华山A2000智驾芯片已获BIS分类裁定，出货及客户排期正常推进 (网通社/凤凰网汽车)](https://auto.ifeng.com/c/8yfVoLmHJ5u) (07 Dec 2026)
 
 ---
 
