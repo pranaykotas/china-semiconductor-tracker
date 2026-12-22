@@ -172,7 +172,7 @@ ggplot(pts, aes(x = rd_int, y = growth)) +
   theme(panel.grid.minor = element_blank(), legend.position = "top")
 ```
 
-`r hi <- pts$rd_int >= 50; sum(hi)` listed designers spent half or more of their FY2025 revenue on R&D, nearly all of them makers of AI accelerators, GPUs, CPUs or FPGAs, or EDA vendors; their median revenue growth in the latest period was `r round(median(pts$growth[hi]))`%, against `r round(median(pts$growth[!hi]))`% for the other `r sum(!hi)`. `r sum(fin$net_profit[fin$tracker == "design" & fin$period == "FY2025" & fin$id %in% pts$id[hi]] < 0)` of them made a loss in FY2025, which their listings now fund. Figures are from company filings; R&D is the amount expensed, and the latest interim period is January–September for A shares and January–June for Hong Kong listings.
+`r hi <- pts$rd_int >= 50; sum(hi)` listed designers spent half or more of their FY2025 revenue on R&D, nearly all of them makers of AI accelerators, GPUs, CPUs or FPGAs, or EDA vendors; their median revenue growth in the latest period was `r round(median(pts$growth[hi]))`%, against `r round(median(pts$growth[!hi]))`% for the other `r sum(!hi)`. `r sum(fin$net_profit[fin$tracker == "design" & fin$period == "FY2025" & fin$id %in% pts$id[hi]] < 0)` of them made a loss in FY2025, which their listings now fund. `r sum(firms$pre_profit_listing)` of the `r sum(firms$listing_stage %in% "Listed")` listed firms were loss-making in the last full year before they listed, all but `r sum(firms$pre_profit_listing & format(firms$listed_date, "%Y") < "2024")` of them since 2024; China's STAR Market and ChiNext and the Hong Kong exchange allow such listings, while the Shanghai and Shenzhen main boards require profits. Such firms are marked "Listed (pre-profit)" in the table below. Figures are from company filings; R&D is the amount expensed, and the latest interim period is January–September for A shares and January–June for Hong Kong listings.
 
 ## All Design Firms
 
@@ -182,7 +182,9 @@ table_data <- firms %>%
   mutate(
     Name = paste0('<a href="design-firms/', id, '.html">', name_en, '</a>'),
     Category = factor(category, levels = design_categories_present),
-    Stage = factor(listing_stage, levels = c("Unlisted", "Tutoring filed", "Application filed", "Listed")),
+    Stage = factor(ifelse(listing_stage %in% "Listed" & pre_profit_listing, "Listed (pre-profit)", listing_stage),
+                   levels = c("Unlisted", "Tutoring filed", "Application filed", "Listed", "Listed (pre-profit)")),
+    Listed = format(listed_date, "%Y-%m-%d"),
     Designation = factor(
       ifelse(entity_list_flagged, designation_label(entity_list_name), "No"),
       levels = c("No", "Entity List (BIS)", "Entity List · FN4", "DoD 1260H")
@@ -191,7 +193,7 @@ table_data <- firms %>%
     Progress = mapply(design_score_bar_html, progress, "Progress"),
     Location = paste0(city, ", ", province)
   ) %>%
-  select(Name, Category, Stage, Founded = founded, "Product Focus" = product_focus, Ambition, Progress, Location, Designation)
+  select(Name, Category, Stage, Listed, Founded = founded, "Product Focus" = product_focus, Ambition, Progress, Location, Designation)
 
 datatable(table_data, escape = FALSE, filter = list(position = "top", clear = TRUE), options = list(pageLength = 20, dom = "ftip", scrollX = TRUE), rownames = FALSE)
 ```

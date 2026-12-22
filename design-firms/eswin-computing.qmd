@@ -32,7 +32,7 @@ AMOLED display-driver chips (EPD8828, used in Honor phones) and OLED touch contr
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Display driver and touch (human-machine interaction) chips for smartphones and panels, plus RISC-V SoCs for multimedia, interconnect, automotive MCUs and edge AI computing (EIC77 series) |
 | **Node Sophistication** | Fabbed mainly at SMIC (its core foundry, per prospectus coverage); specific nodes not disclosed in sources opened |
-| **Listing Stage** | Listed |
+| **Listing Stage** | Listed on the HKEX Main Board, 9 October 2026 — **pre-profit listing** (net loss in the last full financial year before listing) |
 | **Entity List** | No |
 | **Last Verified** | 27 Nov 2026 (5 sources) |
 

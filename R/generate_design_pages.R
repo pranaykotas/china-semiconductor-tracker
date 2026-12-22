@@ -81,6 +81,11 @@ for (i in 1:nrow(firms)) {
   founded_text <- if (!is.na(f$founded)) as.character(f$founded) else "Unknown"
   entity_list_text <- if (isTRUE(f$entity_list_flagged)) paste0("Yes — ", f$entity_list_name) else "No"
   listing_text <- if (!is.na(f$listing_stage)) f$listing_stage else "Not recorded"
+  # Listed firms: board, date, and a pre-profit flag (net loss in the last full year before listing)
+  if (!is.na(f$listed_date)) {
+    listing_text <- paste0("Listed on the ", f$listing_board, ", ", paste(as.integer(format(f$listed_date, "%d")), format(f$listed_date, "%B %Y")),
+                           if (isTRUE(f$pre_profit_listing)) " — **pre-profit listing** (net loss in the last full financial year before listing)" else "")
+  }
 
   # Two scores (see design.qmd): Ambition = what the firm attempts; Progress = what it has delivered.
   # Each row shows the bar, the score and the two dimensions it averages.

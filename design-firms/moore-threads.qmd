@@ -32,7 +32,7 @@ Full-function GPUs for AI training and inference, graphics rendering and video, 
 | **Location** | Beijing, Beijing Municipality |
 | **Product Focus** | Consumer and data-center GPUs |
 | **Node Sophistication** | Designed for leading-edge nodes; fabrication access constrained by its Entity List status |
-| **Listing Stage** | Listed |
+| **Listing Stage** | Listed on the STAR Market, 5 December 2025 — **pre-profit listing** (net loss in the last full financial year before listing) |
 | **Entity List** | Yes — US Commerce BIS (Footnote 4 Foreign Direct Product Rule) |
 | **Last Verified** | 21 Dec 2026 (7 sources) |
 

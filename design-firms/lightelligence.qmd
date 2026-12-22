@@ -32,7 +32,7 @@ Two lines. Optical interconnect: LightSphere X, an optical-circuit-switched GPU 
 | **Location** | Shanghai, Shanghai Municipality |
 | **Product Focus** | Optoelectronic computing: silicon-photonics optical interconnect for GPU scale-up clusters (LightSphere X optical circuit switching, NPO and CPO engines) and photonic matrix-multiply accelerators (PACE 2, PACE 3 in development) |
 | **Node Sophistication** | Undisclosed; photonic chips use silicon-photonics processes where geometry matters less than device design; PACE 3 PIC returned from fabrication in 2026, 3.2T NPO PIC taped out |
-| **Listing Stage** | Listed |
+| **Listing Stage** | Listed on the HKEX Main Board, 28 April 2026 — **pre-profit listing** (net loss in the last full financial year before listing) |
 | **Entity List** | No |
 | **Last Verified** | 21 Dec 2026 (4 sources) |
 

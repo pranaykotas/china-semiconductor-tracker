@@ -26,6 +26,8 @@ FACILITY_CATEGORY = {"State-Backed", "Private", "JV", "Foreign-Invested"}
 FUNDING_SOURCE = {"Big Fund I", "Big Fund II", "Big Fund III", "Local Govt", "Private", "Foreign", "Not disclosed"}
 DESIGN_CATEGORY = {"Fabless", "State-Backed Design House", "EDA & IP Provider"}
 LISTING_STAGE = {"Unlisted", "Tutoring filed", "Application filed", "Listed"}
+LISTING_BOARD = {"STAR Market", "ChiNext", "Shanghai Main Board", "Shenzhen Main Board",
+                 "Beijing Stock Exchange", "HKEX Main Board"}
 MATERIALS_CATEGORY = {"Equipment", "Materials", "Wafer/Substrate"}
 
 # Rough bounding box for mainland China (generous margins)
@@ -204,6 +206,12 @@ def validate_design(path: str = "data/design.yml") -> int:
         check_date(label, "last_verified", f.get("last_verified"))
         if f.get("listing_stage") is not None:
             check_enum(label, "listing_stage", f.get("listing_stage"), LISTING_STAGE)
+        # Listed firms carry listed_date, listing_board and pre_profit_listing (true/false)
+        if f.get("listing_stage") == "Listed":
+            check_date(label, "listed_date", f.get("listed_date"), required=True)
+            check_enum(label, "listing_board", f.get("listing_board"), LISTING_BOARD)
+            if not isinstance(f.get("pre_profit_listing"), bool):
+                err(label, "pre_profit_listing must be true or false for a listed firm")
         for k, v in (f.get("design_score") or {}).items():
             if v is not None and not (1 <= v <= 5):
                 err(label, f"design_score.{k} '{v}' must be between 1 and 5")

@@ -32,7 +32,7 @@ SoCs that run neural networks at the edge: camera chips with AI image processing
 | **Location** | Ningbo, Zhejiang |
 | **Product Focus** | Edge AI SoCs: vision-terminal chips for cameras (AX620/AX630C 'Black Light' and AX520C series), ADAS chips for cars (M55H, M57, M76H; M97 and M95 sampling) and the 8850 edge-inference series |
 | **Node Sophistication** | Process nodes and foundry not disclosed in sources opened; the company describes M97, M95 and its next AI chips (taped out 2026) only as 'advanced-process' SoCs |
-| **Listing Stage** | Listed |
+| **Listing Stage** | Listed on the HKEX Main Board, 10 February 2026 — **pre-profit listing** (net loss in the last full financial year before listing) |
 | **Entity List** | No |
 | **Last Verified** | 27 Nov 2026 (4 sources) |
 

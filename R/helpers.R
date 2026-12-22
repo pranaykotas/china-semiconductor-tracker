@@ -470,6 +470,10 @@ load_design_firms <- function(path = "data/design.yml") {
       last_verified     = as.Date(f$last_verified %||% NA),
       # Unlisted | Tutoring filed (CSRC 辅导备案) | Application filed | Listed
       listing_stage     = f$listing_stage %||% NA_character_,
+      # Listed firms: listing date, board, and whether it lost money in the last full year before listing
+      listed_date       = as.Date(f$listed_date %||% NA),
+      listing_board     = f$listing_board %||% NA_character_,
+      pre_profit_listing = isTRUE(f$pre_profit_listing),
       # Design score dimensions, read by name (each 1–5; NA if not scored)
       domain_difficulty   = f$design_score$domain_difficulty   %||% NA_real_,
       ip_ownership        = f$design_score$ip_ownership        %||% NA_real_,
